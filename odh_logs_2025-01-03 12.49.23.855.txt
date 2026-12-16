@@ -1,0 +1,978 @@
+04:47:28.865  1106  1632 W Tracking      : MapDB: Attempt to save with empty list.
+04:47:28.915  1837  2721 I VrRuntimeService: RuntimeServiceSDKServer::SetGuardianSystemState: 3103331968
+04:47:28.915  2672  2719 I GuardianSystem: GuardianSDKServerStateSnapshot::Sync: Flags changed: 524288, 532480, SYSTEM_GUARDIAN_VALID to SYSTEM_GUARDIAN_VISIBLE,SYSTEM_GUARDIAN_VALID
+04:47:28.945  1837 19384 I Vsync         : Vsync 1934:  2 x 11.14 ms (89.78 Hz, at 1960.804)
+04:47:28.954   911 19360 W FrameSetDispatcher: [worldTracking] Client pid=1106 (IOT): client is taking longer than 33ms to return FrameSets (3x in the past 10.000s)
+04:47:28.955  1106 19451 W Tracking      : VIPER: Frame Tracking (0.034338128 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:47:28.977  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=149] FMM: enabled: true; active: false
+04:47:29.011  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame   604 camera 0] [HT] has_hand =  NO, irradiance_proxy =   5768.9, intensity =   91.2, exposure =  3.952ms, gain =    4
+04:47:29.011  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.37ms; Capture Latency P50: 14.88ms [arrival:14.26ms|engine:0.54ms|process:0.03ms]
+04:47:29.011  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 13.76ms; Capture Latency P95: 15.50ms [arrival:14.73ms|engine:0.75ms|process:0.06ms]
+04:47:29.011  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:47:29.012  2979 19352 I ClientSharedTelemetryStats: App memory usage: PSS=44 MiB, PrivateDirty=26 MiB, PrivateClean=6 MiB, GPU=1.9/2.1 MiB (92% allocated)
+04:47:29.013  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=69,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=38.5C/0.0C,TW=2.47ms,App=6.51ms,GD=0.00ms,CPU&GPU=4.19ms,LCnt=8(DR0,LM0),GPU%=0.83,CPU%=0.45(W0.55),DSF=1.00,CFL=11.96/16.78,ICFLp95=15.00,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=2/2
+04:47:29.018 10340 10550 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:29.033  3152 19442 I ClientSharedTelemetryStats: App memory usage: PSS=660 MiB, PrivateDirty=609 MiB, PrivateClean=37 MiB, GPU=107.9/148.3 MiB (73% allocated)
+04:47:29.046  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:47:29.156  3152  4685 W EPS           : burst buffer underrun
+04:47:29.256  1106 19451 W Tracking      : VIPER: Frame Tracking (0.034838025 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:47:29.432  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:47:29.487   911 19440 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 119/119/119, cam1: 120/120/120, cam2: 121/121/121, cam3: 119/119/119
+04:47:29.534  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:29.628 14153 14454 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:29.713  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:29.836  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=615] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:30.005  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=66,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=38.5C/0.0C,TW=3.83ms,App=6.47ms,GD=0.31ms,CPU&GPU=4.66ms,LCnt=8(DR0,LM0),GPU%=0.98,CPU%=0.44(W0.50),DSF=1.00,CFL=12.34/19.80,ICFLp95=16.20,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=3/3
+04:47:30.024 10340 22991 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:30.046  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:47:30.432  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:47:30.536  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:30.634 14153 14454 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:30.655  1106 19451 W Tracking      : VIPER: Frame Tracking (0.034197556 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:47:30.716  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:30.838  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=659] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:31.005  2979 19352 I VrApi         : FPS=91/90,Prd=0ms,Tear=0,Early=48,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=38.5C/0.0C,TW=3.77ms,App=6.57ms,GD=0.36ms,CPU&GPU=10.62ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.32(W0.39),DSF=1.00,CFL=12.92/19.53,ICFLp95=16.40,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/2
+04:47:31.029 10340 22991 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:31.046  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:47:31.159  3152  4685 W EPS           : burst buffer underrun
+04:47:31.310  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 25.007s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-7.451|-7.404|-7.322, Y=-2.030|-1.895|-1.793, Z=-6.090|-6.020|-5.910] [GyroMinMeanMax: X=-0.036|-0.016|0.004, Y=-0.019|-0.006|0.004, Z=-0.019|-0.006|0.017] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=25.007s, last log time=20.005s]
+04:47:31.312  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0x3ba4aecd3ddb7bb9 (L): [#Samples=2481] 25.008s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=7.912|7.972|8.014, Y=2.204|2.269|2.373, Z=-5.257|-5.190|-5.085] [GyroMinMeanMax: X=-0.006|0.007|0.021, Y=-0.013|0.001|0.015, Z=-0.013|0.000|0.015] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=25.008s, last log time=20.006s]
+04:47:31.432  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=494] Right: Could not retrieve 3dof fallback pose.
+04:47:31.487   911 19426 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 121/121/121, cam1: 121/121/121, cam2: 120/120/120, cam3: 121/121/121
+04:47:31.504     0     0 I binder        : 22183:22183 ioctl 40046210 7fed2c16f4 returned -22
+04:47:31.512  1106  1267 I Tracking      : ANCHOR_MANAGER: Requesting that slam anchor clients dump their state.
+04:47:31.512  4175 19363 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 2 anchors
+04:47:31.513  3152 19327 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+04:47:31.513  4175 19334 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+04:47:31.513  2672 19331 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 2 anchors
+04:47:31.513  1098 19329 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+04:47:31.537  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:31.565     0     0 W audit         : audit_lost=4590 audit_rate_limit=5 audit_backlog_limit=64
+04:47:31.565     0     0 E audit         : rate limit exceeded
+04:47:31.639 14153 14454 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:31.719  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:31.841  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=681] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:32.005  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=38,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2212MB,PLS=0,Temp=38.5C/0.0C,TW=3.63ms,App=6.70ms,GD=0.36ms,CPU&GPU=8.47ms,LCnt=9(DR0,LM2),GPU%=1.00,CPU%=0.35(W0.48),DSF=1.00,CFL=13.24/18.71,ICFLp95=16.10,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/2
+04:47:32.036 10340 22991 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:32.048  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:47:32.043     0     0 I binder        : 22188:22188 ioctl 40046210 7fe585bad4 returned -22
+04:47:32.074  1106 19287 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 14.96% (748 / 5004 ms), Scalar Util: 46.28%, HVX Util: 28.65%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+04:47:32.074  1106 19287 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+04:47:32.074  1106 19287 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: GraphModule:148, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:2, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:2, a2e_boltnn_delegate:0, dd_boltnn_delegate:3, dd_boltnn_delegate:4
+04:47:32.193  1287  1296 I system_server : Background concurrent copying GC freed 364260(16MB) AllocSpace objects, 128(6168KB) LOS objects, 50% free, 20MB/41MB, paused 76us,117us total 138.500ms
+04:47:32.197  1287  1298 W System        : A resource failed to call release. 
+04:47:32.200  1287  1298 W System        : A resource failed to call close. 
+04:47:32.201  1287  1298 W MediaPlayer-JNI: MediaPlayer finalized without being released
+04:47:32.201  1035  1252 D NuPlayerDriver: reset(0xf6b37640) at state 6
+04:47:32.204  1035 22193 I hw-BpHwBinder : onLastStrongRef automatically unlinking death recipients
+04:47:32.204  1077  2065 I hw-BpHwBinder : onLastStrongRef automatically unlinking death recipients
+04:47:32.204  1035 20803 D BufferPoolAccessor2.0: bufferpool2 0xf6b2e458 : 0(0 size) total buffers - 0(0 size) used buffers - 81/89 (recycle/alloc) - 8/172 (fetch/transfer)
+04:47:32.205  1077  2291 D BufferPoolAccessor2.0: bufferpool2 0xb400007b3c25d228 : 0(0 size) total buffers - 0(0 size) used buffers - 80/84 (recycle/alloc) - 4/83 (fetch/transfer)
+04:47:32.205  1035 20802 D MediaCodec    : flushMediametrics
+04:47:32.207  1035 20783 D NuPlayerDriver: notifyResetComplete(0xf6b37640)
+04:47:32.207  1035  1252 W AMessage      : failed to post message as target looper for handler 0 is gone.
+04:47:32.208  1287  1298 V MediaPlayer   : resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+04:47:32.208  1287  1298 V MediaPlayer   : cleanDrmObj: mDrmObj=null mDrmSessionId=null
+04:47:32.209   919  5523 I EpsMixer      : [13] removeSession session(665) track(135)
+04:47:32.235     0     0 I binder        : 22194:22194 ioctl 40046210 7ff0b38f54 returned -22
+04:47:32.434  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:47:32.456  1106 19451 W Tracking      : VIPER: Frame Tracking (0.034542504 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:47:32.538  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:32.555     0     0 I binder        : 22200:22200 ioctl 40046210 7fde468a04 returned -22
+04:47:32.644 14153 14454 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:32.721  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:32.843  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=637] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:33.005  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=40,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=38.5C/0.0C,TW=3.60ms,App=6.81ms,GD=0.38ms,CPU&GPU=4.68ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.55(W0.61),DSF=1.00,CFL=13.11/18.67,ICFLp95=16.41,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/2
+04:47:33.041 10340 22991 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:33.048  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:47:33.167  3152  4685 W EPS           : burst buffer underrun
+04:47:33.190 10340 10340 E [SUI] SocialViewModel: Failed to fetch current party data
+04:47:33.434  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:47:33.487   911 19415 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+04:47:33.542  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:33.651 14153 14454 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:33.702     0     0 W healthd       : battery l=44 v=3687 t=39.0 h=2 st=3 c=-1573729 fc=3759000 cc=1 chg=
+04:47:33.724  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:33.824  2979  4666 I OvrMqtt       : Mosquitto MQTT client state change: CONNECTING
+04:47:33.857  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=659] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:33.977  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=149] FMM: enabled: true; active: false
+04:47:33.993  2979  4666 I OvrMqtt       : Mosquitto MQTT client state change: CONNECTED
+04:47:34.005  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=45,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=38.5C/0.0C,TW=3.60ms,App=6.77ms,GD=0.38ms,CPU&GPU=5.65ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.42(W0.58),DSF=1.00,CFL=12.79/17.90,ICFLp95=15.82,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:47:34.011  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame   754 camera 0] [HT] has_hand =  NO, irradiance_proxy =   6232.4, intensity =   96.6, exposure =  5.168ms, gain =    3
+04:47:34.011  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.30ms; Capture Latency P50: 14.84ms [arrival:14.22ms|engine:0.52ms|process:0.03ms]
+04:47:34.011  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 8.23ms; Capture Latency P95: 15.44ms [arrival:14.73ms|engine:0.69ms|process:0.06ms]
+04:47:34.011  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:47:34.046 10340 10548 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:34.048  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:47:34.104  2979  4666 I OVRPlatform   : [FBNSHandler] Push token received
+04:47:34.105  2979  4666 I OVRPlatform   : [FBNSHandler] Push token received
+04:47:34.105  2979  4666 I OVRPlatform   : [FBNSHandler] Push token received
+04:47:34.105  2979  4666 I OVRPlatform   : [FBNSHandler] Push token received
+04:47:34.105  2979  4666 I OVRPlatform   : [FBNSHandler] Push token received
+04:47:34.105  2979  4666 I OVRPlatform   : [FBNSHandler] Push token received
+04:47:34.105  2979  4666 I OVRPlatform   : [FBNSHandler] Push token received
+04:47:34.435  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=494] Right: Could not retrieve 3dof fallback pose.
+04:47:34.544  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:34.656 14153 14454 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:34.726  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:34.859  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=659] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:35.005  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=62,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=39.0C/0.0C,TW=3.64ms,App=6.58ms,GD=0.37ms,CPU&GPU=5.27ms,LCnt=9(DR0,LM2),GPU%=1.00,CPU%=0.40(W0.47),DSF=1.00,CFL=12.83/17.72,ICFLp95=15.72,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/2
+04:47:35.024  3688  4163 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+04:47:35.024  3688  5638 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+04:47:35.026  3688  5640 V DGW           : V[streamSend:342] StreamGroupTransport stream send id=3, pubAckTimeout=30
+04:47:35.050  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:47:35.051 10340 10548 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:35.112  3688  4163 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+04:47:35.113  3688  5641 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+04:47:35.172  3152  4685 W EPS           : burst buffer underrun
+04:47:35.354   911 19360 W FrameSetDispatcher: [worldTracking] Client pid=1106 (IOT): client is taking longer than 33ms to return FrameSets (4x in the past 6.400s)
+04:47:35.355  1106 19451 W Tracking      : VIPER: Frame Tracking (0.034039222 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:47:35.361   610   610 I servicemanager: Notifying apexservice they have clients: 0
+04:47:35.362   610   610 I BpBinder      : onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+04:47:35.358     0     0 I AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification apexservice has clients: 0
+04:47:35.358     0     0 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+04:47:35.358     0     0 I AidlLazyServiceRegistrar: Unregistered all clients and exiting
+04:47:35.361     0     0 I init          : Service 'apexd' (pid 20917) exited with status 0 oneshot service took 18.653000 seconds in background
+04:47:35.361     0     0 I init          : Sending signal 9 to service 'apexd' (pid 20917) process group...
+04:47:35.361     0     0 I libprocessgroup: Successfully killed process cgroup uid 0 pid 20917 in 0ms
+04:47:35.435  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:47:35.487   911 19415 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+04:47:35.545  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:35.663 14153 14454 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:35.728  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:35.862  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=637] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:36.005  2979 19352 I VrApi         : FPS=91/90,Prd=0ms,Tear=0,Early=42,Stale=2,Stale2/5/10/max=0/0/0/1,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=39.0C/0.0C,TW=3.83ms,App=6.55ms,GD=0.39ms,CPU&GPU=11.49ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.36(W0.53),DSF=1.00,CFL=12.74/17.37,ICFLp95=15.53,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:47:36.050  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:47:36.057 10340 22991 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:36.313  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0x3ba4aecd3ddb7bb9 (L): [#Samples=2481] 30.009s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=7.931|7.979|8.025, Y=2.146|2.218|2.287, Z=-5.255|-5.200|-5.145] [GyroMinMeanMax: X=-0.004|0.005|0.017, Y=-0.009|0.002|0.015, Z=-0.015|0.000|0.021] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=30.009s, last log time=25.008s]
+04:47:36.313  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 30.008s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-7.518|-7.438|-7.346, Y=-1.885|-1.806|-1.716, Z=-6.140|-6.004|-5.891] [GyroMinMeanMax: X=-0.030|-0.014|0.006, Y=-0.030|-0.008|0.017, Z=-0.036|-0.007|0.013] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=30.008s, last log time=25.007s]
+04:47:36.436  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:47:36.438     0     0 I binder        : 22221:22221 ioctl 40046210 7fde846324 returned -22
+04:47:36.547  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:36.670 14153 14454 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:36.730  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:36.757  1106 19451 W Tracking      : VIPER: Frame Tracking (0.036258962 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:47:36.864  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=659] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:37.005  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=37,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=39.0C/0.0C,TW=3.74ms,App=6.67ms,GD=0.35ms,CPU&GPU=11.17ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.34(W0.45),DSF=1.00,CFL=12.88/17.75,ICFLp95=15.74,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/4
+04:47:37.050  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:47:37.063 10340 10548 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:37.078  1106 19287 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 14.30% (715 / 5003 ms), Scalar Util: 43.32%, HVX Util: 26.24%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+04:47:37.078  1106 19287 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+04:47:37.078  1106 19287 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: GraphModule:149, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:3, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:3, a2e_boltnn_delegate:0, dd_boltnn_delegate:0, dd_boltnn_delegate:4
+04:47:37.184  3152  4685 W EPS           : burst buffer underrun
+04:47:37.205  1035  2224 D BufferPoolAccessor2.0: bufferpool2 0xf6b2e458 : 0(0 size) total buffers - 0(0 size) used buffers - 81/89 (recycle/alloc) - 8/172 (fetch/transfer)
+04:47:37.205  1035  2224 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+04:47:37.205  1077  1725 D BufferPoolAccessor2.0: bufferpool2 0xb400007b3c25d228 : 0(0 size) total buffers - 0(0 size) used buffers - 80/84 (recycle/alloc) - 4/83 (fetch/transfer)
+04:47:37.205  1077  1725 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+04:47:37.437  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:47:37.449     0     0 I binder        : 22243:22243 ioctl 40046210 7fea744894 returned -22
+04:47:37.452     0     0 I binder        : 22239:22239 ioctl 40046210 7fea6c9974 returned -22
+04:47:37.462   610   610 I servicemanager: Since 'apexservice' could not be found, trying to start it as a lazy AIDL service
+04:47:37.463  1106  1267 I Tracking      : ANCHOR_MANAGER: Requesting that slam anchor clients dump their state.
+04:47:37.463  4175 19334 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+04:47:37.463  4175 19363 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 2 anchors
+04:47:37.463  3152 19327 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+04:47:37.463  2672 19331 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 2 anchors
+04:47:37.464  1098 19329 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+04:47:37.461     0     0 I init          : starting service 'apexd'...
+04:47:37.466     0     0 I init          : Control message: Processed ctl.interface_start for 'aidl/apexservice' from pid: 610 (/system/bin/servicemanager)
+04:47:37.478  3152  3716 I TREX          : Interface 'VirtualKeyboardClientInterface', version 1 was not found. Check debug build for more information.
+04:47:37.476     0     0 I binder        : 22249:22249 ioctl 40046210 7fc769cb04 returned -22
+04:47:37.477     0     0 I apexd         : Scanning /system/apex for pre-installed ApexFiles
+04:47:37.478     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.neuralnetworks.capex
+04:47:37.478     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.media.swcodec.capex
+04:47:37.479     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.scheduling.apex
+04:47:37.479     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.mediaprovider.capex
+04:47:37.480     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.ipsec.capex
+04:47:37.480     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.wifi.capex
+04:47:37.481     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.apex.cts.shim.apex
+04:47:37.481     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.os.statsd.apex
+04:47:37.481     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.tethering.inprocess.capex
+04:47:37.488   911 19449 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+04:47:37.482     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.sdkext.apex
+04:47:37.482     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.media.capex
+04:47:37.483     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.vndk.current.apex
+04:47:37.483     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.runtime.apex
+04:47:37.483     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.tzdata.apex
+04:47:37.484     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.resolv.capex
+04:47:37.484     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.conscrypt.apex
+04:47:37.484     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.adbd.capex
+04:47:37.484     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.extservices.capex
+04:47:37.484     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.art.capex
+04:47:37.485     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.appsearch.apex
+04:47:37.485     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.i18n.apex
+04:47:37.485     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.permission.capex
+04:47:37.485     0     0 I apexd         : Scanning /system_ext/apex for pre-installed ApexFiles
+04:47:37.485     0     0 W apexd         : /system_ext/apex does not exist. Skipping
+04:47:37.485     0     0 I apexd         : Scanning /product/apex for pre-installed ApexFiles
+04:47:37.485     0     0 I apexd         : Found pre-installed APEX /product/apex/com.meta.quest.apex
+04:47:37.486     0     0 I apexd         : Scanning /vendor/apex for pre-installed ApexFiles
+04:47:37.486     0     0 W apexd         : /vendor/apex does not exist. Skipping
+04:47:37.486     0     0 I apexd         : Scanning /odm/apex for pre-installed ApexFiles
+04:47:37.486     0     0 I apexd         : Found pre-installed APEX /odm/apex/com.meta.xr.apex
+04:47:37.486     0     0 I apexd         : Populating APEX database from mounts...
+04:47:37.486     0     0 I apexd         : Found "/apex/com.android.scheduling@319999900" backed by file /system/apex/com.android.scheduling.apex
+04:47:37.486     0     0 I apexd         : Found "/apex/com.android.sdkext@319999900" backed by file /system/apex/com.android.sdkext.apex
+04:47:37.486     0     0 I apexd         : Found "/apex/com.android.apex.cts.shim@1" backed by file /system/apex/com.android.apex.cts.shim.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.os.statsd@319999900" backed by file /system/apex/com.android.os.statsd.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.tzdata@319999900" backed by file /system/apex/com.android.tzdata.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.conscrypt@319999900" backed by file /system/apex/com.android.conscrypt.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.vndk.v32@1" backed by file /system/apex/com.android.vndk.current.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.meta.xr@675590588" backed by file /odm/apex/com.meta.xr.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.i18n@1" backed by file /system/apex/com.android.i18n.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.meta.quest@575308509" backed by file /product/apex/com.meta.quest.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.runtime@1" backed by file /system/apex/com.android.runtime.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.appsearch@300000000" backed by file /system/apex/com.android.appsearch.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.ipsec@319999900" backed by file /data/apex/decompressed/com.android.ipsec@319999900.decompressed.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.tethering@319999900" backed by file /data/apex/decompressed/com.android.tethering@319999900.decompressed.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.adbd@319999999" backed by file /data/apex/decompressed/com.android.adbd@319999999.decompressed.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.mediaprovider@319999910" backed by file /data/apex/decompressed/com.android.mediaprovider@319999910.decompressed.apex
+04:47:37.487     0     0 I apexd         : Found "/apex/com.android.wifi@319999900" backed by file /data/apex/decompressed/com.android.wifi@319999900.decompressed.apex
+04:47:37.488     0     0 I apexd         : Found "/apex/com.android.media@319999900" backed by file /data/apex/decompressed/com.android.media@319999900.decompressed.apex
+04:47:37.488     0     0 I apexd         : Found "/apex/com.android.neuralnetworks@319999900" backed by file /data/apex/decompressed/com.android.neuralnetworks@319999900.decompressed.apex
+04:47:37.488     0     0 I apexd         : Found "/apex/com.android.permission@319999900" backed by file /data/apex/decompressed/com.android.permission@319999900.decompressed.apex
+04:47:37.488     0     0 I apexd         : Found "/apex/com.android.media.swcodec@319999900" backed by file /data/apex/decompressed/com.android.media.swcodec@319999900.decompressed.apex
+04:47:37.488     0     0 I apexd         : Found "/apex/com.android.art@319999900" backed by file /data/apex/decompressed/com.android.art@319999900.decompressed.apex
+04:47:37.493   610   610 I BpBinder      : onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+04:47:37.488     0     0 I apexd         : Found "/apex/com.android.extservices@319999900" backed by file /data/apex/decompressed/com.android.extservices@319999900.decompressed.apex
+04:47:37.488     0     0 I apexd         : Found "/apex/com.android.resolv@319999900" backed by file /data/apex/decompressed/com.android.resolv@319999900.decompressed.apex
+04:47:37.489     0     0 I apexd         : 24 packages restored.
+04:47:37.489     0     0 I apexd         : Scanning /data/apex/active for data ApexFiles
+04:47:37.489     0     0 I AidlLazyServiceRegistrar: Registering service apexservice
+04:47:37.490     0     0 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+04:47:37.494   610   610 I servicemanager: Tried to unregister apexservice, but there is about to be a client.
+04:47:37.491     0     0 I AidlLazyServiceRegistrar: Failed to unregister service apexservice (Status(-5, EX_ILLEGAL_STATE): '')
+04:47:37.523     0     0 W audit         : audit_lost=4594 audit_rate_limit=5 audit_backlog_limit=64
+04:47:37.523     0     0 E audit         : rate limit exceeded
+04:47:37.549  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:37.589   911   984 I DUMPSYS_LOG   : {"additional_data":{"camera_fps":[{"fps":59.992001962285592,"frames":600,"id":0},{"fps":59.992001962285592,"frames":600,"id":1},{"fps":59.992001962285592,"frames":600,"id":2},{"fps":59.992001962285592,"frames":600,"id":3}]},"event":"CameraFPS","service":"SensorService","tid":"518345710384","ts":1735908457589562,"ts_proc":1969447859}
+04:47:37.673  1287  1983 W ProcessStats  : Tracking association SourceState{eb3d9b9 com.oculus.horizon/10087 BTopFgs #11915} whose proc state 2 is better than process ProcessState{d0041fe com.oculus.userserver2/10070 pkg=com.oculus.userserver2} proc state 3 (70 skipped)
+04:47:37.676 14153 14454 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:37.733  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:37.849     0     0 W healthd       : battery l=44 v=3680 t=39.0 h=2 st=3 c=-1637694 fc=3759000 cc=1 chg=
+04:47:37.889  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=681] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:38.005  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=38,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=39.0C/0.0C,TW=3.49ms,App=6.96ms,GD=0.39ms,CPU&GPU=10.47ms,LCnt=9(DR0,LM2),GPU%=1.00,CPU%=0.47(W0.55),DSF=1.00,CFL=12.62/17.85,ICFLp95=15.85,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:47:38.052  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:47:38.068 10340 10548 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:38.109 10340 10340 E [SUI] SocialViewModel: Failed to fetch current party data
+04:47:38.437  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:47:38.477     0     0 I binder        : 22258:22258 ioctl 40046210 7ffceb66e4 returned -22
+04:47:38.551  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:38.683 14153 14453 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:38.735  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:38.891  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=659] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:39.005  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=33,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=39.0C/0.0C,TW=3.65ms,App=6.85ms,GD=0.35ms,CPU&GPU=11.38ms,LCnt=9(DR0,LM2),GPU%=1.00,CPU%=0.47(W0.55),DSF=1.00,CFL=13.05/18.38,ICFLp95=16.16,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:47:39.010  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=150] FMM: enabled: true; active: false
+04:47:39.044  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame   905 camera 0] [HT] has_hand =  NO, irradiance_proxy =   6769.9, intensity =  102.6, exposure =  5.054ms, gain =    3
+04:47:39.044  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.32ms; Capture Latency P50: 14.86ms [arrival:14.25ms|engine:0.52ms|process:0.03ms]
+04:47:39.044  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 8.18ms; Capture Latency P95: 15.48ms [arrival:14.77ms|engine:0.74ms|process:0.07ms]
+04:47:39.044  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:47:39.052  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:47:39.074 10340 10548 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:39.200  3152  4685 W EPS           : burst buffer underrun
+04:47:39.438  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:47:39.503   911 19426 I libcamerahal  : [INSIGHTS][2.02s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 121/121/121, cam2: 120/120/120, cam3: 120/120/120
+04:47:39.552  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:39.689 14153 14453 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:39.738  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:47:39.894  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=681] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:47:40.005  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=41,Stale=1,Stale2/5/10/max=0/0/0/1,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2212MB,PLS=0,Temp=39.0C/0.0C,TW=3.79ms,App=6.84ms,GD=0.40ms,CPU&GPU=12.45ms,LCnt=9(DR0,LM2),GPU%=1.00,CPU%=0.32(W0.45),DSF=1.00,CFL=12.94/17.91,ICFLp95=15.97,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/4
+04:47:40.052  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:47:40.078 10340 22991 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:40.362   610   610 I servicemanager: Notifying apexservice they have clients: 1
+04:47:40.358     0     0 I AidlLazyServiceRegistrar: Process has 1 (of 1 available) client(s) in use after notification apexservice has clients: 1
+04:47:40.439  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:47:40.554  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:47:40.693 14153 14453 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:47:40.740  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:22.129  1044  1044 W ApplicationStat: type=1400 audit(0.0:6266): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+04:48:22.129  1044  1044 W ApplicationStat: type=1400 audit(0.0:6267): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+04:48:22.129  1044  1044 W ApplicationStat: type=1400 audit(0.0:6268): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+04:48:22.129  1044  1044 W ApplicationStat: type=1400 audit(0.0:6269): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+04:48:22.129  1044  1044 W ApplicationStat: type=1400 audit(0.0:6270): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+04:48:22.153  1837  2721 I VrRuntimeService: RuntimeServiceSDKServer::SetGuardianSystemState: 3103331968
+04:48:22.154  2672  2719 I GuardianSystem: GuardianSDKServerStateSnapshot::Sync: Flags changed: 524288, 532480, SYSTEM_GUARDIAN_VALID to SYSTEM_GUARDIAN_VISIBLE,SYSTEM_GUARDIAN_VALID
+04:48:22.177 10340 10340 E [SUI] SocialViewModel: Failed to fetch current party data
+04:48:22.209 10340 22991 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:22.296  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:22.351  1837  2721 I VrRuntimeService: RuntimeServiceSDKServer::SetGuardianSystemState: 3103331968
+04:48:22.351  2672  2719 I GuardianSystem: GuardianSDKServerStateSnapshot::Sync: Flags changed: 532480, 524288, SYSTEM_GUARDIAN_VISIBLE,SYSTEM_GUARDIAN_VALID to SYSTEM_GUARDIAN_VALID
+04:48:22.422     0     0 I binder        : 22700:22700 ioctl 40046210 7fdf028cb4 returned -22
+04:48:22.480  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=494] Right: Could not retrieve 3dof fallback pose.
+04:48:22.607  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=571] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:22.624  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:22.828  2672  5427 I ClientSharedTelemetryStats: App memory usage: PSS=50 MiB, PrivateDirty=38 MiB, PrivateClean=5 MiB, GPU=2.9/4.1 MiB (72% allocated)
+04:48:22.828 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:23.009  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=37,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=39.7C/0.0C,TW=3.74ms,App=6.78ms,GD=0.35ms,CPU&GPU=8.79ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.33(W0.44),DSF=1.00,CFL=12.78/17.63,ICFLp95=15.74,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:48:23.023  1837  2721 I VrRuntimeService: RuntimeServiceSDKServer::SetGuardianSystemState: 3103331968
+04:48:23.023  2672  2719 I GuardianSystem: GuardianSDKServerStateSnapshot::Sync: Flags changed: 524288, 532480, SYSTEM_GUARDIAN_VALID to SYSTEM_GUARDIAN_VISIBLE,SYSTEM_GUARDIAN_VALID
+04:48:23.092  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:23.173  7426  7741 E native.assistant: xplat/assistant/oacr/core/network/distribgw/AssistantDGWConnection.cpp:596 DGWStream error: TransientError domain: TigonLigerErrorDomain code: 18 detail: Got error=LocalError: Idle timeout, Idle timeout, num non control streams: 1 for connectionId: 92c7fbeb-7738-4710-9ed9-5d2ce7f0c9a8
+04:48:23.174  7426  7741 W native.assistant: xplat/assistant/oacr/core/network/AssistantConnectionManager.cpp:255 Connection Disconnected with Error=TransientError domain: TigonLigerErrorDomain code: 18 detail: Got error=LocalError: Idle timeout, Idle timeout, num non control streams: 1, errorType=0, ConnectionID=92c7fbeb-7738-4710-9ed9-5d2ce7f0c9a8
+04:48:23.180  1287  8350 E FbPermission  : FBPermission 'com.oculus.auth.fbpermission.USE_ACCOUNTS_META_INTERNAL_ONLY' was not granted to package 'com.oculus.assistant' by package AppIdentity{uid=1000, packageNames=[android], sha2=Vbp2NjfUrxP3oENKQRG8ePxWU-Z-ShV2n0jLNhU21Vc, version=12, domain=null}
+04:48:23.180  1287  8350 E FbPermission  : com.facebook.secure.trustedapp.exception.FbPermissionException: Failed to get provider package signature
+04:48:23.180  1287  8350 E FbPermission  : at com.facebook.secure.trustedapp.JsonFbPermissions.assertFbPermission(JsonFbPermissions.java:209)
+04:48:23.180  1287  8350 E FbPermission  : at com.facebook.secure.trustedapp.FbPermission.assertFbPermission(FbPermission.java:187)
+04:48:23.180  1287  8350 E FbPermission  : at com.facebook.secure.trustedapp.FbPermission.checkFbPermission(FbPermission.java:81)
+04:48:23.180  1287  8350 E FbPermission  : at oculus.internal.FbPermissionCheckerService$LocalService.checkFbPermission(FbPermissionCheckerService.java:26)
+04:48:23.180  1287  8350 E FbPermission  : at com.android.server.accounts.AccountManagerService.resolveAccountVisibility(AccountManagerService.java:752)
+04:48:23.180  1287  8350 E FbPermission  : at com.android.server.accounts.AccountManagerService.filterAccounts(AccountManagerService.java:6151)
+04:48:23.180  1287  8350 E FbPermission  : at com.android.server.accounts.AccountManagerService.getAccountsFromCache(AccountManagerService.java:6264)
+04:48:23.180  1287  8350 E FbPermission  : at com.android.server.accounts.AccountManagerService.getAccountsInternal(AccountManagerService.java:4583)
+04:48:23.180  1287  8350 E FbPermission  : at com.android.server.accounts.AccountManagerService.getAccountsAsUserForPackage(AccountManagerService.java:4563)
+04:48:23.180  1287  8350 E FbPermission  : at com.android.server.accounts.AccountManagerService.getAccountsAsUser(AccountManagerService.java:4502)
+04:48:23.180  1287  8350 E FbPermission  : at android.accounts.IAccountManager$Stub.onTransact(IAccountManager.java:507)
+04:48:23.180  1287  8350 E FbPermission  : at com.android.server.accounts.AccountManagerService.onTransact(AccountManagerService.java:1161)
+04:48:23.180  1287  8350 E FbPermission  : at android.os.Binder.execTransactInternal(Binder.java:1179)
+04:48:23.180  1287  8350 E FbPermission  : at android.os.Binder.execTransact(Binder.java:1143)
+04:48:23.180  1287  8350 E FbPermission  : Caused by: com.facebook.secure.trustedapp.exception.FbPermissionException: Permission 'com.oculus.auth.fbpermission.USE_ACCOUNTS_META_INTERNAL_ONLY' is not contained in the set of permissions granted
+04:48:23.180  1287  8350 E FbPermission  : at com.facebook.secure.trustedapp.FbPermissionGrants.assertGranted(FbPermissionGrants.java:90)
+04:48:23.180  1287  8350 E FbPermission  : at com.facebook.secure.trustedapp.JsonFbPermissions.assertFbPermission(JsonFbPermissions.java:201)
+04:48:23.180  1287  8350 E FbPermission  : ... 13 more
+04:48:23.216 10340 22991 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:23.298  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:23.425     0     0 I binder        : 22712:22712 ioctl 40046210 7fff9380e4 returned -22
+04:48:23.431     0     0 I binder        : 22714:22714 ioctl 40046210 7fcc434494 returned -22
+04:48:23.452  3152  4685 W EPS           : burst buffer underrun
+04:48:23.482  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=497] Right: Could not retrieve 3dof fallback pose.
+04:48:23.525     0     0 I binder        : 22720:22720 ioctl 40046210 7fc9a68d84 returned -22
+04:48:23.570   911 19415 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 121/121/121, cam1: 120/120/120, cam2: 121/121/121, cam3: 120/120/120
+04:48:23.609  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=505] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:23.626  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:23.835 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:24.009  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=47,Stale=4,Stale2/5/10/max=2/0/0/2,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=39.7C/0.0C,TW=3.16ms,App=7.44ms,GD=0.00ms,CPU&GPU=6.22ms,LCnt=8(DR0,LM0),GPU%=0.97,CPU%=0.42(W0.55),DSF=1.00,CFL=12.92/17.51,ICFLp95=15.74,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:48:24.092  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:24.177  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=149] FMM: enabled: true; active: false
+04:48:24.211  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame  2260 camera 0] [HT] has_hand =  NO, irradiance_proxy =   7401.1, intensity =  108.0, exposure =  4.864ms, gain =    3
+04:48:24.211  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.24ms; Capture Latency P50: 14.94ms [arrival:14.35ms|engine:0.52ms|process:0.03ms]
+04:48:24.211  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 13.98ms; Capture Latency P95: 15.40ms [arrival:14.79ms|engine:0.69ms|process:0.07ms]
+04:48:24.211  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:48:24.221 10340 10550 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:24.300  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:24.482  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=494] Right: Could not retrieve 3dof fallback pose.
+04:48:24.623  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=703] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:24.627  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:24.840 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:24.916  1059  5808 D TelemetryService: Upload complete callback be triggered with result: 1
+04:48:24.950  3688  4163 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+04:48:24.950  3688  5641 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+04:48:24.952  3688  5638 V DGW           : V[streamSend:342] StreamGroupTransport stream send id=3, pubAckTimeout=30
+04:48:25.009  2979 19352 I VrApi         : FPS=91/90,Prd=0ms,Tear=0,Early=44,Stale=3,Stale2/5/10/max=1/0/0/3,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=39.7C/0.0C,TW=3.63ms,App=6.66ms,GD=0.36ms,CPU&GPU=8.95ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.38(W0.50),DSF=1.00,CFL=12.55/17.68,ICFLp95=15.52,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:48:38.055  1106 19451 W Tracking      : VIPER: Frame Tracking (0.033592399 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:48:38.106  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:38.219     0     0 W healthd       : battery l=43 v=3661 t=40.0 h=2 st=3 c=-1625487 fc=3759000 cc=1 chg=
+04:48:38.245  1837  2721 I VrRuntimeService: RuntimeServiceSDKServer::SetGuardianSystemState: 3103331968
+04:48:38.246  2672  2719 I GuardianSystem: GuardianSDKServerStateSnapshot::Sync: Flags changed: 532480, 524288, SYSTEM_GUARDIAN_VISIBLE,SYSTEM_GUARDIAN_VALID to SYSTEM_GUARDIAN_VALID
+04:48:38.303 10340 10550 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:38.386  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:38.495  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=494] Right: Could not retrieve 3dof fallback pose.
+04:48:38.651  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:38.848  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=439] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:38.921  1287  1713 W ProcessStats  : Tracking association SourceState{eb3d9b9 com.oculus.horizon/10087 BTopFgs #12083} whose proc state 2 is better than process ProcessState{d0041fe com.oculus.userserver2/10070 pkg=com.oculus.userserver2} proc state 3 (59 skipped)
+04:48:38.924 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:39.011  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=44,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=40.0C/0.0C,TW=3.66ms,App=7.05ms,GD=0.33ms,CPU&GPU=9.33ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.44(W0.53),DSF=1.00,CFL=12.69/17.69,ICFLp95=15.69,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:48:39.106  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:39.243  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=150] FMM: enabled: true; active: false
+04:48:39.277  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame  2712 camera 0] [HT] has_hand =  NO, irradiance_proxy =   7108.8, intensity =  104.5, exposure =  4.902ms, gain =    3
+04:48:39.277  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.23ms; Capture Latency P50: 14.96ms [arrival:14.37ms|engine:0.52ms|process:0.03ms]
+04:48:39.277  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 13.97ms; Capture Latency P95: 15.39ms [arrival:14.81ms|engine:0.73ms|process:0.07ms]
+04:48:39.277  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:48:39.308 10340 10550 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:39.337  1837 19384 I Vsync         : Vsync 8254:  2 x 11.14 ms (89.78 Hz, at 2031.195)
+04:48:39.360  1837  2721 I VrRuntimeService: RuntimeServiceSDKServer::SetGuardianSystemState: 3103331968
+04:48:39.360  2672  2719 I GuardianSystem: GuardianSDKServerStateSnapshot::Sync: Flags changed: 524288, 532480, SYSTEM_GUARDIAN_VALID to SYSTEM_GUARDIAN_VISIBLE,SYSTEM_GUARDIAN_VALID
+04:48:39.392  1837 19384 I Vsync         : Vsync 8259:  2 x 11.14 ms (89.79 Hz, at 2031.251)
+04:48:39.393  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:39.497  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:48:39.564  3152  4685 W EPS           : burst buffer underrun
+04:48:39.603   911 19440 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 121/121/121
+04:48:39.652  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:39.857  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=483] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:39.929 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:39.954  1106 19451 W Tracking      : VIPER: Frame Tracking (0.033702087 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:48:40.011  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=48,Stale=7,Stale2/5/10/max=2/0/0/4,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=40.0C/0.0C,TW=3.15ms,App=6.99ms,GD=0.00ms,CPU&GPU=4.83ms,LCnt=8(DR0,LM0),GPU%=0.93,CPU%=0.38(W0.53),DSF=1.00,CFL=12.54/17.50,ICFLp95=15.54,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:48:40.107  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:40.314 10340 10550 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:40.394  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:40.497  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:48:40.654  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:40.856  1106 19451 W Tracking      : VIPER: Frame Tracking (0.035896566 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:48:40.862  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=637] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:40.933 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:41.011  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=35,Stale=2,Stale2/5/10/max=0/0/0/1,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=40.0C/0.0C,TW=3.66ms,App=7.47ms,GD=0.32ms,CPU&GPU=14.86ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.40(W0.44),DSF=1.00,CFL=12.49/19.24,ICFLp95=15.82,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:48:41.108  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:41.318 10340 10550 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:41.334  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 95.029s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-7.534|-7.472|-7.384, Y=-1.771|-1.701|-1.634, Z=-6.050|-5.995|-5.940] [GyroMinMeanMax: X=-0.028|-0.014|0.000, Y=-0.023|-0.006|0.009, Z=-0.026|-0.008|0.011] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=95.029s, last log time=90.027s]
+04:48:41.339  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0x3ba4aecd3ddb7bb9 (L): [#Samples=2481] 95.033s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=7.950|8.015|8.063, Y=2.063|2.133|2.209, Z=-5.235|-5.180|-5.120] [GyroMinMeanMax: X=-0.002|0.005|0.015, Y=-0.011|0.002|0.015, Z=-0.017|-0.001|0.013] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=95.033s, last log time=90.031s]
+04:48:41.397  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:41.499  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:48:41.576  3152  4685 W EPS           : burst buffer underrun
+04:48:41.603   911 19415 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 121/121/121, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+04:48:41.655  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:41.811 10340 10340 E [SUI] SocialViewModel: Failed to fetch current party data
+04:48:41.876  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=681] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:41.940 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:42.011  2979 19352 I VrApi         : FPS=88/90,Prd=0ms,Tear=0,Early=33,Stale=5,Stale2/5/10/max=1/0/0/3,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=40.0C/0.0C,TW=3.64ms,App=6.72ms,GD=0.37ms,CPU&GPU=7.70ms,LCnt=9(DR0,LM2),GPU%=1.00,CPU%=0.34(W0.42),DSF=1.00,CFL=13.03/17.38,ICFLp95=15.72,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/4
+04:48:42.109  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:42.135  1106 19287 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 14.52% (726 / 5004 ms), Scalar Util: 42.88%, HVX Util: 25.92%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+04:48:42.135  1106 19287 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+04:48:42.135  1106 19287 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: GraphModule:150, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:1, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:1, a2e_boltnn_delegate:0, dd_boltnn_delegate:0, dd_boltnn_delegate:4
+04:48:42.325 10340 10550 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:42.399  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:42.499  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:48:42.657  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:42.664  1059  5808 D TelemetryService: Upload complete callback be triggered with result: 1
+04:48:42.831  2672  5427 I ClientSharedTelemetryStats: App memory usage: PSS=50 MiB, PrivateDirty=38 MiB, PrivateClean=5 MiB, GPU=2.9/4.1 MiB (72% allocated)
+04:48:42.878  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=659] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:42.945 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:43.011  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=46,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=40.0C/0.0C,TW=3.63ms,App=6.84ms,GD=0.35ms,CPU&GPU=8.61ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.38(W0.45),DSF=1.00,CFL=12.83/17.70,ICFLp95=15.63,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/4
+04:48:43.021  3152  3508 D [SEO] VrNotificationFeedManager: Creating GraphQL request to fetch notifications feed with params: {"sentSecondsAgo":30,"includedInFeed":"true","supportedByCaller":"true"}
+04:48:43.110  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:43.332 10340 10832 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:43.402  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:43.430     0     0 I binder        : 22843:22843 ioctl 40046210 7fe097f654 returned -22
+04:48:43.501  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:48:43.592  3152  4685 W EPS           : burst buffer underrun
+04:48:43.603   911 19449 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+04:48:43.658  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:43.892  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=703] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:43.952 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:44.011  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=39,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=40.0C/0.0C,TW=3.62ms,App=6.86ms,GD=0.37ms,CPU&GPU=6.39ms,LCnt=9(DR0,LM2),GPU%=1.00,CPU%=0.45(W0.55),DSF=1.00,CFL=12.86/17.62,ICFLp95=15.69,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:48:44.111  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:44.244  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=149] FMM: enabled: true; active: false
+04:48:44.278  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame  2862 camera 0] [HT] has_hand =  NO, irradiance_proxy =   7218.9, intensity =  106.2, exposure =  4.902ms, gain =    3
+04:48:44.278  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.23ms; Capture Latency P50: 14.96ms [arrival:14.36ms|engine:0.52ms|process:0.03ms]
+04:48:44.278  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 8.18ms; Capture Latency P95: 15.38ms [arrival:14.81ms|engine:0.73ms|process:0.08ms]
+04:48:44.278  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:48:44.339 10340 10832 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:44.404  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:44.501  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:48:44.660  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:44.905  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=681] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:44.958 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:45.011  2979 19352 I VrApi         : FPS=91/90,Prd=0ms,Tear=0,Early=40,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=40.0C/0.0C,TW=3.63ms,App=6.99ms,GD=0.38ms,CPU&GPU=10.96ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.38(W0.42),DSF=1.00,CFL=12.85/17.52,ICFLp95=15.68,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/4
+04:48:45.025  3688  4163 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+04:48:45.025  3688  5638 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+04:48:45.027  3688  5639 V DGW           : V[streamSend:342] StreamGroupTransport stream send id=3, pubAckTimeout=30
+04:48:45.110  3688  4163 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+04:48:45.110  3688  5643 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+04:48:45.112  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:45.344 10340 10832 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:45.407  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:45.503  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:48:45.595  3152  4685 W EPS           : burst buffer underrun
+04:48:45.620   911 19415 I libcamerahal  : [INSIGHTS][2.02s] recv/ret/req heartbeat: cam0: 121/121/121, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+04:48:45.662  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:45.741  1837 19384 I Vsync         : Vsync 8829:  2 x 11.14 ms (89.78 Hz, at 2037.600)
+04:48:45.863  1837 19384 I Vsync         : Vsync 8840:  2 x 11.14 ms (89.78 Hz, at 2037.722)
+04:48:45.919  1837 19384 I Vsync         : Vsync 8845:  2 x 11.14 ms (89.78 Hz, at 2037.777)
+04:48:45.930  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=703] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:45.963 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:45.974  1837 19384 I Vsync         : Vsync 8850:  2 x 11.14 ms (89.78 Hz, at 2037.833)
+04:48:45.987   911 19360 W FrameSetDispatcher: [worldTracking] Client pid=1106 (IOT): client is taking longer than 33ms to return FrameSets (3x in the past 7.933s)
+04:48:45.990  1106 19451 W Tracking      : VIPER: Frame Tracking (0.036113962 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:48:46.008  1837  2721 I VrRuntimeService: RuntimeServiceSDKServer::SetGuardianSystemState: 3103331968
+04:48:46.008  2672  2719 I GuardianSystem: GuardianSDKServerStateSnapshot::Sync: Flags changed: 532480, 524288, SYSTEM_GUARDIAN_VISIBLE,SYSTEM_GUARDIAN_VALID to SYSTEM_GUARDIAN_VALID
+04:48:46.011  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=41,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=40.0C/0.0C,TW=3.63ms,App=6.95ms,GD=0.39ms,CPU&GPU=9.32ms,LCnt=9(DR0,LM2),GPU%=1.00,CPU%=0.34(W0.42),DSF=1.00,CFL=12.88/17.60,ICFLp95=15.83,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/4
+04:48:46.053  1837 19384 I Vsync         : Vsync 8857:  2 x 11.14 ms (89.79 Hz, at 2037.912)
+04:48:46.113  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:46.120  1837 19384 I Vsync         : Vsync 8863:  2 x 11.14 ms (89.78 Hz, at 2037.978)
+04:48:46.220  1837 19384 I Vsync         : Vsync 8872:  2 x 11.14 ms (89.78 Hz, at 2038.079)
+04:48:46.291  1106 19451 W Tracking      : VIPER: Frame Tracking (0.037480004 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:48:46.337  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 100.030s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-7.562|-7.486|-7.360, Y=-1.819|-1.693|-1.631, Z=-6.067|-5.981|-5.938] [GyroMinMeanMax: X=-0.028|-0.013|0.006, Y=-0.023|-0.004|0.030, Z=-0.045|-0.010|0.009] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=100.030s, last log time=95.029s]
+04:48:46.341  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0x3ba4aecd3ddb7bb9 (L): [#Samples=2481] 100.035s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=7.960|8.018|8.071, Y=2.078|2.124|2.239, Z=-5.228|-5.179|-5.133] [GyroMinMeanMax: X=-0.006|0.005|0.013, Y=-0.011|0.001|0.011, Z=-0.032|-0.002|0.013] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=100.035s, last log time=95.033s]
+04:48:46.349 10340 10832 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:46.489  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:46.493  1106 19451 W Tracking      : VIPER: Frame Tracking (0.039443598 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:48:46.503  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=494] Right: Could not retrieve 3dof fallback pose.
+04:48:46.664  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:46.686 10340 10340 E [SUI] SocialViewModel: Failed to fetch current party data
+04:48:46.950  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=219] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:46.971 14153 23201 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:47.011  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=39,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2246MB,PLS=0,Temp=40.0C/0.0C,TW=3.75ms,App=3.87ms,GD=0.33ms,CPU&GPU=5.51ms,LCnt=9(DR0,LM2),GPU%=0.79,CPU%=0.39(W0.55),DSF=1.00,CFL=12.86/17.47,ICFLp95=15.70,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/5
+04:48:47.114  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:47.141  1106 19287 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 14.54% (727 / 5005 ms), Scalar Util: 42.87%, HVX Util: 25.95%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+04:48:47.141  1106 19287 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+04:48:47.141  1106 19287 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: GraphModule:150, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:0, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:0, a2e_boltnn_delegate:0, dd_boltnn_delegate:0, dd_boltnn_delegate:3
+04:48:47.334  1837 19384 I Vsync         : Vsync 8972:  2 x 11.14 ms (89.78 Hz, at 2039.193)
+04:48:47.355 10340 10832 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:47.505  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:48:47.509  3152  3716 I TREX          : Interface 'VirtualKeyboardClientInterface', version 1 was not found. Check debug build for more information.
+04:48:47.526  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:47.599  3152  4685 W EPS           : burst buffer underrun
+04:48:47.620   911 19415 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+04:48:47.666  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:47.681   911   984 I DUMPSYS_LOG   : {"additional_data":{"camera_fps":[{"fps":60.043317844720974,"frames":602,"id":0},{"fps":60.043317844720974,"frames":602,"id":1},{"fps":60.043317844720974,"frames":602,"id":2},{"fps":60.043317844720974,"frames":602,"id":3}]},"event":"CameraFPS","service":"SensorService","tid":"518345710384","ts":1735908527681605,"ts_proc":2039539902}
+04:48:47.891  1106 19451 W Tracking      : VIPER: Frame Tracking (0.036898285 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:48:47.920     0     0 W healthd       : battery l=43 v=3674 t=40.2 h=2 st=3 c=-1438475 fc=3759000 cc=1 chg=
+04:48:47.968  1837 19384 I Vsync         : Vsync 9029:  2 x 11.14 ms (89.79 Hz, at 2039.827)
+04:48:47.976 14153 14454 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:47.989  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:48.011  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=27,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1555MHz,Free=2246MB,PLS=0,Temp=40.0C/0.0C,TW=3.45ms,App=4.52ms,GD=0.00ms,CPU&GPU=5.05ms,LCnt=8(DR0,LM0),GPU%=0.73,CPU%=0.39(W0.50),DSF=1.00,CFL=12.80/19.61,ICFLp95=16.67,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:48:48.115  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:48.157  1106 19451 W Tracking      : VIPER: Frame Tracking (0.036648910 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:48:48.269  1837 19384 I Vsync         : Vsync 9056:  2 x 11.14 ms (89.78 Hz, at 2040.128)
+04:48:48.347  1837 19384 I Vsync         : Vsync 9063:  2 x 11.14 ms (89.78 Hz, at 2040.205)
+04:48:48.361 10340 10548 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:48.402  1837 19384 I Vsync         : Vsync 9068:  2 x 11.14 ms (89.78 Hz, at 2040.261)
+04:48:48.505  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=494] Right: Could not retrieve 3dof fallback pose.
+04:48:48.569  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:48.667  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:48.670  1837 19384 I Vsync         : Vsync 9092:  2 x 11.14 ms (89.78 Hz, at 2040.529)
+04:48:48.703  1837 19384 I Vsync         : Vsync 9095:  2 x 11.14 ms (89.78 Hz, at 2040.562)
+04:48:48.825  1837 19384 I Vsync         : Vsync 9106:  2 x 11.14 ms (89.78 Hz, at 2040.684)
+04:48:48.979  1287 10025 W ProcessStats  : Tracking association SourceState{227910b com.oculus.systemux:SystemUX/10077 BTopFgs #12115} whose proc state 2 is better than process ProcessState{28c4be8 com.oculus.ocms/10046 pkg=com.oculus.ocms} proc state 3 (66 skipped)
+04:48:48.983 14153 22917 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:49.018  2979 19352 I ClientSharedTelemetryStats: App memory usage: PSS=44 MiB, PrivateDirty=26 MiB, PrivateClean=6 MiB, GPU=1.9/2.1 MiB (92% allocated)
+04:48:49.018  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=36,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.2C/0.0C,TW=4.12ms,App=5.24ms,GD=0.00ms,CPU&GPU=2.54ms,LCnt=8(DR0,LM0),GPU%=0.85,CPU%=0.42(W0.50),DSF=1.00,CFL=12.73/19.36,ICFLp95=15.72,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=4/4
+04:48:49.032  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:49.039  3152 19442 I ClientSharedTelemetryStats: App memory usage: PSS=664 MiB, PrivateDirty=613 MiB, PrivateClean=37 MiB, GPU=108.0/148.3 MiB (73% allocated)
+04:48:49.116  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:49.276  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=150] FMM: enabled: true; active: false
+04:48:49.310  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame  3013 camera 0] [HT] has_hand =  NO, irradiance_proxy =   4535.8, intensity =  104.3, exposure =  4.598ms, gain =    5
+04:48:49.311  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.23ms; Capture Latency P50: 14.96ms [arrival:14.36ms|engine:0.52ms|process:0.03ms]
+04:48:49.311  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 8.18ms; Capture Latency P95: 15.39ms [arrival:14.88ms|engine:0.71ms|process:0.08ms]
+04:48:49.311  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:48:49.368 10340 10548 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+04:48:49.424     0     0 I binder        : 22858:22858 ioctl 40046210 7fcb0599a4 returned -22
+04:48:49.507  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:48:49.604  3152  4685 W EPS           : burst buffer underrun
+04:48:49.608  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:49.620   911 19440 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 121/121/121, cam3: 121/121/121
+04:48:49.669  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:50.011  2979 19352 I VrApi         : FPS=91/90,Prd=0ms,Tear=0,Early=38,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.2C/0.0C,TW=4.16ms,App=5.32ms,GD=0.00ms,CPU&GPU=4.62ms,LCnt=8(DR0,LM0),GPU%=0.89,CPU%=0.41(W0.52),DSF=1.00,CFL=13.05/19.66,ICFLp95=16.54,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=3/6
+04:48:50.070  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:50.117  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:50.507  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:48:50.647  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:50.671  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:51.011  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=55,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2286MB,PLS=0,Temp=40.2C/0.0C,TW=4.07ms,App=5.42ms,GD=0.00ms,CPU&GPU=4.50ms,LCnt=8(DR0,LM0),GPU%=0.88,CPU%=0.36(W0.47),DSF=1.00,CFL=13.04/18.83,ICFLp95=15.99,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=4/4
+04:48:51.110  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:51.118  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:51.191  3688 11074 W msys          : W[S sync-state-machine]MSCStateMachineScheduleDelayedRetry(184)=>skipping the new retry with longer delay
+04:48:51.191  3688 11074 W msys          : W[S sync]_scheduleNextCursorRetry(608)=>skipping delayed retry due to state machine state decision
+04:48:51.339  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 105.032s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-7.516|-7.414|-7.240, Y=-1.952|-1.794|-1.638, Z=-6.137|-6.038|-5.967] [GyroMinMeanMax: X=-0.036|-0.016|0.006, Y=-0.030|-0.008|0.017, Z=-0.036|-0.005|0.023] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=105.032s, last log time=100.030s]
+04:48:51.343  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0x3ba4aecd3ddb7bb9 (L): [#Samples=2481] 105.036s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=7.902|7.994|8.034, Y=2.099|2.200|2.326, Z=-5.243|-5.184|-5.134] [GyroMinMeanMax: X=-0.006|0.006|0.021, Y=-0.013|0.001|0.015, Z=-0.019|0.001|0.019] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=105.036s, last log time=100.035s]
+04:48:51.510  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:48:51.586 10340 10340 E [SUI] SocialViewModel: Failed to fetch current party data
+04:48:51.607  3152  4685 W EPS           : burst buffer underrun
+04:48:51.620   911 19426 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 121/121/121, cam2: 119/120/119, cam3: 120/120/120
+04:48:51.672  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:51.689  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:52.012  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=57,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1555MHz,Free=2286MB,PLS=0,Temp=40.2C/0.0C,TW=4.08ms,App=5.42ms,GD=0.00ms,CPU&GPU=2.89ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.34(W0.42),DSF=1.00,CFL=13.08/17.58,ICFLp95=15.72,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:48:52.119  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:52.129  1044  1044 W ApplicationStat: type=1400 audit(0.0:6291): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+04:48:52.129  1044  1044 W ApplicationStat: type=1400 audit(0.0:6292): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+04:48:52.129  1044  1044 W ApplicationStat: type=1400 audit(0.0:6293): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+04:48:52.129  1044  1044 W ApplicationStat: type=1400 audit(0.0:6294): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+04:48:52.129  1044  1044 W ApplicationStat: type=1400 audit(0.0:6295): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+04:48:52.145  1106 19287 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 14.04% (702 / 5004 ms), Scalar Util: 41.15%, HVX Util: 24.49%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+04:48:52.145  1106 19287 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+04:48:52.145  1106 19287 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: GraphModule:136, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:0, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:0, a2e_boltnn_delegate:0, dd_boltnn_delegate:0, dd_boltnn_delegate:2
+04:48:52.153  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:52.487   911 19360 W FrameSetDispatcher: [worldTracking] Client pid=1106 (IOT): client is taking longer than 33ms to return FrameSets (5x in the past 6.500s)
+04:48:52.491  1106 19451 W Tracking      : VIPER: Frame Tracking (0.036789379 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:48:52.511  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:48:52.674  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:52.729  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:53.012  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=58,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.2C/0.0C,TW=3.98ms,App=5.42ms,GD=0.00ms,CPU&GPU=4.52ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.34(W0.47),DSF=1.00,CFL=13.02/17.50,ICFLp95=15.78,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=4/4
+04:48:53.061   919  1480 I EpsMixer      : [13] setTrackEnabled(0) session(41) track (57)
+04:48:53.075   919  1480 I EpsMixer      : [13] setTrackEnabled(1) session(41) track (57)
+04:48:53.119  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:53.189  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:53.513  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:48:53.611  3152  4685 W EPS           : burst buffer underrun
+04:48:53.636   911 19440 I libcamerahal  : [INSIGHTS][2.02s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 122/121/122, cam3: 120/120/120
+04:48:53.676  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:53.765  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:54.012  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=65,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.2C/0.0C,TW=3.95ms,App=5.42ms,GD=0.00ms,CPU&GPU=4.88ms,LCnt=8(DR0,LM0),GPU%=0.86,CPU%=0.34(W0.45),DSF=1.00,CFL=12.95/17.36,ICFLp95=15.70,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=4/4
+04:48:54.121  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:54.226  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:54.277  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=149] FMM: enabled: true; active: false
+04:48:54.311  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame  3163 camera 0] [HT] has_hand =  NO, irradiance_proxy =   3490.0, intensity =  115.4, exposure =  5.510ms, gain =    6
+04:48:54.311  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.23ms; Capture Latency P50: 14.96ms [arrival:14.35ms|engine:0.52ms|process:0.03ms]
+04:48:54.311  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 8.18ms; Capture Latency P95: 15.39ms [arrival:14.88ms|engine:0.70ms|process:0.08ms]
+04:48:54.311  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:48:54.355  1059  1643 D telemetry-statsd: Fetching statsd reports
+04:48:54.513  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=494] Right: Could not retrieve 3dof fallback pose.
+04:48:54.677  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:54.802  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:55.012  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=65,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.2C/0.0C,TW=3.96ms,App=5.43ms,GD=0.00ms,CPU&GPU=3.09ms,LCnt=8(DR0,LM0),GPU%=0.86,CPU%=0.37(W0.50),DSF=1.00,CFL=12.90/17.46,ICFLp95=15.68,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:48:55.031  3688  4163 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+04:48:55.031  3688  5637 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+04:48:55.033  3688  5645 V DGW           : V[streamSend:342] StreamGroupTransport stream send id=3, pubAckTimeout=30
+04:48:55.115  3688  4163 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+04:48:55.115  3688  4166 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+04:48:55.123  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:55.262  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:55.426     0     0 I binder        : 22870:22870 ioctl 40046210 7ff0d9f7e4 returned -22
+04:48:55.514  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:48:55.615  3152  4685 W EPS           : burst buffer underrun
+04:48:55.636   911 19440 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+04:48:55.679  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:55.838  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:56.012  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=68,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.2C/0.0C,TW=3.99ms,App=5.45ms,GD=0.00ms,CPU&GPU=2.34ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.34(W0.50),DSF=1.00,CFL=12.68/17.36,ICFLp95=15.57,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:48:56.123  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:56.301  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:56.339  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 110.033s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-7.545|-7.488|-7.433, Y=-1.694|-1.659|-1.629, Z=-6.033|-5.987|-5.947] [GyroMinMeanMax: X=-0.021|-0.014|-0.006, Y=-0.019|-0.007|0.004, Z=-0.017|-0.007|0.002] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=110.033s, last log time=105.032s]
+04:48:56.345  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0x3ba4aecd3ddb7bb9 (L): [#Samples=2481] 110.038s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=7.958|8.007|8.050, Y=2.081|2.124|2.171, Z=-5.245|-5.196|-5.154] [GyroMinMeanMax: X=0.000|0.005|0.011, Y=-0.006|0.002|0.011, Z=-0.009|-0.001|0.011] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=110.038s, last log time=105.036s]
+04:48:56.507 10340 10340 E [SUI] SocialViewModel: Failed to fetch current party data
+04:48:56.515  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:48:56.646  2230  2230 W TracingMuxer  : type=1400 audit(0.0:6296): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=18885 scontext=u:r:cms_app:s0 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0
+04:48:56.659  2230  2230 W TracingMuxer  : type=1400 audit(0.0:6297): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=18885 scontext=u:r:cms_app:s0 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0
+04:48:56.681  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:56.801   919  1480 I EpsMixer      : [13] setTrackEnabled(0) session(649) track (134)
+04:48:56.815   919  1480 I EpsMixer      : [13] setTrackEnabled(1) session(649) track (134)
+04:48:56.877  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:57.012  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=64,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.2C/0.0C,TW=3.97ms,App=5.45ms,GD=0.00ms,CPU&GPU=3.89ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.31(W0.33),DSF=1.00,CFL=12.78/17.45,ICFLp95=15.55,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:48:57.127  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:48:57.148  1106 19287 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 13.49% (675 / 5003 ms), Scalar Util: 39.74%, HVX Util: 23.16%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+04:48:57.148  1106 19287 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+04:48:57.148  1106 19287 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: GraphModule:136, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:0, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:0, a2e_boltnn_delegate:0, dd_boltnn_delegate:0, dd_boltnn_delegate:0
+04:48:57.338  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:57.512  3152  3716 I TREX          : Interface 'VirtualKeyboardClientInterface', version 1 was not found. Check debug build for more information.
+04:48:57.518  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:48:57.618  3152  4685 W EPS           : burst buffer underrun
+04:48:57.636   911 19440 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+04:48:57.683  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:57.704   911   984 I DUMPSYS_LOG   : {"additional_data":{"camera_fps":[{"fps":59.965185089567484,"frames":601,"id":0},{"fps":59.965185089567484,"frames":601,"id":1},{"fps":59.965185089567484,"frames":601,"id":2},{"fps":59.965185089567484,"frames":601,"id":3}]},"event":"CameraFPS","service":"SensorService","tid":"518345710384","ts":1735908537704089,"ts_proc":2049562386}
+04:48:57.913  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:57.930     0     0 W healthd       : battery l=42 v=3671 t=40.0 h=2 st=3 c=-1480956 fc=3759000 cc=1 chg=
+04:48:57.941   904   904 E android.hardware.power.stats-service.kona: :Failed to open file /sys/kernel/wifi/power_stats: No such file or directory
+04:48:57.941   904   904 E android.hardware.power.stats-service.kona: Failed to get results for WLAN
+04:48:57.943   904   904 E android.hardware.power.stats-service.kona: :Failed to open file /sys/kernel/wifi/power_stats: No such file or directory
+04:48:57.943   904   904 E android.hardware.power.stats-service.kona: Failed to get results for WLAN
+04:48:57.956  1287  1323 E system_server : Cannot obtain CPU frequency count
+04:48:57.956  1287  1323 E system_server : Cannot obtain CPU frequency count
+04:48:57.956  1287  1323 E system_server : Cannot obtain CPU frequency count
+04:48:57.956  1287  1323 E system_server : Cannot read thread CPU times for PID 1287
+04:48:57.998 14153 18097 I OpenGLRenderer: Davey! duration=9223369987026ms; Flags=0, FrameTimelineVsyncId=132814, IntendedVsync=2049828143035, Vsync=2049828143035, InputEventId=0, HandleInputStart=2049828987798, AnimationStart=2049828990350, PerformTraversalsStart=2049829440663, DrawStart=2049845704519, FrameDeadline=2049860476368, FrameInterval=2049828983736, FrameStartTime=11111111, SyncQueued=2049846046029, SyncStart=2049846098841, IssueDrawCommandsStart=2049846203373, SwapBuffers=2049847857331, FrameCompleted=9223372036854775807, DequeueBufferDuration=15521, QueueBufferDuration=614583, GpuCompleted=9223372036854775807, SwapBuffersCompleted=2049848778894, DisplayPresentTime=0, 
+04:48:58.012  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=67,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.2C/0.0C,TW=4.02ms,App=5.42ms,GD=0.00ms,CPU&GPU=3.03ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.33(W0.39),DSF=1.00,CFL=12.82/17.26,ICFLp95=15.53,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:48:58.129  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=497] Left: Could not retrieve 3dof fallback pose.
+04:48:58.373  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:58.519  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:48:58.684  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:58.950  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:48:59.012  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=66,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.0C/0.0C,TW=4.03ms,App=5.52ms,GD=0.00ms,CPU&GPU=4.02ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.48(W0.60),DSF=1.00,CFL=12.77/17.25,ICFLp95=15.49,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=4/4
+04:48:59.129  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:48:59.310  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=150] FMM: enabled: true; active: false
+04:48:59.344  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame  3314 camera 0] [HT] has_hand =  NO, irradiance_proxy =   3536.8, intensity =  115.3, exposure =  5.434ms, gain =    6
+04:48:59.344  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.23ms; Capture Latency P50: 14.96ms [arrival:14.35ms|engine:0.52ms|process:0.03ms]
+04:48:59.344  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 8.18ms; Capture Latency P95: 15.36ms [arrival:14.88ms|engine:0.70ms|process:0.08ms]
+04:48:59.344  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:48:59.410  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:48:59.520  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:48:59.624  3152  4685 W EPS           : burst buffer underrun
+04:48:59.636   911 19426 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 121/121/121, cam2: 120/120/120, cam3: 120/120/120
+04:48:59.685  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:48:59.988  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:00.013  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=66,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1555MHz,Free=2286MB,PLS=0,Temp=40.0C/0.0C,TW=4.02ms,App=5.41ms,GD=0.00ms,CPU&GPU=4.74ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.38(W0.50),DSF=1.00,CFL=12.82/17.32,ICFLp95=15.60,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=4/4
+04:49:00.038 10340 10776 I OpenGLRenderer: Davey! duration=9223369984984ms; Flags=0, FrameTimelineVsyncId=132831, IntendedVsync=2051869809571, Vsync=2051869809571, InputEventId=0, HandleInputStart=2051870105918, AnimationStart=2051870108106, PerformTraversalsStart=2051870358314, DrawStart=2051885583003, FrameDeadline=2051902142904, FrameInterval=2051870101491, FrameStartTime=11111111, SyncQueued=2051885863888, SyncStart=2051885944149, IssueDrawCommandsStart=2051886060034, SwapBuffers=2051887459722, FrameCompleted=9223372036854775807, DequeueBufferDuration=29167, QueueBufferDuration=438958, GpuCompleted=9223372036854775807, SwapBuffersCompleted=2051888086076, DisplayPresentTime=0, 
+04:49:00.131  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:49:00.449  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:00.521  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:49:00.688  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:01.013  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=66,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.0C/0.0C,TW=4.05ms,App=5.41ms,GD=0.00ms,CPU&GPU=3.83ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.37(W0.47),DSF=1.00,CFL=12.79/17.31,ICFLp95=15.53,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:49:01.026  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:01.132  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:49:01.342  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 115.035s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-7.536|-7.489|-7.444, Y=-1.701|-1.658|-1.622, Z=-6.021|-5.987|-5.940] [GyroMinMeanMax: X=-0.021|-0.014|-0.009, Y=-0.015|-0.006|0.002, Z=-0.015|-0.007|0.002] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=115.035s, last log time=110.033s]
+04:49:01.348  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0x3ba4aecd3ddb7bb9 (L): [#Samples=2481] 115.040s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=7.969|8.006|8.043, Y=2.080|2.123|2.171, Z=-5.243|-5.196|-5.145] [GyroMinMeanMax: X=0.000|0.005|0.011, Y=-0.006|0.002|0.009, Z=-0.009|-0.001|0.006] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=115.040s, last log time=110.038s]
+04:49:01.439     0     0 I binder        : 22887:22887 ioctl 40046210 7fc10c70d4 returned -22
+04:49:01.485 10340 10340 E [SUI] SocialViewModel: Failed to fetch current party data
+04:49:01.489  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:01.522  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:49:01.628  3152  4685 W EPS           : burst buffer underrun
+04:49:01.637   911 19449 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 121/121/121
+04:49:01.689  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:01.720   919  1480 I EpsMixer      : [13] setTrackEnabled(0) session(41) track (57)
+04:49:01.735   919  1480 I EpsMixer      : [13] setTrackEnabled(1) session(41) track (57)
+04:49:01.781   919  1480 I EpsMixer      : [13] setTrackEnabled(0) session(41) track (57)
+04:49:01.795   919  1480 I EpsMixer      : [13] setTrackEnabled(1) session(41) track (57)
+04:49:02.013  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=66,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2286MB,PLS=0,Temp=40.0C/0.0C,TW=3.99ms,App=5.42ms,GD=0.00ms,CPU&GPU=4.29ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.31(W0.42),DSF=1.00,CFL=12.80/17.38,ICFLp95=15.63,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:49:02.060   919  1480 I EpsMixer      : [13] setTrackEnabled(0) session(649) track (134)
+04:49:02.065  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:02.075   919  1480 I EpsMixer      : [13] setTrackEnabled(1) session(649) track (134)
+04:49:02.133  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:49:02.152  1106 19287 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 13.19% (659 / 5003 ms), Scalar Util: 38.27%, HVX Util: 21.59%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+04:49:02.152  1106 19287 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+04:49:02.152  1106 19287 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: GraphModule:136, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:0, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:0, a2e_boltnn_delegate:0, dd_boltnn_delegate:0, dd_boltnn_delegate:0
+04:49:02.523  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:49:02.524  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:02.691  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:02.837  2672  5427 I ClientSharedTelemetryStats: App memory usage: PSS=49 MiB, PrivateDirty=37 MiB, PrivateClean=5 MiB, GPU=2.9/4.1 MiB (72% allocated)
+04:49:03.013  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=68,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2286MB,PLS=0,Temp=40.0C/0.0C,TW=4.05ms,App=5.40ms,GD=0.00ms,CPU&GPU=4.10ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.34(W0.55),DSF=1.00,CFL=12.72/17.36,ICFLp95=15.60,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:49:03.102  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:03.134  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:49:03.480   919  1480 I EpsMixer      : [13] setTrackEnabled(0) session(41) track (57)
+04:49:03.495   919  1480 I EpsMixer      : [13] setTrackEnabled(1) session(41) track (57)
+04:49:03.524  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=494] Right: Could not retrieve 3dof fallback pose.
+04:49:03.562  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:03.637   911 19426 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 119/119/119
+04:49:03.644  3152  4685 W EPS           : burst buffer underrun
+04:49:03.693  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:04.013  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=68,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2286MB,PLS=0,Temp=40.0C/0.0C,TW=4.07ms,App=5.43ms,GD=0.00ms,CPU&GPU=3.31ms,LCnt=8(DR0,LM0),GPU%=0.87,CPU%=0.35(W0.42),DSF=1.00,CFL=12.78/17.56,ICFLp95=15.60,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:49:04.135  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:49:04.138  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:04.310  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=149] FMM: enabled: true; active: false
+04:49:04.377  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame  3465 camera 0] [HT] has_hand =  NO, irradiance_proxy =   3694.0, intensity =  115.4, exposure =  5.206ms, gain =    6
+04:49:04.377  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.23ms; Capture Latency P50: 14.96ms [arrival:14.36ms|engine:0.52ms|process:0.03ms]
+04:49:04.377  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 8.18ms; Capture Latency P95: 15.36ms [arrival:14.88ms|engine:0.70ms|process:0.08ms]
+04:49:04.377  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:49:04.441     0     0 I binder        : 22900:22900 ioctl 40046210 7fc28431d4 returned -22
+04:49:04.443     0     0 I binder        : 22896:22896 ioctl 40046210 7fc2a0b954 returned -22
+04:49:04.443     0     0 I binder        : 22898:22898 ioctl 40046210 7fd28c5944 returned -22
+04:49:04.452  1106  1267 I Tracking      : ANCHOR_MANAGER: Requesting that slam anchor clients dump their state.
+04:49:04.452  4175 19334 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+04:49:04.452  2672 19331 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 2 anchors
+04:49:04.452  3152 19327 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+04:49:04.452  1098 19329 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+04:49:04.452  4175 19363 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 2 anchors
+04:49:04.508     0     0 W audit         : audit_lost=4626 audit_rate_limit=5 audit_backlog_limit=64
+04:49:04.508     0     0 E audit         : rate limit exceeded
+04:49:04.525  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:49:04.605  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:04.694  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:05.013  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=68,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2286MB,PLS=0,Temp=40.0C/0.0C,TW=4.08ms,App=5.55ms,GD=0.00ms,CPU&GPU=3.14ms,LCnt=8(DR0,LM0),GPU%=0.88,CPU%=0.37(W0.52),DSF=1.00,CFL=12.94/17.34,ICFLp95=15.65,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=4/4
+04:49:05.043  3688  4163 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+04:49:05.044  3688  5639 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+04:49:05.046  3688  5644 V DGW           : V[streamSend:342] StreamGroupTransport stream send id=3, pubAckTimeout=30
+04:49:05.122  3688  4163 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+04:49:05.122  3688  5641 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+04:49:05.136  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:49:05.181  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:05.361   610   610 I servicemanager: Notifying apexservice they have clients: 0
+04:49:05.362   610   610 I BpBinder      : onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+04:49:05.358     0     0 I AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification apexservice has clients: 0
+04:49:05.358     0     0 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+04:49:05.358     0     0 I AidlLazyServiceRegistrar: Unregistered all clients and exiting
+04:49:05.361     0     0 I init          : Service 'apexd' (pid 22249) exited with status 0 oneshot service took 87.898003 seconds in background
+04:49:05.361     0     0 I init          : Sending signal 9 to service 'apexd' (pid 22249) process group...
+04:49:05.361     0     0 I libprocessgroup: Successfully killed process cgroup uid 0 pid 22249 in 0ms
+04:49:05.528  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:49:05.640  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:05.653   911 19449 I libcamerahal  : [INSIGHTS][2.02s] recv/ret/req heartbeat: cam0: 121/121/121, cam1: 120/120/120, cam2: 120/120/120, cam3: 122/122/122
+04:49:05.660  3152  4685 W EPS           : burst buffer underrun
+04:49:05.696  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:06.013  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=69,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2286MB,PLS=0,Temp=40.0C/0.0C,TW=4.10ms,App=5.44ms,GD=0.00ms,CPU&GPU=4.95ms,LCnt=8(DR0,LM0),GPU%=0.88,CPU%=0.38(W0.53),DSF=1.00,CFL=12.76/17.26,ICFLp95=15.49,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:49:06.137  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:49:06.200   919  1480 I EpsMixer      : [13] setTrackEnabled(0) session(41) track (57)
+04:49:06.215   919  1480 I EpsMixer      : [13] setTrackEnabled(1) session(41) track (57)
+04:49:06.221  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:06.263 10340 10340 E [SUI] SocialViewModel: Failed to fetch current party data
+04:49:06.344  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 120.037s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-7.517|-7.476|-7.433, Y=-1.722|-1.676|-1.629, Z=-6.051|-5.997|-5.958] [GyroMinMeanMax: X=-0.021|-0.013|-0.002, Y=-0.017|-0.006|0.002, Z=-0.017|-0.008|0.000] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=120.037s, last log time=115.035s]
+04:49:06.349  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0x3ba4aecd3ddb7bb9 (L): [#Samples=2481] 120.042s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=7.953|8.003|8.044, Y=2.081|2.135|2.183, Z=-5.255|-5.197|-5.135] [GyroMinMeanMax: X=-0.002|0.005|0.011, Y=-0.006|0.002|0.011, Z=-0.011|-0.001|0.006] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=120.042s, last log time=115.040s]
+04:49:06.529  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:49:06.681  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:06.697  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:06.740   919  1480 I EpsMixer      : [13] setTrackEnabled(0) session(41) track (57)
+04:49:06.755   919  1480 I EpsMixer      : [13] setTrackEnabled(1) session(41) track (57)
+04:49:06.860   919  1480 I EpsMixer      : [13] setTrackEnabled(0) session(41) track (57)
+04:49:06.875   919  1480 I EpsMixer      : [13] setTrackEnabled(1) session(41) track (57)
+04:49:07.013  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=65,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2286MB,PLS=0,Temp=40.0C/0.0C,TW=4.08ms,App=5.54ms,GD=0.00ms,CPU&GPU=4.70ms,LCnt=8(DR0,LM0),GPU%=0.88,CPU%=0.39(W0.50),DSF=1.00,CFL=12.92/17.32,ICFLp95=15.67,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=6/6
+04:49:07.128  3152  3716 I [SEO] ShellFrameAnalytics: ShellFrame frameFunction: 11052us/64424us, trace: 0us/21us, process commands: 115us/344us, system update: 446us/1100us, render 150us/859us, post render 0us/0us, input processing 795us/5223us, input dispatch 413us/1051us, stale frames: 5218, refresh rate: 90
+04:49:07.133  1059  1559 D telemetry     : SessionTelemetryReporter: power state locked mounted False
+04:49:07.135  1059  1559 D telemetry     : SessionTelemetryReporter: power state locked unmounted False
+04:49:07.138  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:49:07.157  1106 19287 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 13.23% (662 / 5004 ms), Scalar Util: 38.28%, HVX Util: 21.60%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+04:49:07.157  1106 19287 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+04:49:07.157  1106 19287 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: GraphModule:136, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:0, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:0, a2e_boltnn_delegate:0, dd_boltnn_delegate:0, dd_boltnn_delegate:0
+04:49:07.256  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:07.419     0     0 I binder        : 22920:22920 ioctl 40046210 7fd8d2c724 returned -22
+04:49:07.427   610   610 I servicemanager: Since 'apexservice' could not be found, trying to start it as a lazy AIDL service
+04:49:07.426     0     0 I init          : starting service 'apexd'...
+04:49:07.430     0     0 I init          : Control message: Processed ctl.interface_start for 'aidl/apexservice' from pid: 610 (/system/bin/servicemanager)
+04:49:07.440     0     0 I binder        : 22926:22926 ioctl 40046210 7fd2ba47e4 returned -22
+04:49:07.441     0     0 I apexd         : Scanning /system/apex for pre-installed ApexFiles
+04:49:07.442     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.neuralnetworks.capex
+04:49:07.442     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.media.swcodec.capex
+04:49:07.443     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.scheduling.apex
+04:49:07.443     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.mediaprovider.capex
+04:49:07.443     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.ipsec.capex
+04:49:07.443     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.wifi.capex
+04:49:07.444     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.apex.cts.shim.apex
+04:49:07.444     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.os.statsd.apex
+04:49:07.444     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.tethering.inprocess.capex
+04:49:07.444     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.sdkext.apex
+04:49:07.444     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.media.capex
+04:49:07.444     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.vndk.current.apex
+04:49:07.445     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.runtime.apex
+04:49:07.445     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.tzdata.apex
+04:49:07.445     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.resolv.capex
+04:49:07.445     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.conscrypt.apex
+04:49:07.445     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.adbd.capex
+04:49:07.445     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.extservices.capex
+04:49:07.446     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.art.capex
+04:49:07.446     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.appsearch.apex
+04:49:07.446     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.i18n.apex
+04:49:07.446     0     0 I apexd         : Found pre-installed APEX /system/apex/com.android.permission.capex
+04:49:07.446     0     0 I apexd         : Scanning /system_ext/apex for pre-installed ApexFiles
+04:49:07.446     0     0 W apexd         : /system_ext/apex does not exist. Skipping
+04:49:07.446     0     0 I apexd         : Scanning /product/apex for pre-installed ApexFiles
+04:49:07.446     0     0 I apexd         : Found pre-installed APEX /product/apex/com.meta.quest.apex
+04:49:07.446     0     0 I apexd         : Scanning /vendor/apex for pre-installed ApexFiles
+04:49:07.446     0     0 W apexd         : /vendor/apex does not exist. Skipping
+04:49:07.447     0     0 I apexd         : Scanning /odm/apex for pre-installed ApexFiles
+04:49:07.447     0     0 I apexd         : Found pre-installed APEX /odm/apex/com.meta.xr.apex
+04:49:07.447     0     0 I apexd         : Populating APEX database from mounts...
+04:49:07.447     0     0 I apexd         : Found "/apex/com.android.scheduling@319999900" backed by file /system/apex/com.android.scheduling.apex
+04:49:07.447     0     0 I apexd         : Found "/apex/com.android.sdkext@319999900" backed by file /system/apex/com.android.sdkext.apex
+04:49:07.447     0     0 I apexd         : Found "/apex/com.android.apex.cts.shim@1" backed by file /system/apex/com.android.apex.cts.shim.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.os.statsd@319999900" backed by file /system/apex/com.android.os.statsd.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.tzdata@319999900" backed by file /system/apex/com.android.tzdata.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.conscrypt@319999900" backed by file /system/apex/com.android.conscrypt.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.vndk.v32@1" backed by file /system/apex/com.android.vndk.current.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.meta.xr@675590588" backed by file /odm/apex/com.meta.xr.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.i18n@1" backed by file /system/apex/com.android.i18n.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.meta.quest@575308509" backed by file /product/apex/com.meta.quest.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.runtime@1" backed by file /system/apex/com.android.runtime.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.appsearch@300000000" backed by file /system/apex/com.android.appsearch.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.ipsec@319999900" backed by file /data/apex/decompressed/com.android.ipsec@319999900.decompressed.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.tethering@319999900" backed by file /data/apex/decompressed/com.android.tethering@319999900.decompressed.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.adbd@319999999" backed by file /data/apex/decompressed/com.android.adbd@319999999.decompressed.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.mediaprovider@319999910" backed by file /data/apex/decompressed/com.android.mediaprovider@319999910.decompressed.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.wifi@319999900" backed by file /data/apex/decompressed/com.android.wifi@319999900.decompressed.apex
+04:49:07.448     0     0 I apexd         : Found "/apex/com.android.media@319999900" backed by file /data/apex/decompressed/com.android.media@319999900.decompressed.apex
+04:49:07.449     0     0 I apexd         : Found "/apex/com.android.neuralnetworks@319999900" backed by file /data/apex/decompressed/com.android.neuralnetworks@319999900.decompressed.apex
+04:49:07.449     0     0 I apexd         : Found "/apex/com.android.permission@319999900" backed by file /data/apex/decompressed/com.android.permission@319999900.decompressed.apex
+04:49:07.449     0     0 I apexd         : Found "/apex/com.android.media.swcodec@319999900" backed by file /data/apex/decompressed/com.android.media.swcodec@319999900.decompressed.apex
+04:49:07.449     0     0 I apexd         : Found "/apex/com.android.art@319999900" backed by file /data/apex/decompressed/com.android.art@319999900.decompressed.apex
+04:49:07.449     0     0 I apexd         : Found "/apex/com.android.extservices@319999900" backed by file /data/apex/decompressed/com.android.extservices@319999900.decompressed.apex
+04:49:07.449     0     0 I apexd         : Found "/apex/com.android.resolv@319999900" backed by file /data/apex/decompressed/com.android.resolv@319999900.decompressed.apex
+04:49:07.449     0     0 I apexd         : 24 packages restored.
+04:49:07.449     0     0 I apexd         : Scanning /data/apex/active for data ApexFiles
+04:49:07.449     0     0 I AidlLazyServiceRegistrar: Registering service apexservice
+04:49:07.455   610   610 I BpBinder      : onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+04:49:07.456   610   610 I servicemanager: Tried to unregister apexservice, but there is about to be a client.
+04:49:07.452     0     0 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+04:49:07.453     0     0 I AidlLazyServiceRegistrar: Failed to unregister service apexservice (Status(-5, EX_ILLEGAL_STATE): '')
+04:49:07.486  3152  3716 I [SEO] ShellFrameAnalytics: Shell Heartbeat focusedPanelTimeSpent: {"31":60000} visibleTimeSpent: {"1":60000,"12":60000,"27":60000,"31":60000} inputTimeSpent: {"1":"{\"visible_gaze\":60000}","12":"{\"visible_gaze\":60000}","27":"{\"visible_gaze\":60000}","31":"{\"focus_gaze\":60000,\"visible_gaze\":60000}"} inputClickCount: {} mouseMoveTimeSpent: 0 mouseScrollTimeSpent: 0 physicalKeyboardConnectedTimeSpent: 0 physicalKeyboardTrackedTimeSpent: 0 quickActionsMenuActivations: 0 quickActionsMenuTimeSpent: 0 quickActionsMenuSessionLengths: [] quickActionsMenuSelections: {} handTrackingOptIn: 1 handTrackingAutoTransition: 1 directTouchTabletEnabled: 60000
+04:49:07.520  3152  3716 I TREX          : Interface 'VirtualKeyboardClientInterface', version 1 was not found. Check debug build for more information.
+04:49:07.532  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:49:07.621  1106 19456 I Tracking      : CONSTELLATION: ConstellationPerObjectTelemetryImuStats::populateEvent(): controller_device_id: 0x3ba4aecd3ddb7bb9, num_output_flyaways: 0, num_output_flyaways_v2: 0, num_output_flyaways_v3: 0, num_output_flyaways_v4: 0, imu_update_duration_p90: 5.604200123343617e-05
+04:49:07.645  1106 19456 I Tracking      : CONSTELLATION: ConstellationPerObjectTelemetryImuStats::populateEvent(): controller_device_id: 0xa8852534e203941a, num_output_flyaways: 0, num_output_flyaways_v2: 0, num_output_flyaways_v3: 0, num_output_flyaways_v4: 0, imu_update_duration_p90: 3.7500001781154424e-05
+04:49:07.649  1106 19456 I Tracking      : CONSTELLATION: ConstellationPerObjectTelemetryImuStats::populateEvent(): controller_device_id: 0x0, num_output_flyaways: 0, num_output_flyaways_v2: 0, num_output_flyaways_v3: 0, num_output_flyaways_v4: 0, imu_update_duration_p90: nan
+04:49:07.652  1106 19456 I Tracking      : CONSTELLATION: ConstellationPerObjectTelemetryImuStats::populateEvent(): controller_device_id: 0x0, num_output_flyaways: 0, num_output_flyaways_v2: 0, num_output_flyaways_v3: 0, num_output_flyaways_v4: 0, imu_update_duration_p90: nan
+04:49:07.654   911 19426 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 121/121/121, cam1: 121/121/121, cam2: 120/120/120, cam3: 120/120/120
+04:49:07.655  1106 19456 I Tracking      : NIMBLE:TelemetryAgg: NimbleTelemetryAggregator::populateTelemetry
+04:49:07.660  1106 19456 I Tracking      : NIMBLE:TelemetryAgg: NimbleTelemetryAggregator::populateTelemetry
+04:49:07.657     0     0 I binder_alloc  : 1059: pid 1106 spamming oneway? 10 buffers allocated for a total size of 372704
+04:49:07.665  1106 19456 I Tracking      : NIMBLE:TelemetryAgg: NimbleTelemetryAggregator::populateTelemetry
+04:49:07.661     0     0 I binder_alloc  : 1059: pid 1106 spamming oneway? 11 buffers allocated for a total size of 420688
+04:49:07.667     0     0 I binder        : 1106:1263 transaction failed 29201/-28, size 47884-0 line 3356
+04:49:07.671  1106 19456 I Tracking      : NIMBLE:TelemetryAgg: NimbleTelemetryAggregator::populateTelemetry
+04:49:07.671  1106  1263 E OsSdk         : Failed to report telemetry event. Error: Status(-129, EX_TRANSACTION_FAILED): 'FAILED_TRANSACTION: '
+04:49:07.671  1106  1263 E OsSdk         : could not send 'hands_environment_ml_periodic_events' to the telemetry service
+04:49:07.671  1106  1263 W OsSdk         : Failed to flush all events!
+04:49:07.672  3152  4685 W EPS           : burst buffer underrun
+04:49:07.675  1106 19456 I Tracking      : NIMBLE:TelemetryAgg: NimbleTelemetryAggregator::populateTelemetry
+04:49:07.688     0     0 I binder_alloc  : 1059: pid 3152 spamming oneway? 71 buffers allocated for a total size of 63808
+04:49:07.699  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:07.716   911   984 I DUMPSYS_LOG   : {"additional_data":{"camera_fps":[{"fps":60.025194183992582,"frames":601,"id":0},{"fps":60.025194183992582,"frames":601,"id":1},{"fps":60.025194183992582,"frames":601,"id":2},{"fps":60.025194183992582,"frames":601,"id":3}]},"event":"CameraFPS","service":"SensorService","tid":"518345710384","ts":1735908547716549,"ts_proc":2059574846}
+04:49:07.723  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:07.918     0     0 E syncboss_spi spi1.0: bad magic from MCU (value: 0xcacacaca, data_ready_irq: 1, wake_timer: 0, send_timer: 0, msg_to_send: 0)
+04:49:07.940     0     0 W healthd       : battery l=42 v=3669 t=40.0 h=2 st=3 c=-1481932 fc=3759000 cc=1 chg=
+04:49:08.013  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=69,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2286MB,PLS=0,Temp=40.0C/0.0C,TW=4.09ms,App=5.54ms,GD=0.00ms,CPU&GPU=4.68ms,LCnt=8(DR0,LM0),GPU%=0.88,CPU%=0.39(W0.50),DSF=1.00,CFL=12.89/17.32,ICFLp95=15.65,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:49:08.139  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:49:08.187   911 19360 W FrameSetDispatcher: [worldTracking] Client pid=1106 (IOT): client is taking longer than 33ms to return FrameSets (1x in the past 15.700s)
+04:49:08.190  1106 19451 W Tracking      : VIPER: Frame Tracking (0.036414483 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:49:08.305  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:08.484  1837 19384 I Vsync         : Vsync 10871:  2 x 11.13 ms (89.78 Hz, at 2060.343)
+04:49:08.486  1837  2721 I VrRuntimeService: RuntimeServiceSDKServer::SetGuardianSystemState: 3103331968
+04:49:08.486  2672  2719 I GuardianSystem: GuardianSDKServerStateSnapshot::Sync: Flags changed: 524288, 532480, SYSTEM_GUARDIAN_VALID to SYSTEM_GUARDIAN_VISIBLE,SYSTEM_GUARDIAN_VALID
+04:49:08.517  1837 19384 I Vsync         : Vsync 10874:  2 x 11.14 ms (89.78 Hz, at 2060.376)
+04:49:08.534  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:49:08.539  1837 19384 I Vsync         : Vsync 10876:  2 x 11.14 ms (89.78 Hz, at 2060.398)
+04:49:08.684  1837 19384 I Vsync         : Vsync 10889:  2 x 11.14 ms (89.78 Hz, at 2060.543)
+04:49:08.701  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:08.728  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=329] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:08.970  1106  1631 I Tracking      : VEGA_MAP_BUILDER: Created keyrig
+04:49:08.980  1106  1632 I Tracking      : MapperOperationsRuntimeIPCServer: Triggering Segment Changed Event - Segments: 1
+04:49:08.980  4175 19333 I [CT]          : SP:SU:SessionSegmentUploadManager: Segment Changed - UUID: 2faf4459-d669-766b-5b2b-e613a5a204c9  Type: 1
+04:49:08.980  4175 19333 I [CT]          : SP:SU:SessionSegmentQueue: Adding Segments: 1
+04:49:08.980  4175 19333 I [CT]          : SP:SU:SessionSegmentQueue: Adding Segment - UUID: 2faf4459-d669-766b-5b2b-e613a5a204c9  Type: 1  Index: 0  Size: 1
+04:49:08.986  1106  1631 I Tracking      : MapCullingHelpers: Culled 0 L1 nodes, 1 individual keyrigs, and 0 individual points
+04:49:09.001  1106  1632 W Tracking      : MapDB: Attempt to load with empty list.
+04:49:09.001  1106  1632 W Tracking      : MapDB: Attempt to save with empty list.
+04:49:09.021   911 19283 I SyncBossHAL   : [info   ] syncboss_hal_input_controller.c(64): 3ba4aecdxxxxxxxx: IMU 13 missed/60013 expected (PER 0.02%), 4 max consecutive drops
+04:49:09.023  2979 19352 I ClientSharedTelemetryStats: App memory usage: PSS=44 MiB, PrivateDirty=27 MiB, PrivateClean=6 MiB, GPU=1.9/2.1 MiB (92% allocated)
+04:49:09.023  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=46,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2299MB,PLS=0,Temp=40.0C/0.0C,TW=3.97ms,App=5.58ms,GD=0.00ms,CPU&GPU=6.30ms,LCnt=8(DR0,LM0),GPU%=0.89,CPU%=0.49(W0.58),DSF=1.00,CFL=12.93/18.11,ICFLp95=15.81,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=5/5
+04:49:09.045  3152 19442 I ClientSharedTelemetryStats: App memory usage: PSS=665 MiB, PrivateDirty=614 MiB, PrivateClean=37 MiB, GPU=108.0/148.3 MiB (73% allocated)
+04:49:09.140  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:49:09.169  1287  1713 W ProcessStats  : Tracking association SourceState{eb3d9b9 com.oculus.horizon/10087 BTopFgs #12145} whose proc state 2 is better than process ProcessState{d0041fe com.oculus.userserver2/10070 pkg=com.oculus.userserver2} proc state 3 (6 skipped)
+04:49:09.286   911 19283 E SyncBossHAL   : [error  ] syncboss_hal_jedi.c(102): Failed to send telemetry event for module jedi with error -22
+04:49:09.308  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:09.343  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=150] FMM: enabled: true; active: false
+04:49:09.377  1106 19937 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame  3615 camera 0] [HT] has_hand =  NO, irradiance_proxy =   2819.2, intensity =  103.5, exposure =  5.244ms, gain =    7
+04:49:09.378  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.23ms; Capture Latency P50: 14.95ms [arrival:14.36ms|engine:0.52ms|process:0.03ms]
+04:49:09.378  1106 19937 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 8.18ms; Capture Latency P95: 15.38ms [arrival:14.88ms|engine:0.68ms|process:0.08ms]
+04:49:09.378  1106 19937 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+04:49:09.396  1106  1631 I Tracking      : WifiCacheProvider: Updating wifi cache from map
+04:49:09.396  1106  1631 W Tracking      : MapDB: Attempt to save with empty list.
+04:49:09.465   911 19283 E SyncBossHAL   : [error  ] syncboss_hal_jedi.c(102): Failed to send telemetry event for module jedi with error -22
+04:49:09.490  1106 19451 W Tracking      : VIPER: Frame Tracking (0.035771931 [sec]) exceeded camera sampling time (0.033333333 [sec]).
+04:49:09.532   911 19283 I SyncBossHAL   : [info   ] syncboss_hal_input_controller.c(64): a8852534xxxxxxxx: IMU 31 missed/60031 expected (PER 0.05%), 3 max consecutive drops
+04:49:09.534  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:49:09.654   911 19449 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 119/119/119, cam1: 120/120/120, cam2: 121/121/121, cam3: 120/120/120
+04:49:09.688  3152  4685 W EPS           : burst buffer underrun
+04:49:09.702  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:09.731  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=659] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:10.014  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=47,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2299MB,PLS=0,Temp=40.0C/0.0C,TW=4.42ms,App=5.89ms,GD=0.36ms,CPU&GPU=7.05ms,LCnt=9(DR0,LM2),GPU%=0.98,CPU%=0.46(W0.56),DSF=1.00,CFL=13.02/19.50,ICFLp95=16.48,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:49:10.141  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:49:10.310  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:10.362   610   610 I servicemanager: Notifying apexservice they have clients: 1
+04:49:10.358     0     0 I AidlLazyServiceRegistrar: Process has 1 (of 1 available) client(s) in use after notification apexservice has clients: 1
+04:49:10.536  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:49:10.705  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:10.778  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=681] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:10.790  1837  2721 I VrRuntimeService: RuntimeServiceSDKServer::SetGuardianSystemState: 3103331968
+04:49:10.790  2672  2719 I GuardianSystem: GuardianSDKServerStateSnapshot::Sync: Flags changed: 532480, 524288, SYSTEM_GUARDIAN_VISIBLE,SYSTEM_GUARDIAN_VALID to SYSTEM_GUARDIAN_VALID
+04:49:10.934  1837 19384 I Vsync         : Vsync 11091:  2 x 11.14 ms (89.79 Hz, at 2062.793)
+04:49:11.014  2979 19352 I VrApi         : FPS=91/90,Prd=0ms,Tear=0,Early=39,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2299MB,PLS=0,Temp=40.0C/0.0C,TW=4.29ms,App=6.00ms,GD=0.41ms,CPU&GPU=10.75ms,LCnt=9(DR0,LM2),GPU%=0.99,CPU%=0.33(W0.40),DSF=1.00,CFL=13.21/17.76,ICFLp95=16.07,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/4
+04:49:11.046  1837 19384 I Vsync         : Vsync 11101:  2 x 11.14 ms (89.78 Hz, at 2062.905)
+04:49:11.142  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:49:11.272 10340 10340 E [SUI] SocialViewModel: Failed to fetch current party data
+04:49:11.346  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 125.038s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-7.544|-7.470|-7.396, Y=-1.789|-1.688|-1.630, Z=-6.049|-6.001|-5.948] [GyroMinMeanMax: X=-0.021|-0.013|0.002, Y=-0.017|-0.005|0.011, Z=-0.030|-0.009|0.004] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=125.038s, last log time=120.037s]
+04:49:11.352  1106 19355 I Tracking      : CONSTELLATION:IMU_STATUS: 0x3ba4aecd3ddb7bb9 (L): [#Samples=2481] 125.044s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=0.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=7.952|8.001|8.044, Y=2.080|2.143|2.202, Z=-5.245|-5.197|-5.144] [GyroMinMeanMax: X=-0.006|0.005|0.013, Y=-0.006|0.002|0.011, Z=-0.019|-0.001|0.009] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=125.044s, last log time=120.042s]
+04:49:11.390  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:11.538  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:49:11.592  1837 19384 I Vsync         : Vsync 11150:  2 x 11.14 ms (89.78 Hz, at 2063.450)
+04:49:11.654   911 19449 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 121/121/121, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+04:49:11.658  1837 19384 I Vsync         : Vsync 11156:  2 x 11.14 ms (89.78 Hz, at 2063.517)
+04:49:11.700  3152  4685 W EPS           : burst buffer underrun
+04:49:11.707  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:11.725  1837 19384 I Vsync         : Vsync 11162:  2 x 11.14 ms (89.78 Hz, at 2063.584)
+04:49:11.850  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=241] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:12.004  1837 19384 I Vsync         : Vsync 11187:  2 x 11.14 ms (89.78 Hz, at 2063.862)
+04:49:12.014  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=27,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2299MB,PLS=0,Temp=40.0C/0.0C,TW=3.77ms,App=5.49ms,GD=0.00ms,CPU&GPU=5.83ms,LCnt=9(DR0,LM2),GPU%=0.90,CPU%=0.36(W0.48),DSF=1.00,CFL=13.50/17.88,ICFLp95=16.12,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=0/3
+04:49:12.143  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=496] Left: Could not retrieve 3dof fallback pose.
+04:49:12.149  1837 19384 I Vsync         : Vsync 11200:  2 x 11.14 ms (89.78 Hz, at 2064.007)
+04:49:12.161  1106 19287 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 14.46% (723 / 5004 ms), Scalar Util: 44.22%, HVX Util: 27.25%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+04:49:12.161  1106 19287 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+04:49:12.161  1106 19287 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: GraphModule:136, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:0, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:0, a2e_boltnn_delegate:0, dd_boltnn_delegate:3, dd_boltnn_delegate:2
+04:49:12.394  1837 19384 I Vsync         : Vsync 11222:  2 x 11.14 ms (89.78 Hz, at 2064.252)
+04:49:12.425  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:12.472  1837 19384 I Vsync         : Vsync 11229:  2 x 11.14 ms (89.78 Hz, at 2064.330)
+04:49:12.540  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=496] Right: Could not retrieve 3dof fallback pose.
+04:49:12.708  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:12.886  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates
+04:49:13.014  2979 19352 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=54,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1171/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2299MB,PLS=0,Temp=40.0C/0.0C,TW=3.70ms,App=5.83ms,GD=0.00ms,CPU&GPU=4.22ms,LCnt=8(DR0,LM0),GPU%=0.88,CPU%=0.30(W0.47),DSF=1.00,CFL=13.01/19.71,ICFLp95=16.48,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=4/4
+04:49:13.087  3688  5642 D DGW           : D[operator():489] ConnectivityManager cleaning ping scheduler before sending ping
+04:49:13.087  3688  5642 V DGW           : V[sendPing:341] ConnectivityManager sending ping...
+04:49:13.087  3688  5642 V DGW           : V[sendPing:347] ConnectivityManager skip ping after ingress traffic
+04:49:13.087  3688  5642 V DGW           : V[onPingSuccess:372] ConnectivityManager ping succeeded.
+04:49:13.087  3688  5642 V DGW           : V[cancelPingTimers:549] ConnectivityManager cancel pings.
+04:49:13.087  3688  5642 D DGW           : D[schedulePing:484] ConnectivityManager schedule ping in 60000.
+04:49:13.087  3688  5642 D DGW           : D[drainPingCallbacks:357] ConnectivityManager drain ping callbacks.
+04:49:13.117  3152  3508 D [SEO] VrNotificationFeedManager: Creating GraphQL request to fetch notifications feed with params: {"sentSecondsAgo":30,"includedInFeed":"true","supportedByCaller":"true"}
+04:49:13.144  1106 19355 W Tracking      : CONSTELLATION_Left: [Throttled count=495] Left: Could not retrieve 3dof fallback pose.
+04:49:13.356  1837  2581 I ServiceInputManager: HANDTRACKING hand 1 status set to Tracked
+04:49:13.421     0     0 I binder        : 23138:23138 ioctl 40046210 7ff57ced94 returned -22
+04:49:13.465  2672  5107 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 2 slam anchors.
+04:49:13.468  1059  5808 D TelemetryService: Upload complete callback be triggered with result: 1
+04:49:13.489  1837  2581 I ServiceInputManager: HANDTRACKING hand 1 status set to OutOfView
+04:49:13.540  1106 19355 W Tracking      : CONSTELLATION_Right: [Throttled count=495] Right: Could not retrieve 3dof fallback pose.
+04:49:13.654   911 19415 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 119/119/119
+04:49:13.710  1837  2574 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+04:49:13.716  3152  4685 W EPS           : burst buffer underrun
+04:49:13.857  1837  2581 I ServiceInputManager: HANDTRACKING hand 1 status set to Tracked
+04:49:13.924  2672  2719 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=197] Skipping invalid anchorHandle when attempting to cache AnchorStates

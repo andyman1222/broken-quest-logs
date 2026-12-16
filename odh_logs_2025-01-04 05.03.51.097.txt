@@ -1,0 +1,1539 @@
+22:03:39.500   640   666 E SyncBossFW    : 440426 [error  ] {PLLH}: RX mask slot mismatch
+22:03:39.514  1713 17632 I Vsync         : Vsync 28309:  2 x 11.14 ms (89.79 Hz, at 443.545)
+22:03:39.514  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.514  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.547  1713 17632 I Vsync         : Vsync 28312:  2 x 11.14 ms (89.79 Hz, at 443.578)
+22:03:39.547  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.547  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.580  1713 17632 I Vsync         : Vsync 28315:  2 x 11.14 ms (89.79 Hz, at 443.612)
+22:03:39.580  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.580  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.614  1713 17632 I Vsync         : Vsync 28318:  2 x 11.14 ms (89.79 Hz, at 443.645)
+22:03:39.614  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.614  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.621  6902  7531 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:39.638  3097  4556 W EPS           : burst buffer underrun
+22:03:39.647  1713 17632 I Vsync         : Vsync 28321:  2 x 11.14 ms (89.79 Hz, at 443.678)
+22:03:39.647  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.647  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.681  1713 17632 I Vsync         : Vsync 28324:  2 x 11.14 ms (89.79 Hz, at 443.712)
+22:03:39.681  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.681  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.714  1713 17632 I Vsync         : Vsync 28327:  2 x 11.14 ms (89.78 Hz, at 443.745)
+22:03:39.714  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.714  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.748  1713 17632 I Vsync         : Vsync 28330:  2 x 11.14 ms (89.78 Hz, at 443.779)
+22:03:39.748  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.748  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.781  1713 17632 I Vsync         : Vsync 28333:  2 x 11.15 ms (89.78 Hz, at 443.812)
+22:03:39.781  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.781  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.809  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:39.809  3097  3653 W [SEO] AudioMixer: SpatialStream::SetReverbSendLevel: Failed to set reverb send level "button_press_3d"
+22:03:39.809  3097  4749 D AAudio        : AAudioStream_requestStart(s#16) called --------------
+22:03:39.809  3097  4749 D AAudioStream  : setState(s#16) from 10 to 3
+22:03:39.813   886 10499 I EffectsFactory: EffectCreate() create_effect
+22:03:39.814  3097  4749 D AAudio        : AAudioStream_requestStart(s#16) returned 0 ---------
+22:03:39.815  1713 17632 I Vsync         : Vsync 28336:  2 x 11.14 ms (89.79 Hz, at 443.846)
+22:03:39.815  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.815  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.833   918  1438 I EpsMixer      : [13] addTrack session(153) track(71)
+22:03:39.833  3097  4192 D AudioStreamLegacy: onAudioDeviceUpdate(deviceId = 2)
+22:03:39.833   918  1438 I EpsMixer      : [13] setTrackEnabled(1) session(153) track (71)
+22:03:39.848  1713 17632 I Vsync         : Vsync 28339:  2 x 11.14 ms (89.79 Hz, at 443.879)
+22:03:39.848  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.848  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.881  1713 17632 I Vsync         : Vsync 28342:  2 x 11.14 ms (89.79 Hz, at 443.913)
+22:03:39.881  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.881  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.914  3097  4939 D AAudioStream  : setState(s#16) from 3 to 4
+22:03:39.914  3097  4939 D AudioStreamLegacy: processCallbackCommon() callback returned AAUDIO_CALLBACK_RESULT_STOP
+22:03:39.914  3097  4749 D AAudio        : AAudioStream_requestStop(s#16) called
+22:03:39.914  3097  4939 D AAudioStream  : setState(s#16) from 4 to 9
+22:03:39.914  3097  4939 D AudioTrack    : stop(32): called with 4810 frames delivered
+22:03:39.915  3097  4939 D AAudioStream  : setState(s#16) from 9 to 10
+22:03:39.915  1713 17632 I Vsync         : Vsync 28345:  2 x 11.13 ms (89.78 Hz, at 443.946)
+22:03:39.915  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.915  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.948  1713 17632 I Vsync         : Vsync 28348:  2 x 11.14 ms (89.78 Hz, at 443.979)
+22:03:39.948  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.948  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:39.953   918  1438 I EpsMixer      : [13] setTrackEnabled(0) session(153) track (71)
+22:03:39.981  1713 17632 I Vsync         : Vsync 28351:  2 x 11.14 ms (89.78 Hz, at 444.013)
+22:03:39.982  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:39.982  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.012  3097  3653 W [SEO] AudioMixer: SpatialStream::SetReverbSendLevel: Failed to set reverb send level "920031210."
+22:03:40.013  3097  4749 D AAudio        : AAudioStream_requestStart(s#15) called --------------
+22:03:40.013  3097  4749 D AAudioStream  : setState(s#15) from 10 to 3
+22:03:40.015  1713 17632 I Vsync         : Vsync 28354:  2 x 11.14 ms (89.78 Hz, at 444.046)
+22:03:40.016   918  1438 I EpsMixer      : [13] removeTrack session(153) track(71)
+22:03:40.016  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.016  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.017  1134  2346 D VrFocus       : onForegroundActivitiesChanged: uid: 10077, pid: 22701, fg: 0, display main: 0, secondary: 0
+22:03:40.019  1289 12081 W ActivityManager: Package for pid 918: no process record found
+22:03:40.021  1116  1545 I MRSS          : MIXEDREALITY: MrServiceController: VrFocusManager::Top Activity Changed, topActivity now is: 'com.oculus.shellenv', immersiveApp now is: 'com.oculus.shellenv'.
+22:03:40.023 22679 22679 I PanelService  : Quitting application by notifying shell of intent to close via 'quitAndHide'
+22:03:40.028   886 10499 I EffectsFactory: EffectCreate() create_effect
+22:03:40.030  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2250MB,PLS=0,Temp=42.7C/0.0C,TW=3.68ms,App=2.44ms,GD=0.00ms,CPU&GPU=3.21ms,LCnt=11(DR0,LM0),GPU%=0.59,CPU%=0.38(W0.45),DSF=1.00,CFL=15.49/19.75,ICFLp95=18.06,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:40.031  3097  4749 D AAudio        : AAudioStream_requestStart(s#15) returned 0 ---------
+22:03:40.031 22701 22701 I [SUI] BugReporterActivity: onStop() with the instance: com.oculus.panelapp.bugreporter.BugReporterActivity@7b6062d
+22:03:40.031  3097  3653 I [SEO] PanelAppHostComponent: Exiting panel application 18 (com.oculus.systemux/com.oculus.panelapp.bugreporter.BugReporterActivity) on next frame with reason App Closed.
+22:03:40.031 22679 22679 I PanelService  : Quitting application by notifying shell of intent to close via 'quitAndHide'
+22:03:40.033  3097  3653 I [SEO] PanelAppHostComponent: ExitNextFrame triggered on panel com.oculus.systemux/com.oculus.panelapp.bugreporter.BugReporterActivity:18 for reason App Closed
+22:03:40.033  1289  1384 I InputDispatcher: Dropping event because there is no touchable window or gesture monitor at (300, 468) in display 43.
+22:03:40.033 22701 22701 I BackgroundThreadExecutor: Shutting down background executor service for owner: com.oculus.panelapp.bugreporter.BugReporterActivity@7b6062d
+22:03:40.033  3097  4192 D AudioStreamLegacy: onAudioDeviceUpdate(deviceId = 2)
+22:03:40.033 22701 22701 E UiThreadExecutor: No UiThreadExecutor instance found to destroy for owner: com.oculus.panelapp.bugreporter.BugReporterActivity@7b6062d
+22:03:40.034 22701 22701 E BackgroundThreadExecutor: No BackgroundThreadExecutor instance found to destroy for owner: com.oculus.panelapp.bugreporter.BugReporterActivity@7b6062d
+22:03:40.034   918  1438 I EpsMixer      : [13] addTrack session(145) track(70)
+22:03:40.034   918  1438 I EpsMixer      : [13] setTrackEnabled(1) session(145) track (70)
+22:03:40.034 22701 22701 E UiThreadExecutor: No UiThreadExecutor instance found to destroy for owner: com.oculus.panelapp.bugreporter.BugReporterActivity@7b6062d
+22:03:40.034 22701 22701 E BackgroundThreadExecutor: No BackgroundThreadExecutor instance found to destroy for owner: com.oculus.panelapp.bugreporter.BugReporterActivity@7b6062d
+22:03:40.034 22701 22701 I [SUI] BugReporterActivity: onDestroy() with the instance: com.oculus.panelapp.bugreporter.BugReporterActivity@7b6062d
+22:03:40.036  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:40.040  1289  5679 W InputManager-JNI: Input channel object '2040363 com.oculus.systemux/com.oculus.panelapp.bugreporter.BugReporterActivity (client)' was disposed without first being removed with the input manager!
+22:03:40.042  3097  3653 I [SEO] VrShellDesktopBase: Remove panelApp: com.oculus.systemux/com.oculus.panelapp.bugreporter.BugReporterActivity from monitor 3
+22:03:40.042  3097  3653 I [SEO] PanelAppsManager: com.oculus.systemux/com.oculus.panelapp.bugreporter.BugReporterActivity:18 will be destroyed
+22:03:40.042  3097  3653 I [SEO] PanelAppHostComponent: PanelAppHost _onDestroyed, panel 18 (com.oculus.systemux/com.oculus.panelapp.bugreporter.BugReporterActivity)
+22:03:40.042  3097  3653 I [SEO] PanelAppHostComponent: Panel app 18 (com.oculus.systemux/com.oculus.panelapp.bugreporter.BugReporterActivity) changing state from foreground to shutdown
+22:03:40.042  3097  3653 D [UNSET] ShellApplication: Unbinding service for panel app id 18
+22:03:40.043 22679 22679 D CppPanelService: onDestroy()
+22:03:40.047 22679 22679 I PanelService  : VR Shell socket closed(ECONNRESET); shutting down fd: 52
+22:03:40.047  3097  3653 D [UNSET] ShellApplication: removeVolumetricWindow with id android.os.BinderProxy@8152c25
+22:03:40.047 22679 22679 I PanelService  : Quitting application via hardExit flag. Shutting down fd 52.
+22:03:40.047 22679 22679 I VrDesktopPanelApp: Destroy
+22:03:40.047 22679 22679 D VrDesktopPanelApp-Java: destroyActivityContainer: app=ComponentInfo{com.oculus.systemux/com.oculus.panelapp.bugreporter.BugReporterActivity}
+22:03:40.048  3097  3653 I [SEO] DesktopFocusManager: Notifying panel with id:1, component:com.oculus.explore/com.oculus.explore.PanelService of isFocused:1
+22:03:40.048  3097  3653 I [SEO] DesktopFocusManager: Focused panel changed from 18 to 1
+22:03:40.049   995 14824 W surfaceflinger: reached BBinder::getInterfaceDescriptor (this=0xb400007332400350)
+22:03:40.049  1713 17632 I Vsync         : Vsync 28357:  2 x 11.17 ms (89.76 Hz, at 444.080)
+22:03:40.049  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.049  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.050  1289 10279 I ActivityManager: Killing 10077:com.android.keychain/1000 (adj 985): empty #17
+22:03:40.052  1289  7882 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"VrDesktopDisplay@215419742": uniqueId="virtual:android,1000,VrDesktopDisplay@215419742,0", 500 x 800, modeId 126, defaultModeId 126, supportedModes [{id=126, width=500, height=800, fps=60.0, alternativeRefreshRates=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 200, 200.0 x 200.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, owner android (uid 1000), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_OWN_CONTENT_ONLY}
+22:03:40.053  1289  7882 I LogicalDisplayMapper: Removing display: 43
+22:03:40.054  2480  5185 I VrGuardianService: com.oculus.vrshell -> GuardianSDKServer::SetGuardianHitDialog 0
+22:03:40.055  3097  3653 I [SEO] PanelAppOSLifecycleNotificationManager: Sending frameState isForeground:0 to OS for app com.oculus.vrshell.desktop/com.oculus.vrshell.desktop.PanelService
+22:03:40.055  3097  3653 D [UNSET] ShellApplication: Setting boost to false for foreground panel service com.oculus.vrshell.desktop/com.oculus.vrshell.desktop.PanelService
+22:03:40.057  1289  1319 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 10077 in 6ms
+22:03:40.061  1289  1307 W WindowManager : removeAppToken: Attempted to remove non-existing token: Token{e748783 ActivityRecord{2127939 u0 com.oculus.systemux/com.oculus.panelapp.bugreporter.BugReporterActivity t19 f} isExiting}}
+22:03:40.061  1289  1316 W UsageStatsService: Unexpected activity event reported! (com.oculus.systemux/com.oculus.panelapp.bugreporter.BugReporterActivity event : 23 instanceId : 242517891)
+22:03:40.061  1289 10279 W ActivityManager: setIsForegroundPanelService: ComponentInfo{com.oculus.vrshell.desktop/com.oculus.vrshell.desktop.PanelService} not found
+22:03:40.062  1289 12081 W InputManager-JNI: Input channel object '3264065 com.oculus.android_panel_app.AndroidPanelLayer-com.oculus.vrshell-controlbar12 (client)' was disposed without first being removed with the input manager!
+22:03:40.064  3097  3653 W REFLECT [RUNTIMEIPC]: CallServerRPC FAILED: destroyMicroUiTextureReference. Error Code: 8
+22:03:40.064  3097  3653 D [SEO] ShellInputFilter: Policy updated : Mouse=InputDevicePolicy{mInputMode='SYSTEM', mDispatchType='SHELL_IPC} Keyboard=InputDevicePolicy{mInputMode='SYSTEM', mDispatchType='SHELL_IPC} Gamepad=InputDevicePolicy{mInputMode='CAPTURED', mDispatchType='SHELL_IPC}
+22:03:40.066   995 14824 W surfaceflinger: reached BBinder::getInterfaceDescriptor (this=0xb400007332400c80)
+22:03:40.067  6902  4358 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.systemux
+22:03:40.067   874   874 I Zygote        : Process 10077 exited due to signal 9 (Killed)
+22:03:40.068  1289 12082 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"com.oculus.android_panel_app.AndroidPanelLayer-com.oculus.vrshell-controlbar12": uniqueId="virtual:com.oculus.vrshell,10040,com.oculus.android_panel_app.AndroidPanelLayer-com.oculus.vrshell-controlbar12,0", 500 x 50, modeId 128, defaultModeId 128, supportedModes [{id=128, width=500, height=50, fps=60.0, alternativeRefreshRates=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 200, 200.0 x 200.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, owner com.oculus.vrshell (uid 10040), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+22:03:40.068  1289 12082 I LogicalDisplayMapper: Removing display: 44
+22:03:40.070  1289  1384 I InputDispatcher: Erasing monitor PointerEventDispatcher44 (server) on display 44, pid=1289
+22:03:40.070  3097  3097 I AndroidPanelApp: HideLayer(controlbar12, shape: 2, shouldMinimizeLayer: true)
+22:03:40.070  3097  3097 I AndroidPanelApp: Processing pending hide layer for layer controlbar12.
+22:03:40.075  3097  3653 I [SEO] PanelAppHostComponent: Setting panel layer visibility of layer "controlbar12" to invisible, panel 6 (com.oculus.vrshell/com.oculus.panelapp.controlbar.ControlBarPanelService)
+22:03:40.075  3097  3653 I [SEO] PanelAppHostComponent: Resize layer controlbar12 to size 1 x 1 shape: 2 stereo: 0, panel 6 (com.oculus.vrshell/com.oculus.panelapp.controlbar.ControlBarPanelService)
+22:03:40.075  3097  3653 I [SEO] PanelRenderLayer: ResetSurface controlbar12 1 x 1 - shape:2 stereo:0
+22:03:40.075  1713  4499 I VrRuntimeService: UpdateAndroidSurfaceSwapChainDimensions: 119: 1x1
+22:03:40.075  3097  3653 I VrRuntimeClient: SetTextureSwapChainSamplerState: No change in sampler state.
+22:03:40.078  3097  3653 I Shell         : ShellEnv-Ipc: DestroySwapChain: enqueing swapchain for destroy 50
+22:03:40.078  3097  3653 I OpenXR_GPUMemTrace: Swapchain deletion destroy id=196, idx=0
+22:03:40.078  3097  3653 I SwapChain_Vulkan_Memory_Export: DestroyImportedTextureResourcesVulkan: Destroy imported foveation resources: 0x7745d8c860
+22:03:40.078  1713  4499 I VrRuntimeService: DestroySwapChain: swapchain=196
+22:03:40.079  3097  3653 I OpenXR_GPUMemTrace: Swapchain deletion destroy id=189, idx=0
+22:03:40.079  3097  3653 I OpenXR_GPUMemTrace: Swapchain deletion destroy id=189, idx=1
+22:03:40.079  3097  3653 I OpenXR_GPUMemTrace: Swapchain deletion destroy id=189, idx=2
+22:03:40.080  3097  3653 I SwapChain_Vulkan_Memory_Export: DestroyImportedTextureResourcesVulkan: Destroy imported foveation resources: 0x7745d8d660
+22:03:40.080  1713  4499 I VrRuntimeService: DestroySwapChain: swapchain=189
+22:03:40.082  1713 17632 I Vsync         : Vsync 28360:  2 x 11.14 ms (89.81 Hz, at 444.113)
+22:03:40.083  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.083  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.114  3097  4927 D AAudioStream  : setState(s#15) from 3 to 4
+22:03:40.115  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.115  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.116  6661  9187 E native.assistant: xplat/assistant/oacr/core/network/distribgw/AssistantDGWConnection.cpp:596 DGWStream error: TransientError domain: TigonLigerErrorDomain code: 18 detail: Got error=LocalError: Idle timeout, Idle timeout, num non control streams: 1 for connectionId: 9726012a-b92b-4751-84b4-90951ee0eb84
+22:03:40.117  6661  9187 W native.assistant: xplat/assistant/oacr/core/network/AssistantConnectionManager.cpp:255 Connection Disconnected with Error=TransientError domain: TigonLigerErrorDomain code: 18 detail: Got error=LocalError: Idle timeout, Idle timeout, num non control streams: 1, errorType=0, ConnectionID=9726012a-b92b-4751-84b4-90951ee0eb84
+22:03:40.123  1289  2958 E FbPermission  : FBPermission 'com.oculus.auth.fbpermission.USE_ACCOUNTS_META_INTERNAL_ONLY' was not granted to package 'com.oculus.assistant' by package AppIdentity{uid=1000, packageNames=[android], sha2=Vbp2NjfUrxP3oENKQRG8ePxWU-Z-ShV2n0jLNhU21Vc, version=12, domain=null}
+22:03:40.123  1289  2958 E FbPermission  : com.facebook.secure.trustedapp.exception.FbPermissionException: Failed to get provider package signature
+22:03:40.123  1289  2958 E FbPermission  : at com.facebook.secure.trustedapp.JsonFbPermissions.assertFbPermission(JsonFbPermissions.java:209)
+22:03:40.123  1289  2958 E FbPermission  : at com.facebook.secure.trustedapp.FbPermission.assertFbPermission(FbPermission.java:187)
+22:03:40.123  1289  2958 E FbPermission  : at com.facebook.secure.trustedapp.FbPermission.checkFbPermission(FbPermission.java:81)
+22:03:40.123  1289  2958 E FbPermission  : at oculus.internal.FbPermissionCheckerService$LocalService.checkFbPermission(FbPermissionCheckerService.java:26)
+22:03:40.123  1289  2958 E FbPermission  : at com.android.server.accounts.AccountManagerService.resolveAccountVisibility(AccountManagerService.java:752)
+22:03:40.123  1289  2958 E FbPermission  : at com.android.server.accounts.AccountManagerService.filterAccounts(AccountManagerService.java:6151)
+22:03:40.123  1289  2958 E FbPermission  : at com.android.server.accounts.AccountManagerService.getAccountsFromCache(AccountManagerService.java:6264)
+22:03:40.123  1289  2958 E FbPermission  : at com.android.server.accounts.AccountManagerService.getAccountsInternal(AccountManagerService.java:4583)
+22:03:40.123  1289  2958 E FbPermission  : at com.android.server.accounts.AccountManagerService.getAccountsAsUserForPackage(AccountManagerService.java:4563)
+22:03:40.123  1289  2958 E FbPermission  : at com.android.server.accounts.AccountManagerService.getAccountsAsUser(AccountManagerService.java:4502)
+22:03:40.123  1289  2958 E FbPermission  : at android.accounts.IAccountManager$Stub.onTransact(IAccountManager.java:507)
+22:03:40.123  1289  2958 E FbPermission  : at com.android.server.accounts.AccountManagerService.onTransact(AccountManagerService.java:1161)
+22:03:40.123  1289  2958 E FbPermission  : at android.os.Binder.execTransactInternal(Binder.java:1179)
+22:03:40.123  1289  2958 E FbPermission  : at android.os.Binder.execTransact(Binder.java:1143)
+22:03:40.123  1289  2958 E FbPermission  : Caused by: com.facebook.secure.trustedapp.exception.FbPermissionException: Permission 'com.oculus.auth.fbpermission.USE_ACCOUNTS_META_INTERNAL_ONLY' is not contained in the set of permissions granted
+22:03:40.123  1289  2958 E FbPermission  : at com.facebook.secure.trustedapp.FbPermissionGrants.assertGranted(FbPermissionGrants.java:90)
+22:03:40.123  1289  2958 E FbPermission  : at com.facebook.secure.trustedapp.JsonFbPermissions.assertFbPermission(JsonFbPermissions.java:201)
+22:03:40.123  1289  2958 E FbPermission  : ... 13 more
+22:03:40.132  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:40.136  1713 17632 V CompositorUtil: TryDelete: Deleting 2 swapchains
+22:03:40.136  1713 17632 V Context       : QueryVersion() - Context Version: 3.2
+22:03:40.136  1713 17632 V CompositorUtil: SwapChainDeferDeletion: destroying texture swap chain id=189 ptr=0x774a9e1600, client id=3
+22:03:40.138  1713 17632 I SwapChain_Vulkan_Foveated: CreateTextureSwapChainFoveationVulkan: Destroyed foveation resources
+22:03:40.138  1713 17632 V CompositorUtil: SwapChainDeferDeletion: destroying texture swap chain id=196 ptr=0x7765f34600, client id=3
+22:03:40.138  1713 17632 I SwapChain_Vulkan_Foveated: CreateTextureSwapChainFoveationVulkan: Destroyed foveation resources
+22:03:40.138  1713 17632 I Vsync         : Vsync 28365:  2 x 11.14 ms (89.80 Hz, at 444.169)
+22:03:40.148  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.149  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.166     0     0 I binder        : 4389:4389 ioctl 40046210 7ffed4a664 returned -22
+22:03:40.182  1713 17632 I Vsync         : Vsync 28369:  2 x 11.14 ms (89.80 Hz, at 444.213)
+22:03:40.182  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.182  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.215  1713 17632 I Vsync         : Vsync 28372:  2 x 11.14 ms (89.80 Hz, at 444.246)
+22:03:40.215  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.216  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.249  1713 17632 I Vsync         : Vsync 28375:  2 x 11.14 ms (89.79 Hz, at 444.280)
+22:03:40.249  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.249  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.282  1713 17632 I Vsync         : Vsync 28378:  2 x 11.14 ms (89.79 Hz, at 444.313)
+22:03:40.282  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.282  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.316  1713 17632 I Vsync         : Vsync 28381:  2 x 11.14 ms (89.79 Hz, at 444.347)
+22:03:40.316  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.316  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.349  1713 17632 I Vsync         : Vsync 28384:  2 x 11.14 ms (89.79 Hz, at 444.380)
+22:03:40.349  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.349  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.356  1071 21054 I OMX-VENC      : venc_dev: stats: avg. fps 29.94, bitrate 9297835
+22:03:40.382  1713 17632 I Vsync         : Vsync 28387:  2 x 11.14 ms (89.79 Hz, at 444.414)
+22:03:40.383  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.383  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.408   640   666 E SyncBossFW    : 441334 [error  ] {PLLH}: RX mask slot mismatch
+22:03:40.416  1713 17632 I Vsync         : Vsync 28390:  2 x 11.14 ms (89.79 Hz, at 444.447)
+22:03:40.416  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.416  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.449  1713 17632 I Vsync         : Vsync 28393:  2 x 11.14 ms (89.79 Hz, at 444.480)
+22:03:40.449  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.449  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.478  1289  2958 W ProcessStats  : Tracking association SourceState{289e406 com.oculus.systemux:SystemUX/10077 BTopFgs #5315} whose proc state 2 is better than process ProcessState{ad41ac7 com.oculus.ocms/10046 pkg=com.oculus.ocms} proc state 3 (15 skipped)
+22:03:40.481 11819 11965 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:40.483  1713 17632 I Vsync         : Vsync 28396:  2 x 11.14 ms (89.79 Hz, at 444.514)
+22:03:40.483  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.483  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.491  1129 17721 I Tracking      : Vega: [INSIGHTS] Mode=DescriptorVega,6DoF,Agg=15s,Inl=11,33,44,Mem=131.7,FrameDur=13.0,23.8,PoseLat=2.5,6.1,CamImuLat=14.0,14.8,Jit=0.0,0.2,Drops(Cam=0,IMU=0),MeanIr=147.3,Exp(13.0ms,g=15,I=42)(13.0ms,g=15,I=9)(13.0ms,g=15,I=16)(13.0ms,g=15,I=48)
+22:03:40.491  1129 17721 W Tracking      : Vega: Images too dark, Environment trending to dark, 
+22:03:40.516  1713 17632 I Vsync         : Vsync 28399:  2 x 11.14 ms (89.79 Hz, at 444.547)
+22:03:40.516  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.516  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.525  2098  2435 D ControllerManagement: P2p group not formed. No need to switch band.
+22:03:40.528  6661  6661 I OacrNetworkUtil: new network status 1
+22:03:40.528  6661  6661 I OacrNetworkUtil: new network status 1
+22:03:40.549  1713 17632 I Vsync         : Vsync 28402:  2 x 11.14 ms (89.79 Hz, at 444.581)
+22:03:40.550  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.550  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.583  1713 17632 I Vsync         : Vsync 28405:  2 x 11.14 ms (89.79 Hz, at 444.614)
+22:03:40.583  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.583  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.616  1713 17632 I Vsync         : Vsync 28408:  2 x 11.14 ms (89.79 Hz, at 444.647)
+22:03:40.616  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.616  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.625  6902  7458 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:40.650  1713 17632 I Vsync         : Vsync 28411:  2 x 11.14 ms (89.79 Hz, at 444.681)
+22:03:40.650  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.650  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.683  1713 17632 I Vsync         : Vsync 28414:  2 x 11.14 ms (89.78 Hz, at 444.714)
+22:03:40.683  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.683  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.717  1713 17632 I Vsync         : Vsync 28417:  2 x 11.14 ms (89.79 Hz, at 444.748)
+22:03:40.717  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.717  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.750  1713 17632 I Vsync         : Vsync 28420:  2 x 11.14 ms (89.78 Hz, at 444.781)
+22:03:40.750  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.750  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.783  1713 17632 I Vsync         : Vsync 28423:  2 x 11.14 ms (89.78 Hz, at 444.815)
+22:03:40.784  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.784  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.791  1713  4499 I VrRuntimeService: CreateSwapChain: 742127190
+22:03:40.791  1713  4499 I VrRuntimeService: CreateSwapChain: api:vk 0 0x2b 64 64 1 1 1 4 3
+22:03:40.791  1713  2013 I @@@           : surface: SUCCESS posting result to queue
+22:03:40.792  1713  4499 I VrRuntimeServer: CreateTextureSwapChain: result importswapchainfromdevice 1
+22:03:40.792  3097  3653 I SwapChain_Vulkan_Memory_Export: Imported texture has requirements 3, ends up index 0
+22:03:40.792  3097  3653 I OpenXR_GPUMemTrace: Swapchain creation, id=197, idx=0, MemoryAllocationSize: 25 KB
+22:03:40.816  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:40.817  1713 17632 I Vsync         : Vsync 28426:  2 x 11.14 ms (89.78 Hz, at 444.848)
+22:03:40.817  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.817  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.850  1713 17632 I Vsync         : Vsync 28429:  2 x 11.14 ms (89.79 Hz, at 444.882)
+22:03:40.850  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.850  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.867  1129  2045 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 441.790s | [FusionTracked=1.000, OutputTracked=1.000, OutputValid=1.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-6.520|-2.231|1.167, Y=-5.074|0.804|3.245, Z=-10.582|-9.080|-6.420] [GyroMinMeanMax: X=-2.184|-0.014|1.312, Y=-1.357|-0.008|1.540, Z=-1.668|-0.044|1.353] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=3|-1.819, Y=3|0.102, Z=2|-1.479]  [Current time=441.790s, last log time=436.789s]
+22:03:40.884  1713 17632 I Vsync         : Vsync 28432:  2 x 11.14 ms (89.79 Hz, at 444.915)
+22:03:40.884  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.884  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.917  1713 17632 I Vsync         : Vsync 28435:  2 x 11.14 ms (89.79 Hz, at 444.948)
+22:03:40.917  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.918  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.951  1713 17632 I Vsync         : Vsync 28438:  2 x 11.14 ms (89.79 Hz, at 444.982)
+22:03:40.951  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.951  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:40.984  1713 17632 I Vsync         : Vsync 28441:  2 x 11.14 ms (89.79 Hz, at 445.015)
+22:03:40.984  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:40.984  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.017  1713 17632 I Vsync         : Vsync 28444:  2 x 11.14 ms (89.79 Hz, at 445.048)
+22:03:41.018  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.018  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.023   907 17718 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 119/120/119, cam2: 119/119/119, cam3: 121/121/121
+22:03:41.030  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2250MB,PLS=0,Temp=42.7C/0.0C,TW=3.66ms,App=1.76ms,GD=0.00ms,CPU&GPU=2.20ms,LCnt=8(DR0,LM2),GPU%=0.53,CPU%=0.32(W0.38),DSF=1.00,CFL=15.57/19.67,ICFLp95=18.15,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:41.036  3097  3653 I OpenXR_GPUMemTrace: Swapchain deletion destroy id=197, idx=0
+22:03:41.036  3097  3653 I SwapChain_Vulkan_Memory_Export: DestroyImportedTextureResourcesVulkan: Destroy imported foveation resources: 0x7745d8c860
+22:03:41.036  1713  4499 I VrRuntimeService: DestroySwapChain: swapchain=197
+22:03:41.039  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:41.051  1713 17632 I Vsync         : Vsync 28447:  2 x 11.14 ms (89.78 Hz, at 445.082)
+22:03:41.051  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.051  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.084  1713 17632 I Vsync         : Vsync 28450:  2 x 11.13 ms (89.79 Hz, at 445.115)
+22:03:41.084  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.084  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.094  1713 17632 V CompositorUtil: TryDelete: Deleting 1 swapchains
+22:03:41.094  1713 17632 V Context       : QueryVersion() - Context Version: 3.2
+22:03:41.094  1713 17632 V CompositorUtil: SwapChainDeferDeletion: destroying texture swap chain id=197 ptr=0x7765f34600, client id=3
+22:03:41.094  1713 17632 I SwapChain_Vulkan_Foveated: CreateTextureSwapChainFoveationVulkan: Destroyed foveation resources
+22:03:41.117  1713 17632 I Vsync         : Vsync 28453:  2 x 11.14 ms (89.79 Hz, at 445.149)
+22:03:41.118  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.118  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.134  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:41.151  1713 17632 I Vsync         : Vsync 28456:  2 x 11.14 ms (89.79 Hz, at 445.182)
+22:03:41.151  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.151  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.161  1129  3016 I Tracking      : CONSTELLATION:VISION_STATUS: 0xa8852534e203941a (R): [#Samples=151] 442.075s | BlobDetection:[#BlobsDetected=(5.82, 6.28)]Matching:[MatchSuccess=1.000, MatchCost=(0.00477, 0.00005), #MatchedBlobs=(5.65, 5.30), #MatchedLeds=(4.95, 1.53), RematchM=0.000, SkipRefine=0.000] MatchMethod:[Prox=1.000, ConstBrute=0.000, AttiBrute=0.000, UnconstBrute=0.000] MatchResets[AnomBlobSize=0.000, SharedMatch=0.000, DenseReacq=0.000] | Fusion:[FusionError=0.000, ImuFromCamMs=(8.073, 1.236), RematchF=0.642] FusionUpdates:[Successful=1.000, Reliable=0.907, TightFusion=0.980, FullPose=0.020, StaticPrior=0.000, StaticForHandTrans=0.066, PoseUpdateMD=(14.5635, 47.4463)] FusionResets[6DoFReset=0.000, ResetSuccess=0.000] FusionStatus[HasPosition=1.000, HasVelocity=1.000]  [Current time=442.075s, last log time=437.042s]
+22:03:41.184  1713 17632 I Vsync         : Vsync 28459:  2 x 11.14 ms (89.78 Hz, at 445.215)
+22:03:41.184  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.184  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.218  1713 17632 I Vsync         : Vsync 28462:  2 x 11.14 ms (89.78 Hz, at 445.249)
+22:03:41.218  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.218  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.251  1713 17632 I Vsync         : Vsync 28465:  2 x 11.14 ms (89.78 Hz, at 445.282)
+22:03:41.251  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.251  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.284  1713 17632 I Vsync         : Vsync 28468:  2 x 11.14 ms (89.79 Hz, at 445.316)
+22:03:41.284  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.284  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.314   640   666 E SyncBossFW    : 442240 [error  ] {PLLH}: RX mask slot mismatch
+22:03:41.318  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.318  1713 17632 I Vsync         : Vsync 28471:  2 x 11.15 ms (89.78 Hz, at 445.349)
+22:03:41.318  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.351  1713 17632 I Vsync         : Vsync 28474:  2 x 11.14 ms (89.79 Hz, at 445.383)
+22:03:41.351  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.351  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.358  1071 21054 I OMX-VENC      : venc_dev: stats: avg. fps 29.93, bitrate 9805374
+22:03:41.385  1713 17632 I Vsync         : Vsync 28477:  2 x 11.14 ms (89.80 Hz, at 445.416)
+22:03:41.385  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.385  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.418  1713 17632 I Vsync         : Vsync 28480:  2 x 11.14 ms (89.79 Hz, at 445.449)
+22:03:41.418  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.418  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.452  1713 17632 I Vsync         : Vsync 28483:  2 x 11.14 ms (89.79 Hz, at 445.483)
+22:03:41.452  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.452  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.473  3097  4927 D AudioStreamLegacy: processCallbackCommon() callback returned AAUDIO_CALLBACK_RESULT_STOP
+22:03:41.473  3097  4927 D AAudioStream  : setState(s#15) from 4 to 9
+22:03:41.473  3097  4749 D AAudio        : AAudioStream_requestStop(s#15) called
+22:03:41.473  3097  4927 D AudioTrack    : stop(31): called with 70226 frames delivered
+22:03:41.473  3097  4927 D AAudioStream  : setState(s#15) from 9 to 10
+22:03:41.485  1713 17632 I Vsync         : Vsync 28486:  2 x 11.14 ms (89.79 Hz, at 445.516)
+22:03:41.485  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.485  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.488 11819 11965 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:41.492  2480  5087 W OsSdk         : Requested historical tracking state too far in the past; oldest: 445.262715s, requested: 177.617807s
+22:03:41.513   918  1438 I EpsMixer      : [13] setTrackEnabled(0) session(145) track (70)
+22:03:41.518  1713 17632 I Vsync         : Vsync 28489:  2 x 11.14 ms (89.79 Hz, at 445.550)
+22:03:41.518  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.519  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.552  1713 17632 I Vsync         : Vsync 28492:  2 x 11.14 ms (89.79 Hz, at 445.583)
+22:03:41.552  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.552  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.573   918  1438 I EpsMixer      : [13] removeTrack session(145) track(70)
+22:03:41.577  1129  2045 D TrackingService: Collision detected for device=a8852534e203941a: valid=1, timestamp=445.586298, magnitude=7.31, duration=-1.0000000000
+22:03:41.579 22836 22852 W System        : A resource failed to call close. 
+22:03:41.579 22836 22852 W System        : A resource failed to call close. 
+22:03:41.579 22836 22852 W System        : A resource failed to call close. 
+22:03:41.579 22836 22852 W System        : A resource failed to call close. 
+22:03:41.579 22836 22852 W System        : A resource failed to call close. 
+22:03:41.580 22836 22852 W System        : A resource failed to call close. 
+22:03:41.582 22836 22852 W System        : A resource failed to call close. 
+22:03:41.583     0     0 I binder        : 4465:4465 ioctl 40046210 7fcb35df24 returned -22
+22:03:41.585  1713 17632 I Vsync         : Vsync 28495:  2 x 11.14 ms (89.79 Hz, at 445.617)
+22:03:41.586  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.586  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.594  2480  2561 I GuardianCollisionTracker: Guardian Controller Collision: Magnitude: 7.311, Duration: -1.000 sec, TimeStamp: 445.586304 sec
+22:03:41.619  1713 17632 I Vsync         : Vsync 28498:  2 x 11.14 ms (89.79 Hz, at 445.650)
+22:03:41.619  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.619  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.631  6902  7458 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:41.650  3097  4556 W EPS           : burst buffer underrun
+22:03:41.652  1713 17632 I Vsync         : Vsync 28501:  2 x 11.14 ms (89.79 Hz, at 445.683)
+22:03:41.652  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.652  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.685  1713 17632 I Vsync         : Vsync 28504:  2 x 11.14 ms (89.79 Hz, at 445.717)
+22:03:41.685  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.685  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.719  1713 17632 I Vsync         : Vsync 28507:  2 x 11.14 ms (89.79 Hz, at 445.750)
+22:03:41.719  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.719  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.752  1713 17632 I Vsync         : Vsync 28510:  2 x 11.14 ms (89.79 Hz, at 445.783)
+22:03:41.752  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.753  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.786  1713 17632 I Vsync         : Vsync 28513:  2 x 11.14 ms (89.78 Hz, at 445.817)
+22:03:41.786  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.786  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.817  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:41.819  1713 17632 I Vsync         : Vsync 28516:  2 x 11.14 ms (89.79 Hz, at 445.850)
+22:03:41.819  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.819  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.853  1713 17632 I Vsync         : Vsync 28519:  2 x 11.14 ms (89.79 Hz, at 445.884)
+22:03:41.853  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.853  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.886  1713 17632 I Vsync         : Vsync 28522:  2 x 11.14 ms (89.78 Hz, at 445.917)
+22:03:41.886  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.886  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.919  1713 17632 I Vsync         : Vsync 28525:  2 x 11.14 ms (89.79 Hz, at 445.951)
+22:03:41.919  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.919  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.953  1713 17632 I Vsync         : Vsync 28528:  2 x 11.14 ms (89.78 Hz, at 445.984)
+22:03:41.953  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.953  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.980  1129  2045 D TrackingService: Collision detected for device=a8852534e203941a: valid=1, timestamp=445.991821, magnitude=4.52, duration=-1.0000000000
+22:03:41.985  6902  6902 E [SUI] SocialViewModel: Failed to fetch current party data
+22:03:41.986  1713 17632 I Vsync         : Vsync 28531:  2 x 11.14 ms (89.78 Hz, at 446.018)
+22:03:41.986  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:41.986  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:41.991  1713  2247 I ControllerHandsTransitionObserver: HANDTRACKING going to hand mode due to double tap gesture
+22:03:41.991  1713  2247 I ControllerHandsTransitionObserver: HANDTRACKING Setting pref store signal to Hands expecting response from VROS
+22:03:41.995  1713  2247 W InputPreferenceStoreListener: HANDTRACKING SetMultimodalityEnabled to 0 but it is already 0
+22:03:41.995  1128  2268 I TrackingFidelityService: Received hand/controller update: hand_tracking_enabled
+22:03:41.996  2098  2200 D ControllerManagement: onHandTrackingStateChanged
+22:03:41.996   909   909 W OculusWifi    : OculusWifiManager: TxPowerManager does not exist.
+22:03:41.996  1713  2367 I ClockLimits   : ClockLimitsSettingsCallback: khandTrackingEnabled updated to 1
+22:03:41.997  1713  2368 I VrRuntimeService: [HANDTRACKING] Input preference 'HandTrackingEnabled' changed from true to true
+22:03:41.997  1713  2247 I ServiceInputManager: HANDTRACKING processed new decision from ModalityTransitionsPolicyManager
+22:03:41.998  1713  2574 I VrRuntimeService: Input preference 'multimodal_hands_and_controllers_enabled' changed from 0 to 0
+22:03:41.999  1128  2268 I TrackingFidelityService: Request(s)={hands:3,constellation:0,keyboard:0,scene_reconstruction:0,}, Mux mode idx=1, name=handTracking, score=-980
+22:03:41.999  1128  2268 I TrackingFidelityService: beginTransition[worldTracking]: default(0)->handTracking(1)
+22:03:41.999  1128  2268 I TrackingFidelityService: _applyMuxModeLockedInternal: Applying camera mux mode handTracking via requestFeaturesWithFidelitiesLocked
+22:03:41.999   907 16282 I SensorService : [worldTracking] Setting camera mux mode to 1
+22:03:42.000   907 16282 I SensorService : updating CameraStream mux states
+22:03:42.000  1116  1241 I SensorDataTransforms: [CameraStreamControl:mr_monochrome] Staging mux mode update for mode 1 (sequence ID 7)
+22:03:42.000  1116  1241 I SensorDataTransforms: [CameraStreamControl:mr_monochrome] Signaling start of the mode transition
+22:03:42.000  1116  1241 I SensorDataTransforms: [CameraStreamControl:mr_monochrome] Mux mode update succesfully staged
+22:03:42.000  1129  7558 I SensorDataTransforms: [object:object] Staging mux mode update for mode 1 (sequence ID 7)
+22:03:42.000  1129  7558 I SensorDataTransforms: [object:object] Signaling start of the mode transition
+22:03:42.000  1129  7558 I TrackingService: [object:object] Start configuration update starting
+22:03:42.000  1129  7558 I TrackingService: [object:object] Start configuration update done
+22:03:42.000  1129  7558 I SensorDataTransforms: [object:object] Mux mode update succesfully staged
+22:03:42.000  1129  7558 D TrackingService: [object:object]Queue mux mode update notification: handTracking.
+22:03:42.000  1129  7559 I SensorDataTransforms: [constellation:constellation] Staging mux mode update for mode 1 (sequence ID 7)
+22:03:42.000  1129  7559 I SensorDataTransforms: [constellation:constellation] Signaling start of the mode transition
+22:03:42.000  1129  7559 I TrackingService: [constellation:constellation] Start configuration update starting
+22:03:42.000  1129  7559 I TrackingService: [constellation:constellation] Start configuration update done
+22:03:42.000  1129  7559 I SensorDataTransforms: [constellation:constellation] Mux mode update succesfully staged
+22:03:42.000  1129  7559 D TrackingService: [constellation:constellation]Queue mux mode update notification: handTracking.
+22:03:42.000  1129  1264 D SensorControl : onMuxStateUpdate started for modeIdentifier[1]
+22:03:42.000  1129  1264 I SensorDataTransforms: [ExpCtl:active_slots] Staging mux mode update for mode 1 (sequence ID 7)
+22:03:42.000  1129  1264 I SensorDataTransforms: [ExpCtl:active_slots] Signaling start of the mode transition
+22:03:42.000  1129  1264 I SensorDataTransforms: [ExpCtl:active_slots] Mux mode update succesfully staged
+22:03:42.000  1129  1264 D SensorControl : onMuxStateUpdate ended for modeIdentifier[1]
+22:03:42.000  1129  1633 D TrackingService: [constellation]start onMuxStateUpdate. ModeId: default -> handTracking
+22:03:42.000  1129  1633 D TrackingService: [constellation][constellation]handleMuxModeNotification started for muxMode[worldTracking: handTracking]
+22:03:42.000  1129  1768 D TrackingService: [object]start onMuxStateUpdate. ModeId: default -> handTracking
+22:03:42.000  1129  1768 D TrackingService: [object][object]handleMuxModeNotification started for muxMode[worldTracking: handTracking]
+22:03:42.000   907 16282 I SensorService : ending update to CameraStream mux states
+22:03:42.000  1129  1768 D TrackingService: [object][object]handleMuxModeNotification finished for muxMode[worldTracking: handTracking]
+22:03:42.000  1129  1768 D TrackingService: [object]end onMuxStateUpdate. ModeId: default -> handTracking
+22:03:42.001  1129  1768 I TrackingService: [                   object:object] Mux Mode Transition from sensor service: default -> handTracking transition time: 0 ms
+22:03:42.001   907 16282 I FrameSetCollator: [worldTracking] Updated frame set period to 16666000, with activeSlots [[T,T,T,T,]]
+22:03:42.001  1129  7559 I SensorDataTransforms: [hand:hand] Staging mux mode update for mode 1 (sequence ID 7)
+22:03:42.001  1129  7559 I SensorDataTransforms: [hand:hand] Mux mode update succesfully staged
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] Client pid=1129 (IOT): Updated CameraMuxMode: 1, FrameTypes: GENERIC_SLOT_0 GENERIC_SLOT_2 
+22:03:42.001  1129  7558 I SensorDataTransforms: [iot:iot] Staging mux mode update for mode 1 (sequence ID 7)
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] Client pid=1129 (Obj): Updated CameraMuxMode: 1, FrameTypes: GENERIC_SLOT_0 GENERIC_SLOT_1 GENERIC_SLOT_2 GENERIC_SLOT_3 
+22:03:42.001  1129  7559 D TrackingService: [hand:hand]Queue mux mode update notification: handTracking.
+22:03:42.001  1129  7558 I SensorDataTransforms: [iot:iot] Signaling start of the mode transition
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] Client pid=1129 (ExpCtl): Updated CameraMuxMode: 1, FrameTypes: GENERIC_SLOT_0 GENERIC_SLOT_1 GENERIC_SLOT_2 GENERIC_SLOT_3 
+22:03:42.001  1129  7558 I TrackingService: [iot:iot] Start configuration update starting
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] Client pid=1116 (MrSSCamS): Updated CameraMuxMode: 1, FrameTypes: GENERIC_SLOT_0 GENERIC_SLOT_2 
+22:03:42.001  1129  7558 I TrackingService: [iot:iot] Start configuration update done
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] Client pid=1129 (Cnst): Updated CameraMuxMode: 1, FrameTypes: 
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] Latest MuxModeSettings: 1
+22:03:42.001  1129  7558 I SensorDataTransforms: [iot:iot] Mux mode update succesfully staged
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] purpose: iot, frame types: GENERIC_SLOT_0 GENERIC_SLOT_2 
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] purpose: hand, frame types: GENERIC_SLOT_1 GENERIC_SLOT_3 
+22:03:42.001  1129  7558 D TrackingService: [iot:iot]Queue mux mode update notification: handTracking.
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] purpose: active_slots, frame types: GENERIC_SLOT_0 GENERIC_SLOT_1 GENERIC_SLOT_2 GENERIC_SLOT_3 
+22:03:42.001   907  1270 D CameraStream  : [constellation] Client [Cnst(1129)] attempting stop
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] purpose: constellation, frame types: 
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] purpose: object, frame types: GENERIC_SLOT_0 GENERIC_SLOT_1 GENERIC_SLOT_2 GENERIC_SLOT_3 
+22:03:42.001   907 16282 I FrameSetDispatcher: [worldTracking] purpose: mr_monochrome, frame types: GENERIC_SLOT_0 GENERIC_SLOT_2 
+22:03:42.001   907  1270 I FrameSetDispatcher: [worldTracking] Client pid=1129 (Cnst): Client thread stopping
+22:03:42.001  1129  1639 D TrackingService: [hand]start onMuxStateUpdate. ModeId: default -> handTracking
+22:03:42.001  1129  1639 D TrackingService: [HANDTRACKINGGLUE] handleMuxModeNotification
+22:03:42.001  1129  1639 D TrackingService: [HANDTRACKINGGLUE] handleStateChange muxMode=handTracking
+22:03:42.001  1129  1575 D TrackingService: [iot]start onMuxStateUpdate. ModeId: default -> handTracking
+22:03:42.001  1129  1575 D TrackingService: [iot][iot]handleMuxModeNotification started for muxMode[worldTracking: handTracking]
+22:03:42.001  1129  1575 D TrackingService: [iot][iot]handleMuxModeNotification finished for muxMode[worldTracking: handTracking]
+22:03:42.001  1129  1575 D TrackingService: [iot]end onMuxStateUpdate. ModeId: default -> handTracking
+22:03:42.001  1129  1575 I TrackingService: [                         iot:iot] Mux Mode Transition from sensor service: default -> handTracking transition time: 0 ms
+22:03:42.001   907  1270 I CameraClientManager: [Cnst(1129)][constellation] client stopped (estimated 0 started clients remaining)
+22:03:42.001   907  1270 I CameraClientManager: [[Cnst(1129)][constellation]] definitely stopping stream
+22:03:42.001   907  1270 D NiceCameraSystem: CameraSystem stopping cameras for purpose constellation
+22:03:42.002   907  1270 I CameraClientManager: [[Cnst(1129)][constellation]] stream stop completed
+22:03:42.002   907  1270 D CameraStream  : [constellation] Client [Cnst(1129)]: stop complete
+22:03:42.003  1128  2268 I TrackingFidelityService: Received hand/controller update: multimodal_hands_and_controllers_enabled
+22:03:42.003  1129  1633 I Tracking      : CONSTELLATION:TRACKING_ENGINE: ConstellationTrackingEngine::onSuspend
+22:03:42.003  1129  1633 D TrackingService: constellation: Joining stream thread: CtrllrCam
+22:03:42.003  1129  1639 D TrackingService: [HANDTRACKINGGLUE] startCapability
+22:03:42.003  1129  1639 D TrackingService: [HANDTRACKINGGLUE] resumeCapability
+22:03:42.003  1129  1633 D TrackingService: constellation: stopCameras finished
+22:03:42.003  1129  1633 D TrackingService: [constellation][constellation]handleMuxModeNotification finished for muxMode[worldTracking: handTracking]
+22:03:42.003  1129  1633 D TrackingService: [constellation]end onMuxStateUpdate. ModeId: default -> handTracking
+22:03:42.003  1129  1633 I TrackingService: [     constellation:constellation] Mux Mode Transition from sensor service: default -> handTracking transition time: 3 ms
+22:03:42.004  1128  2268 I TrackingFidelityService: Request(s)={hands:3,constellation:0,keyboard:0,scene_reconstruction:0,}, Mux mode idx=1, name=handTracking, score=-980
+22:03:42.004   907  1270 D CameraStream  : [hand] Client [Hand(1129)] attempting start
+22:03:42.004  1128  2268 I TrackingFidelityService: beginTransition[worldTracking]: default(0)->handTracking(1)
+22:03:42.004  1128  2268 I TrackingFidelityService: _applyMuxModeLockedInternal: Mode handTracking already set. Returning.
+22:03:42.004  1128  2268 I TrackingFidelityService: endTransition[worldTracking]: default(0)->handTracking(1), seqId=-1, succeeded=true
+22:03:42.005   907  1270 I FrameSetDispatcher: [worldTracking] Client pid=1129 (Hand): Client thread started
+22:03:42.005   907  1270 I CameraClientManager: [Hand(1129)][hand] client started (estimated 1 started clients total)
+22:03:42.005   907  1270 I CameraClientManager: [[Hand(1129)][hand]] definitely starting stream
+22:03:42.005   907  1270 I FrameSetCollator: [worldTracking] Updated frame set period to 16666000, with activeSlots [[T,T,T,T,]]
+22:03:42.005   907  1270 I CameraClientManager: [[Hand(1129)][hand]] stream start completed
+22:03:42.005   907  1270 D CameraStream  : [hand] Client [Hand(1129)]: start complete
+22:03:42.020  1713 17632 I Vsync         : Vsync 28534:  2 x 11.14 ms (89.79 Hz, at 446.051)
+22:03:42.020  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.020  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.024   907  1270 W SensorService : Slot 1 for mode 1 is not controlled by control purpose constellationExposureControl. Skipping.
+22:03:42.024  1129 17822 E SensorControl : failed sendExposureSettings: purpose=constellationExposureControl, modeIdx=0, slotIdx=1, duration=0.000038, gain=3.000000
+22:03:42.030  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2250MB,PLS=0,Temp=42.7C/0.0C,TW=3.66ms,App=2.05ms,GD=0.00ms,CPU&GPU=2.45ms,LCnt=8(DR0,LM2),GPU%=0.55,CPU%=0.34(W0.43),DSF=1.00,CFL=15.45/19.74,ICFLp95=18.22,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:42.034  1129  1639 I Tracking      : NIMBLE:HTEngineUtil: Loaded user profile path: /system/etc/handtracking/runtime/common/defaultProfile.msgpack
+22:03:42.039  2480  2561 I GuardianCollisionTracker: Guardian Controller Collision: Magnitude: 4.524, Duration: -1.000 sec, TimeStamp: 445.991821 sec
+22:03:42.039  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:42.053  1713 17632 I Vsync         : Vsync 28537:  2 x 11.14 ms (89.79 Hz, at 446.084)
+22:03:42.053  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.053  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.053  1116  1232 I MRSS          : Bolt:CVPUtilization: CVP DFS utilization: 5
+22:03:42.053  1116  1232 I MRSS          : Bolt:CVPUtilization: CVP runtime 1965us, frametime 6000803us
+22:03:42.057   907  1270 W SensorService : Slot 3 for mode 1 is not controlled by control purpose constellationExposureControl. Skipping.
+22:03:42.057  1129 17822 E SensorControl : failed sendExposureSettings: purpose=constellationExposureControl, modeIdx=0, slotIdx=3, duration=0.000038, gain=3.000000
+22:03:42.073     0     0 W healthd       : battery l=25 v=3483 t=42.7 h=2 st=3 c=-2360838 fc=3759000 cc=1 chg=
+22:03:42.086  1129  1639 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Exposure] Settings: Algorithm nimble Mode low_exposure, initial exposure 0.004000000189989805, initial gain 4
+22:03:42.086  1713 17632 I Vsync         : Vsync 28540:  2 x 11.14 ms (89.79 Hz, at 446.118)
+22:03:42.086  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.086  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.087  1129  1639 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Exposure] Initializing hand auto exposure algorithm
+22:03:42.087  1129  1639 I Tracking      : NIMBLE:ExposureControl: Initializing exposure control unit for 4 cameras
+22:03:42.093   907 17690 I FrameSetDispatcher: [worldTracking] 1 older Mux Mode settings are removed.
+22:03:42.093   907  4534 I FrameSetDispatcher: [worldTracking] Client pid=1129 (Hand): Remove old Mux Mode 0: frame types: 
+22:03:42.093   907 17815 I FrameSetDispatcher: [worldTracking] Client pid=1129 (Obj): Remove old Mux Mode 0: frame types: GENERIC_SLOT_0 GENERIC_SLOT_2 
+22:03:42.093   907 17819 I FrameSetDispatcher: [worldTracking] Client pid=1129 (ExpCtl): Remove old Mux Mode 0: frame types: GENERIC_SLOT_0 GENERIC_SLOT_1 GENERIC_SLOT_2 GENERIC_SLOT_3 
+22:03:42.093  1129  4536 D SensorDataTransforms: [hand:hand] Erased 1 stale entries from the staged mux states.
+22:03:42.093  1129 17817 I TrackingService: [object:object] Configuration update starting
+22:03:42.093  1129  4536 I TrackingService: [hand:hand] Configuration update starting
+22:03:42.093  1128  1192 I TrackingFidelityService: endTransition[worldTracking]: default(0)->handTracking(1), seqId=7, succeeded=true
+22:03:42.093  1129 17822 I SensorControl : Mapping slotdIdx[1] to controlPurposeName[handExposureControl]
+22:03:42.093  1129 17822 I SensorControl : Mapping slotdIdx[3] to controlPurposeName[handExposureControl]
+22:03:42.093  1129 17822 I SensorControl : configureExposureAlgorithm: purpose=handExposureControl
+22:03:42.093  1129 17822 I SensorControl : camera=0, exposure=[0.000038, 0.013000]  gain=[0.062500, 15.937500] 
+22:03:42.093  1129 17822 I SensorControl : camera=1, exposure=[0.000038, 0.013000]  gain=[0.062500, 15.937500] 
+22:03:42.093  1129 17822 I SensorControl : camera=2, exposure=[0.000038, 0.013000]  gain=[0.062500, 15.937500] 
+22:03:42.093  1129 17822 I SensorControl : camera=3, exposure=[0.000038, 0.013000]  gain=[0.062500, 15.937500] 
+22:03:42.094  1129  4536 I TrackingService: [hand:hand] Configuration update done
+22:03:42.094  1129 17817 I TrackingService: [object:object] Configuration update done
+22:03:42.094  1129 17822 I SensorControl : Mapping slotdIdx[0] to controlPurposeName[iotExposureControl]
+22:03:42.094  1129 17817 I TrackingService: [object:object] Finish configuration update starting
+22:03:42.094  1129 17822 I SensorControl : Mapping slotdIdx[2] to controlPurposeName[iotExposureControl]
+22:03:42.094  1129  4536 I TrackingService: [hand:hand] Finish configuration update starting
+22:03:42.094  1129 17822 I SensorControl : configureExposureAlgorithm: purpose=iotExposureControl
+22:03:42.094  1129 17822 I SensorControl : camera=0, exposure=[0.000038, 0.013000]  gain=[0.062500, 15.937500] 
+22:03:42.094  1129 17822 I SensorControl : camera=1, exposure=[0.000038, 0.013000]  gain=[0.062500, 15.937500] 
+22:03:42.094  1129 17822 I SensorControl : camera=2, exposure=[0.000038, 0.013000]  gain=[0.062500, 15.937500] 
+22:03:42.094  1129 17822 I SensorControl : camera=3, exposure=[0.000038, 0.013000]  gain=[0.062500, 15.937500] 
+22:03:42.094  1129 17817 I TrackingService: [object:object] Finish configuration update done
+22:03:42.113   907 17593 I FrameSetDispatcher: [worldTracking] Client pid=1129 (IOT): Remove old Mux Mode 0: frame types: GENERIC_SLOT_0 GENERIC_SLOT_2 
+22:03:42.113   907 23690 I FrameSetDispatcher: [worldTracking] Client pid=1116 (MrSSCamS): Remove old Mux Mode 0: frame types: GENERIC_SLOT_0 GENERIC_SLOT_2 
+22:03:42.113  1129 17721 I TrackingService: [iot:iot] Configuration update starting
+22:03:42.114  1129 17721 I TrackingService: [iot:iot] Configuration update done
+22:03:42.114  1129 17721 I TrackingService: [iot:iot] Finish configuration update starting
+22:03:42.114  1129 17721 I TrackingService: [iot:iot] Finish configuration update done
+22:03:42.115  1116 23687 I MRSS          : MIXEDREALITY: MrFrameSetConsumerBase: finishConfigurationUpdate: frameType=1 sensor_config_gamma=0.6 hardcoded_gamma(used_in_prod)=0.6000000238418579.
+22:03:42.120  1713 17632 I Vsync         : Vsync 28543:  2 x 11.14 ms (89.79 Hz, at 446.151)
+22:03:42.120  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.120  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.126   907  4534 W FrameSetDispatcher: [worldTracking] Client pid=1129 (Hand): client is taking longer than 33ms to return FrameSets (1x in the past 0.121s)
+22:03:42.130  1116  1532 I MRSS          : MIXEDREALITY: MrSystemServiceClientBase: updateIsAlive: status=0.
+22:03:42.130  1116  1532 I MRSS          : MIXEDREALITY: MrSystemServiceClientBase: clearSharedMemory: clearing
+22:03:42.131  1116  1532 I MRSS          : MIXEDREALITY: MrSystemServiceClientBase: clearSharedMemory: unmap shmem successful
+22:03:42.131  1116  1532 I MRSS          : MIXEDREALITY: MrSystemServiceClientBase: getSharedMemory: Trying to establish shared memory with MrSystemService
+22:03:42.131  1116  1528 I MRSS          : MIXEDREALITY: MrSystemServiceIPCServer: MrGetSharedMemory
+22:03:42.133  1116  1532 I MRSS          : MIXEDREALITY: MrSystemServiceClientBase: MrGetSharedMemory: IPCCall result: 0.
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: MrSystemServiceClientBase: getSharedMemory: SyncPrimitives: 0x775d7cb000 356 (expected 356)
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: MrSystemServiceClientBase: getSharedMemory: SharedData: 0x773a8df000 332352 (expected 332352)
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: MrSystemServiceClientBase: getSharedMemory: success. MrSystemService Client id=50331651 obtained shared memory.
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: MrSystemServiceClientBase: updateIsAlive: Reconnected.
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: MrRuntimeImpl: MrRuntimeImpl enabled features: passthrough=true, depth=false, pss=true, id=true, guardian=true.
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: MrRuntimeImpl: connection to MrSystemService successful.
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: MrRuntimeImpl: Resuming capabilities after reconnect
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: MrRuntimeImpl: onResume: Capability Passthrough on device 2.
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: CalibrationRefresher: onResume: Updated refresh interval to 10 seconds.
+22:03:42.134  1116  1528 I MRSS          : MIXEDREALITY: MrSystemServiceIPCServer: ChangeMrCapabilityStatus: client 2856818959, capability Passthrough, command 1.
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: CalibrationRefresher: refreshOnlineCalibration: Successfully read high freq ocal (first time = false)
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: CalibrationRefresher: Updated refresh interval to 20 seconds.
+22:03:42.134  1116  1532 I MRSS          : MIXEDREALITY: PassthroughRenderer: createCameraDistortionTextures: Creating stereo grayscale distortion textures 144x144.
+22:03:42.136  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:42.144  1116  1532 I MRSS          : MIXEDREALITY: PassthroughRenderer: createCameraDistortionTextures: Not creating color distortion textures
+22:03:42.144  1116  1532 I MRSS          : MIXEDREALITY: PassthroughRenderer: updateCalibration: Refreshed calibration.
+22:03:42.144  1116  1532 I MRSS          : MIXEDREALITY: SpaceSenseRenderer: updateCalibration: Refreshed online calibration.
+22:03:42.146  1116  1532 W MRSS          : MIXEDREALITY: MrServiceModel: commitLayerState: Runtime reinit or reconnected, sending client state.
+22:03:42.146  1116  1532 I MRSS          : MIXEDREALITY: MrServiceModelBase: passthroughModeIfChanged: ImagesAndMesh.
+22:03:42.146  1116  1532 I MRSS          : MIXEDREALITY: MrRuntimeImpl: Changing mode to ImagesAndMesh
+22:03:42.146  1116  1532 I MRSS          : MIXEDREALITY: MrRuntimeImpl: setSessionInitTime: Capability Passthrough: timer set to 446.177426946 ns, duration reset after 31.128823778 s.
+22:03:42.153  1116  1532 W MRSS          : MIXEDREALITY: PassthroughRenderingCapability: Passthrough rendering skipped because textures are invalid. Timestamps: grayscale 446.127698, color -1, session 446.177426946.
+22:03:42.153  1116  1532 W MRSS          : MIXEDREALITY: MrServiceView: renderPassthrough: Layer render failed for id/isGuardian/isBackground: -1/true/false
+22:03:42.153  1713 17632 I Vsync         : Vsync 28546:  2 x 11.14 ms (89.78 Hz, at 446.185)
+22:03:42.153  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.154  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.159  1713 17632 I CompositorVR  : Passthrough usage state changed: app 0, guardian 0, background 0, shell 0
+22:03:42.159  1713 17632 I CompositorVR  : Overall Passthrough usage state changed to unused
+22:03:42.160  1116  1532 W Telemetry     : [OpenXR] xrWaitSwapchainImage: Missing previous frame submission, may result in blank frames; 
+22:03:42.160  1116  1532 I UnifiedTelemetryWrapper: WARNING: Attempting to create Telemetry Event while Handler is null; telemetry will not be recorded for the event: [oculus_mobile_aloge]
+22:03:42.160  1116  1532 W MRSS          : MIXEDREALITY: PassthroughRenderingCapability: Passthrough rendering skipped because textures are invalid. Timestamps: grayscale 446.127698, color -1, session 446.177426946.
+22:03:42.160  1116  1532 W MRSS          : MIXEDREALITY: MrServiceView: renderPassthrough: Layer render failed for id/isGuardian/isBackground: -1/true/false
+22:03:42.160  1116  1532 W MRSS          : MIXEDREALITY: MrServiceView: renderSubmitFrame: rendering failure encountered
+22:03:42.160  1129  1639 I Tracking      : NIMBLE:DPE_HandTracker: No user profile is provided, use the generic profile
+22:03:42.162  1129  1639 I Tracking      : NIMBLE:DPE_HandTracker: Using Single-View Detector
+22:03:42.162  1129  1639 I Tracking      : NIMBLE:DPE_HandTracker: Using optimized resampling with modelTypes: 1WMHH821UJ0374_0=4, 1WMHH821UJ0374_1=4, 1WMHH821UJ0374_2=4, 1WMHH821UJ0374_3=4, 
+22:03:42.162  1129  1639 I Tracking      : NIMBLE:HTEngine: Initialized Hand Tracking Pipeline
+22:03:42.162  1129  1639 D TrackingService: [hand]end onMuxStateUpdate. ModeId: default -> handTracking
+22:03:42.162  1129  1639 I TrackingService: [                       hand:hand] Mux Mode Transition from sensor service: default -> handTracking transition time: 161 ms
+22:03:42.164  1129  4536 I TrackingService: [hand:hand] Finish configuration update done
+22:03:42.166  1129  4536 I Tracking      : NIMBLE:UnifiedHandBodyTracking:Personalization: startIfNeeded(): Success
+22:03:42.168  1713  2247 I OSHandDataQuerier: OSSDKTRACKING HANDTRACKING HANDS ENABLED
+22:03:42.168  1713  2247 I ServiceInputManager: HANDTRACKING Control Data last: 2 new: 1
+22:03:42.168  1713  2247 I ServiceInputManager: HANDTRACKING Tracking Service reports hands ENABLED
+22:03:42.168  1713  2247 I ControllerHandsTransitionObserver: HANDTRACKING New VROS control status: hands enabled
+22:03:42.168  1713  2247 I ModalityTransitionsPolicyManager: HANDTRACKING: Switching to Hands only mode        HANDS
+22:03:42.170  1713 17632 I CompositorVR  : Client 1 (/system_ext/bin/mrsystemservice) changed environment blend mode to INVALID
+22:03:42.171  1116  1532 W PhaseSync     : [PS_Ver_1_0] DiscardFrame is triggered, frame->Stage 2 FrameBeginIndex 26014 
+22:03:42.171  1116  1532 I MRSS          : MIXEDREALITY: OpenXrSupport: OpenXR qualified success: xrBeginFrame(clientState_.session, &beginFrameDesc): XR_FRAME_DISCARDED
+22:03:42.171  1116  1532 W MRSS          : MIXEDREALITY: PassthroughRenderingCapability: Passthrough rendering skipped because textures are invalid. Timestamps: grayscale 446.127698, color -1, session 446.177426946.
+22:03:42.171  1116  1532 W MRSS          : MIXEDREALITY: MrServiceView: renderPassthrough: Layer render failed for id/isGuardian/isBackground: -1/true/false
+22:03:42.171  1116  1532 W MRSS          : MIXEDREALITY: MrServiceView: renderSubmitFrame: rendering failure encountered
+22:03:42.173  1129  4536 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=47] FMM: enabled: true; active: false
+22:03:42.173  1129  4536 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame     1 camera 0] [HT] has_hand =  NO, irradiance_proxy =   1988.2, intensity =   29.9, exposure =  5.016ms, gain =    3
+22:03:42.179  1713  2247 I ServiceInputManager: HANDTRACKING hand 0 status set to OutOfView
+22:03:42.179  1713  2247 I ServiceInputManager: HANDTRACKING hand 0 connected
+22:03:42.179  1713  2247 I ServiceInputManager: HANDTRACKING hand 1 status set to OutOfView
+22:03:42.179  1713  2247 I ServiceInputManager: HANDTRACKING hand 1 connected
+22:03:42.182  3097  3653 I Deque         : AddEventToQueue called. eventInfo.type: 52, eventInfo.next: 1
+22:03:42.184  3097  3653 W [SEO] InputOpenXr: Interaction Profile retrieval failed: /user/eyes_ext
+22:03:42.187  1713 17632 I Vsync         : Vsync 28549:  2 x 11.14 ms (89.78 Hz, at 446.218)
+22:03:42.187  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.187  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.191  1116  1532 W PhaseSync     : [PS_Ver_1_0] DiscardFrame is triggered, frame->Stage 2 FrameBeginIndex 26015 
+22:03:42.192  1116  1532 I MRSS          : MIXEDREALITY: OpenXrSupport: OpenXR qualified success: xrBeginFrame(clientState_.session, &beginFrameDesc): XR_FRAME_DISCARDED
+22:03:42.192  1116  1532 I MRSS          : MIXEDREALITY: PassthroughRenderingTelemetry: First image in session received at 45.9 ms delay.
+22:03:42.193  1116  1532 I MRSS          : MIXEDREALITY: MrService: Throttling render thread (this iteration took 2 ms)
+22:03:42.196  1129  4536 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 31.49ms; Capture Latency P50: 87.24ms [arrival:14.81ms|engine:0.75ms|process:71.68ms]
+22:03:42.196  1129  4536 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 31.49ms; Capture Latency P95: 87.24ms [arrival:14.81ms|engine:0.75ms|process:71.68ms]
+22:03:42.196  1129  4536 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.01 Hz / Camera FPS = 30.01 Hz
+22:03:42.203  1713 17632 I CompositorVR  : Client 1 (/system_ext/bin/mrsystemservice) changed environment blend mode to OPAQUE
+22:03:42.203  1713 17632 I CompositorVR  : Passthrough usage state changed: app 0, guardian 1, background 0, shell 0
+22:03:42.203  1713 17632 I CompositorVR  : Overall Passthrough usage state changed to used
+22:03:42.220   640   666 E SyncBossFW    : 443146 [error  ] {PLLH}: RX mask slot mismatch
+22:03:42.220  1713 17632 I Vsync         : Vsync 28552:  2 x 11.14 ms (89.79 Hz, at 446.251)
+22:03:42.220  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.220  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.254  1713 17632 I Vsync         : Vsync 28555:  2 x 11.14 ms (89.79 Hz, at 446.285)
+22:03:42.254  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.254  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.261  2480  2561 I Deque         : AddEventToQueue called. eventInfo.type: 52, eventInfo.next: 1
+22:03:42.287  1713 17632 I Vsync         : Vsync 28558:  2 x 11.14 ms (89.78 Hz, at 446.318)
+22:03:42.287  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.287  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.320  1713 17632 I Vsync         : Vsync 28561:  2 x 11.14 ms (89.79 Hz, at 446.352)
+22:03:42.321  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.321  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.354  1713 17632 I Vsync         : Vsync 28564:  2 x 11.14 ms (89.78 Hz, at 446.385)
+22:03:42.354  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.354  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.360  1071 21054 I OMX-VENC      : venc_dev: stats: avg. fps 30.96, bitrate 8910614
+22:03:42.387  1713 17632 I Vsync         : Vsync 28567:  2 x 11.14 ms (89.78 Hz, at 446.418)
+22:03:42.387  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.387  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.420  1713 17632 I Vsync         : Vsync 28570:  2 x 11.14 ms (89.78 Hz, at 446.452)
+22:03:42.421  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.421  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.454  1713 17632 I Vsync         : Vsync 28573:  2 x 11.14 ms (89.78 Hz, at 446.485)
+22:03:42.454  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.454  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.487  1713 17632 I Vsync         : Vsync 28576:  2 x 11.13 ms (89.78 Hz, at 446.518)
+22:03:42.487  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.487  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.492 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:42.521  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.521  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.554  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.554  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.587  1713 17632 I Vsync         : Vsync 28585:  2 x 11.14 ms (89.78 Hz, at 446.619)
+22:03:42.588  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.588  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.621  1713 17632 I Vsync         : Vsync 28588:  2 x 11.14 ms (89.78 Hz, at 446.652)
+22:03:42.621  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.621  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.635  6902  8103 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:42.644  3335  3351 W System        : A resource failed to call close. 
+22:03:42.644  3335  3351 W System        : A resource failed to call close. 
+22:03:42.644  3335  3351 W System        : A resource failed to call close. 
+22:03:42.644  3335  3351 W System        : A resource failed to call close. 
+22:03:42.644  3335  3351 W System        : A resource failed to call close. 
+22:03:42.644  3335  3351 W System        : A resource failed to call close. 
+22:03:42.644  3335  3351 W System        : A resource failed to call close. 
+22:03:42.654  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.654  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.688  1713 17632 I Vsync         : Vsync 28594:  2 x 11.14 ms (89.79 Hz, at 446.719)
+22:03:42.688  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.688  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.721  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.721  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.755  1713 17632 I Vsync         : Vsync 28600:  2 x 11.14 ms (89.78 Hz, at 446.786)
+22:03:42.755  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.755  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.774  7152  9602 D CastingController: Sending an intent to turn off Prox Sensor
+22:03:42.788  1713 17632 I Vsync         : Vsync 28603:  2 x 11.14 ms (89.79 Hz, at 446.819)
+22:03:42.788  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.788  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.821  1713 17632 I Vsync         : Vsync 28606:  2 x 11.14 ms (89.79 Hz, at 446.853)
+22:03:42.821  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.821  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.855  1713 17632 I Vsync         : Vsync 28609:  2 x 11.14 ms (89.78 Hz, at 446.886)
+22:03:42.855  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.855  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.888  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.888  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.922  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.922  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.925  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:42.947  7152  9663 V MetaCam (AudioCaptureAudioVolumeAnalyticsEvent): App audio volume: Left input:-Infinity;Right input:-Infinity, Mic audio volume: MicNotEnabled
+22:03:42.955  1713 17632 I Vsync         : Vsync 28618:  2 x 11.14 ms (89.78 Hz, at 446.986)
+22:03:42.955  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.955  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:42.989  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:42.989  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.022  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.022  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.026   907 17704 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/119/120, cam2: 121/121/121, cam3: 119/119/119
+22:03:43.030  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2250MB,PLS=0,Temp=42.7C/0.0C,TW=3.65ms,App=1.61ms,GD=0.00ms,CPU&GPU=1.70ms,LCnt=8(DR0,LM2),GPU%=0.51,CPU%=0.26(W0.32),DSF=1.00,CFL=15.54/19.83,ICFLp95=18.13,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:43.047  1116 23687 I MRSS          : MIXEDREALITY: MrRuntimeCompute: dispatchFrameset : (every 5 seconds). Passthrough: ON, IntrusionDetection: OFF, Playspace: OFF, Depth: ON, VisionInterfaceTelemetry: ON, Camera: ON
+22:03:43.055  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.055  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.089  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.089  1713 17632 I Vsync         : Vsync 28630:  2 x 11.14 ms (89.78 Hz, at 447.120)
+22:03:43.089  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.098  1116  1532 I MRSS          : MIXEDREALITY: MrServiceView: passthroughLayersToSubmit stats #1: (layerId: successful/total renders) - (-1: 23838/23843)  (every 10 sec).
+22:03:43.098  1116  1532 I MRSS          : MIXEDREALITY: MrService: renderIteration: (every 10 seconds), screen is: ON, PT is: ON, ID is: OFF, Depth is: OFF
+22:03:43.122  1713 17632 I Vsync         : Vsync 28633:  2 x 11.14 ms (89.78 Hz, at 447.153)
+22:03:43.122  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.122  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.126   640   666 E SyncBossFW    : 444052 [error  ] {PLLH}: RX mask slot mismatch
+22:03:43.138  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:43.142  1116  1532 I MRSS          : MIXEDREALITY: MrServiceModelBase: ClientStats: com.oculus.vrshell, VrMode: 1, PT: 1, FS: 0, Depth: 0, Layers: 0 (active: 0 compositor: 0), Rec PT : 0, Proj PT: 0, BG PT  : 0, KH PT  : 0, Shaders: 0
+22:03:43.142  1116  1532 I MRSS          : MIXEDREALITY: MrServiceModelBase: ClientStats: com.oculus.guardian, VrMode: 1, PT: 1, FS: 0, Depth: 0, Layers: 1 (active: 1 compositor: 0), Rec PT : 1, Proj PT: 0, BG PT  : 0, KH PT  : 0, Shaders: 0
+22:03:43.146  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=229] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:43.156  1713 17632 I Vsync         : Vsync 28636:  2 x 11.14 ms (89.78 Hz, at 447.187)
+22:03:43.156  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.156  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.189  1713 17632 I Vsync         : Vsync 28639:  2 x 11.14 ms (89.78 Hz, at 447.221)
+22:03:43.190  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.190  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.222  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.222  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.244  1129  2045 D TrackingService: a8852534e203941a: isControllerInHand(445.28s): 0 ctEnabled: 0 btnPress(444.00s): 0 btnOrTpdTouch: 0 btnOrTpdProx(445.28s): 0 thbstkOffCenter(431.03s): 0 
+22:03:43.244  1129  2045 D TrackingService: [HANDTRACKING] Controller a8852534e203941a in hand: N, valid: Y
+22:03:43.256  1713 17632 I Vsync         : Vsync 28645:  2 x 11.14 ms (89.78 Hz, at 447.287)
+22:03:43.256  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.256  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.276     0     0 I binder        : 4593:4593 ioctl 40046210 7fd4cb4e44 returned -22
+22:03:43.289  1713 17632 I Vsync         : Vsync 28648:  2 x 11.14 ms (89.79 Hz, at 447.321)
+22:03:43.289  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.289  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.309  1129  1952 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 5.56% (278 / 5003 ms), Scalar Util: 43.33%, HVX Util: 25.96%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+22:03:43.309  1129  1952 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+22:03:43.309  1129  1952 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: dd_boltnn_delegate:3, GraphModule:37, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:0, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:0, a2e_boltnn_delegate:0, dd_boltnn_delegate:0
+22:03:43.323  1713 17632 I Vsync         : Vsync 28651:  2 x 11.14 ms (89.78 Hz, at 447.354)
+22:03:43.323  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.323  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.356  1713 17632 I Vsync         : Vsync 28654:  2 x 11.14 ms (89.78 Hz, at 447.387)
+22:03:43.356  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.356  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.363  1071 21054 I OMX-VENC      : venc_dev: stats: avg. fps 28.91, bitrate 3399841
+22:03:43.390  1713 17632 I Vsync         : Vsync 28657:  2 x 11.14 ms (89.78 Hz, at 447.421)
+22:03:43.390  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.390  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.423  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.423  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.456  1713 17632 I Vsync         : Vsync 28663:  2 x 11.14 ms (89.78 Hz, at 447.488)
+22:03:43.456  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.456  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.490  1713 17632 I Vsync         : Vsync 28666:  2 x 11.14 ms (89.78 Hz, at 447.521)
+22:03:43.490  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.490  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.499 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:43.523  1713 17632 I Vsync         : Vsync 28669:  2 x 11.14 ms (89.78 Hz, at 447.554)
+22:03:43.523  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.523  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.537  2098  2435 D ControllerManagement: P2p group not formed. No need to switch band.
+22:03:43.538  6661  6661 I OacrNetworkUtil: new network status 1
+22:03:43.539  6661  6661 I OacrNetworkUtil: new network status 1
+22:03:43.557  1713 17632 I Vsync         : Vsync 28672:  2 x 11.14 ms (89.78 Hz, at 447.588)
+22:03:43.557  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.557  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.590  1129 17721 I Tracking      : Vega: [INSIGHTS] Mode=DescriptorVega,6DoF,Agg=18s,Inl=11,33,44,Mem=132.5,FrameDur=12.7,23.8,PoseLat=2.5,6.1,CamImuLat=13.9,14.8,Jit=0.0,0.2,Drops(Cam=0,IMU=0),MeanIr=148.7,Exp(13.0ms,g=15,I=44)(13.0ms,g=15,I=10)(13.0ms,g=15,I=17)(13.0ms,g=15,I=64)
+22:03:43.590  1129 17721 W Tracking      : Vega: Images too dark, Environment trending to dark, 
+22:03:43.590  1713 17632 I Vsync         : Vsync 28675:  2 x 11.14 ms (89.78 Hz, at 447.621)
+22:03:43.590  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.590  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.623  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.623  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.639  6902  8103 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:43.657  1713 17632 I Vsync         : Vsync 28681:  2 x 11.14 ms (89.78 Hz, at 447.688)
+22:03:43.657  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.657  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.666  3097  4556 W EPS           : burst buffer underrun
+22:03:43.690  1713 17632 I Vsync         : Vsync 28684:  2 x 11.14 ms (89.78 Hz, at 447.721)
+22:03:43.690  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.690  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.704     0     0 I binder        : 4600:4600 ioctl 40046210 7ffe57bda4 returned -22
+22:03:43.724  1713 17632 I Vsync         : Vsync 28687:  2 x 11.14 ms (89.78 Hz, at 447.755)
+22:03:43.724  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.724  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.757  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.757  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.790  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.790  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.824  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.824  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.857  1713 17632 I Vsync         : Vsync 28699:  2 x 11.14 ms (89.78 Hz, at 447.889)
+22:03:43.857  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.857  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.891  1713 17632 I Vsync         : Vsync 28702:  2 x 11.14 ms (89.78 Hz, at 447.922)
+22:03:43.891  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.891  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.924  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.924  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.957  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.957  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:43.991  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:43.991  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.024  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.024  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2250MB,PLS=0,Temp=42.7C/0.0C,TW=3.65ms,App=1.46ms,GD=0.00ms,CPU&GPU=1.92ms,LCnt=8(DR0,LM2),GPU%=0.50,CPU%=0.33(W0.43),DSF=1.00,CFL=15.52/20.10,ICFLp95=18.15,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:44.031  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:44.032   640   666 E SyncBossFW    : 444958 [error  ] {PLLH}: RX mask slot mismatch
+22:03:44.058  1713 17632 I Vsync         : Vsync 28717:  2 x 11.14 ms (89.78 Hz, at 448.089)
+22:03:44.058  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.058  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.091  1713 17632 I Vsync         : Vsync 28720:  2 x 11.14 ms (89.78 Hz, at 448.122)
+22:03:44.091  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.091  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.125  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.125  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.139  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:44.158  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.158  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.191  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.191  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.225  1713 17632 I Vsync         : Vsync 28732:  2 x 11.14 ms (89.78 Hz, at 448.256)
+22:03:44.225  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.225  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.253  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=229] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:44.258  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.258  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.292  1713 17632 I Vsync         : Vsync 28738:  2 x 11.14 ms (89.78 Hz, at 448.323)
+22:03:44.292  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.292  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.325  1713 17632 I Vsync         : Vsync 28741:  2 x 11.14 ms (89.78 Hz, at 448.356)
+22:03:44.325  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.325  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.358  1713 17632 I Vsync         : Vsync 28744:  2 x 11.14 ms (89.78 Hz, at 448.390)
+22:03:44.358  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.358  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.365  1071 21054 I OMX-VENC      : venc_dev: stats: avg. fps 30.93, bitrate 3095900
+22:03:44.392  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.392  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.406     0     0 I binder        : 4619:4619 ioctl 40046210 7fcdedf434 returned -22
+22:03:44.425  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.425  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.459  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.459  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.492  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.492  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.504 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:44.526  1713 17632 I Vsync         : Vsync 28759:  2 x 11.14 ms (89.78 Hz, at 448.557)
+22:03:44.526  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.526  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.559  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.559  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.587  3097  3653 I TREX          : Interface 'VirtualKeyboardClientInterface', version 1 was not found. Check debug build for more information.
+22:03:44.592  1713 17632 I Vsync         : Vsync 28765:  2 x 11.14 ms (89.79 Hz, at 448.624)
+22:03:44.592  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.593  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.626  1713 17632 I Vsync         : Vsync 28768:  2 x 11.14 ms (89.79 Hz, at 448.657)
+22:03:44.626  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.626  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.644  6902  8103 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:44.659  1713 17632 I Vsync         : Vsync 28771:  2 x 11.14 ms (89.79 Hz, at 448.690)
+22:03:44.659  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.659  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.693  1713 17632 I Vsync         : Vsync 28774:  2 x 11.14 ms (89.78 Hz, at 448.724)
+22:03:44.693  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.693  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.726  1713 17632 I Vsync         : Vsync 28777:  2 x 11.14 ms (89.78 Hz, at 448.757)
+22:03:44.726  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.726  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.759  1713 17632 I Vsync         : Vsync 28780:  2 x 11.14 ms (89.79 Hz, at 448.791)
+22:03:44.760  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.760  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.793  1713 17632 I Vsync         : Vsync 28783:  2 x 11.14 ms (89.79 Hz, at 448.824)
+22:03:44.793  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.793  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.826  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.826  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.860  1713 17632 I Vsync         : Vsync 28789:  2 x 11.14 ms (89.79 Hz, at 448.891)
+22:03:44.860  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.860  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.893  1713 17632 I Vsync         : Vsync 28792:  2 x 11.14 ms (89.78 Hz, at 448.924)
+22:03:44.893  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.893  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.927  1713 17632 I Vsync         : Vsync 28795:  2 x 11.14 ms (89.79 Hz, at 448.958)
+22:03:44.927  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.927  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.938   640   666 E SyncBossFW    : 445864 [error  ] {PLLH}: RX mask slot mismatch
+22:03:44.960  1713 17632 I Vsync         : Vsync 28798:  2 x 11.14 ms (89.79 Hz, at 448.991)
+22:03:44.960  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.960  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:44.984  1129  2045 W Tracking      : CONSTELLATION: Right: Lost position tracking, waiting for 6DoF reset: [#VisionUp=916, #RelUp=39, VelNorm=0.039, CurTimeDur=3.00s, DurThresh=3.00s]
+22:03:44.984  1129  2045 I Tracking      : INPUT_TRACKING:ControllerMotionModel: [Right] t = 445.909676000 [sec], behavior transition: None (=0) -> OutOfFoVRotation (=5)
+22:03:44.993  1713 17632 I Vsync         : Vsync 28801:  2 x 11.14 ms (89.78 Hz, at 449.025)
+22:03:44.993  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:44.993  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.016  1289  1310 W InputManager-JNI: Input channel object 'f20d066 InputMethod (client)' was disposed without first being removed with the input manager!
+22:03:45.017  1289  1310 W ActivityTaskManager: Can't find TaskDisplayArea to determine support for multi window. Task id=19 attached=false
+22:03:45.017  1289  1310 W ActivityTaskManager: Can't find TaskDisplayArea to determine support for multi window. Task id=19 attached=false
+22:03:45.018  1289  1310 W InputDispatcher: Focused display #40 does not have a focused window.
+22:03:45.018  1289  1310 E InputDispatcher: But another display has a focused window
+22:03:45.018  1289  1310 E InputDispatcher: FocusedWindows:
+22:03:45.018  1289  1310 E InputDispatcher: displayId=0, name='c0ec08e Shell.EventInterceptor'
+22:03:45.019  1289  1384 I InputDispatcher: Erasing monitor PointerEventDispatcher43 (server) on display 43, pid=1289
+22:03:45.027   907 17704 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/120/120
+22:03:45.027  1713 17632 I Vsync         : Vsync 28804:  2 x 11.14 ms (89.79 Hz, at 449.059)
+22:03:45.027  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.027  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2250MB,PLS=0,Temp=42.7C/0.0C,TW=3.66ms,App=1.55ms,GD=0.00ms,CPU&GPU=2.05ms,LCnt=8(DR0,LM2),GPU%=0.51,CPU%=0.27(W0.32),DSF=1.00,CFL=15.56/19.80,ICFLp95=18.22,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:45.043  3097  3097 D KeyboardInputMethodService: onDestroy
+22:03:45.043  3097  3097 D KeyboardInputMethodService: onFinishInput
+22:03:45.043  1289 11692 W WindowManager : removeWindowToken: Attempted to remove token: android.os.Binder@1da9d8e for non-exiting displayId=43
+22:03:45.044  1289  2958 W WindowManager : Failed looking up window session=Session{7519127 3097:u0a10040} callers=com.android.server.wm.WindowManagerService.windowForClientLocked:5861 com.android.server.wm.WindowManagerService.removeWindow:2061 com.android.server.wm.Session.remove:218 
+22:03:45.057  3097  3097 D KeyboardInputMethodService: onCreate
+22:03:45.060  1713 17632 I Vsync         : Vsync 28807:  2 x 11.14 ms (89.78 Hz, at 449.092)
+22:03:45.061  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.061  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.094  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.094  1713 17632 I Vsync         : Vsync 28810:  2 x 11.14 ms (89.79 Hz, at 449.125)
+22:03:45.094  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.127  1713 17632 I Vsync         : Vsync 28813:  2 x 11.14 ms (89.79 Hz, at 449.158)
+22:03:45.127  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.127  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.140  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:45.144  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:45.160  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.160  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.171     0     0 I binder        : 4627:4627 ioctl 40046210 7fedf07674 returned -22
+22:03:45.194  1713 17632 I Vsync         : Vsync 28819:  2 x 11.14 ms (89.79 Hz, at 449.225)
+22:03:45.194  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.194  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.227  1713 17632 I Vsync         : Vsync 28822:  2 x 11.14 ms (89.79 Hz, at 449.259)
+22:03:45.227  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.227  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.256  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:45.261  1713 17632 I Vsync         : Vsync 28825:  2 x 11.14 ms (89.79 Hz, at 449.292)
+22:03:45.262  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.262  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.276     0     0 I binder        : 4644:4644 ioctl 40046210 7fc190b9b4 returned -22
+22:03:45.294  1713 17632 I Vsync         : Vsync 28828:  2 x 11.14 ms (89.79 Hz, at 449.325)
+22:03:45.294  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.294  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.326  7152 20995 D CastingController: Cancelling Proximity Sensor Scheduler
+22:03:45.327  7152 20995 D CastingController: Stopping audio capture session 1487403f-23a1-4d63-bdf6-9f16e30aa259
+22:03:45.328  7152 20998 I xrstreaming_v2: oculus_pc_xrs_participant_did_terminate is_usb_still_attached: false termination_reason: cable_unplugged
+22:03:45.328  1713 17632 I Vsync         : Vsync 28831:  2 x 11.14 ms (89.79 Hz, at 449.359)
+22:03:45.328  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.328  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.328  7152 20997 W XrspConnection: Inbound data loop stopped: no device
+22:03:45.328  7152 20997 E XrspConnection: Error terminating participant: attempt to terminate participant more than once
+22:03:45.328  7152 20997 D StreamingManager: XRSP connection closed; performing tear down.
+22:03:45.334  7152 16746 E XrspConnection: Connection must be opened before writing datagrams
+22:03:45.361  1713 17632 I Vsync         : Vsync 28834:  2 x 11.14 ms (89.78 Hz, at 449.392)
+22:03:45.361  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.361  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.366  1071 21054 I OMX-VENC      : venc_dev: stats: avg. fps 28.96, bitrate 2641984
+22:03:45.394  1713 17632 I Vsync         : Vsync 28837:  2 x 11.14 ms (89.78 Hz, at 449.426)
+22:03:45.394  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.394  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.428  1713 17632 I Vsync         : Vsync 28840:  2 x 11.14 ms (89.79 Hz, at 449.459)
+22:03:45.428  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.428  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.461  1713 17632 I Vsync         : Vsync 28843:  2 x 11.14 ms (89.79 Hz, at 449.492)
+22:03:45.461  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.461  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.495  1713 17632 I Vsync         : Vsync 28846:  2 x 11.14 ms (89.79 Hz, at 449.526)
+22:03:45.495  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.495  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.509 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:45.514   907   977 I DUMPSYS_LOG   : {"additional_data":{"camera_fps":[{"fps":59.972168956039972,"frames":601,"id":0},{"fps":59.972168956039972,"frames":601,"id":1},{"fps":59.972168956039972,"frames":601,"id":2},{"fps":59.972168956039972,"frames":601,"id":3}]},"event":"CameraFPS","service":"SensorService","tid":"483855948592","ts":1735967025514086,"ts_proc":449544861}
+22:03:45.528  1713 17632 I Vsync         : Vsync 28849:  2 x 11.14 ms (89.79 Hz, at 449.559)
+22:03:45.529  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.529  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.561  1713 17632 I Vsync         : Vsync 28852:  2 x 11.14 ms (89.79 Hz, at 449.593)
+22:03:45.562  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.562  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.591     0     0 I logd          : logdr: UID=2000 GID=2000 PID=4647 b tail=1 logMask=10099 pid=0 start=0ns deadline=0ns
+22:03:45.595  1713 17632 I Vsync         : Vsync 28855:  2 x 11.14 ms (89.78 Hz, at 449.626)
+22:03:45.595  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.595  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.629  1713 17632 I Vsync         : Vsync 28858:  2 x 11.14 ms (89.79 Hz, at 449.660)
+22:03:45.629  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.629  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.650  6902  7458 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:45.662  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.663     0     0 I binder        : 4654:4654 ioctl 40046210 7ff6e41cb4 returned -22
+22:03:45.662  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.670     0     0 I binder        : 4662:4662 ioctl 40046210 7fe54d2d84 returned -22
+22:03:45.669  2480  2480 I GuardianJavaMethodBinder: [GuardianJavaMethodBinder::GetUserPackageBoundarylessModeEnabled] com.oculus.shellenv
+22:03:45.673     0     0 I logd          : logdr: UID=2000 GID=2000 PID=4650 b tail=0 logMask=10099 pid=0 start=1735966714768000000ns deadline=0ns
+22:03:45.670  2480  2480 I GuardianJavaMethodBinder: [GuardianJavaMethodBinder::GetUserPackageBoundarylessModeEnabled] 
+22:03:45.678  3097  4556 W EPS           : burst buffer underrun
+22:03:45.684     0     0 I logd          : logdr: UID=2000 GID=2000 PID=4652 b tail=0 logMask=10099 pid=0 start=1735966714860000000ns deadline=0ns
+22:03:45.695  1713 17632 I Vsync         : Vsync 28864:  2 x 11.14 ms (89.79 Hz, at 449.726)
+22:03:45.695  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.695  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.721     0     0 I logd          : logdr: UID=2000 GID=2000 PID=4660 b tail=0 logMask=10099 pid=0 start=1735967017180000000ns deadline=0ns
+22:03:45.729  1713 17632 I Vsync         : Vsync 28867:  2 x 11.15 ms (89.78 Hz, at 449.760)
+22:03:45.729  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.729  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.732     0     0 I binder        : 4678:4678 ioctl 40046210 7fc9c85604 returned -22
+22:03:45.743  2888  2888 E OVRPlatform   : [LivestreamingStatus] LivestreamingStatus::deserialize: response object had no field named "is_paused"
+22:03:45.751  2888  4036 I Clay          : OculusPlatform: Error message received. id=459, type=0x2247596e, code=10, debugText=Server response is not valid JSON.
+22:03:45.756  5568  5568 E InternalIntentScope: Access denied. com.oculus.metacam cannot receive broadcasts from null
+22:03:45.756  5568  5568 E InternalIntentScope: java.lang.SecurityException: Access denied. com.oculus.metacam cannot receive broadcasts from null
+22:03:45.756  5568  5568 E InternalIntentScope: at com.facebook.secure.intent.InternalIntentScope.enforceReceiverIntent$rvp0$0$uva1$0(:68)
+22:03:45.756  5568  5568 E InternalIntentScope: at com.facebook.secure.intent.BaseIntentScope.enforceReceiverIntent$rvp0$1(:0)
+22:03:45.756  5568  5568 E InternalIntentScope: at com.facebook.secure.receiver.SecureBroadcastReceiverBase.verifyReceiverScope(:5)
+22:03:45.756  5568  5568 E InternalIntentScope: at com.facebook.secure.receiver.SecureBroadcastReceiverBase.verifyOnReceiveShouldContinue(:21)
+22:03:45.756  5568  5568 E InternalIntentScope: at com.facebook.secure.receiver.SecureBroadcastReceiverBase.onReceive(:0)
+22:03:45.756  5568  5568 E InternalIntentScope: at com.facebook.secure.receiver.DynamicBroadcastReceiverBase.onReceive(:16)
+22:03:45.756  5568  5568 E InternalIntentScope: at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0$LoadedApk$ReceiverDispatcher$Args(LoadedApk.java:1716)
+22:03:45.756  5568  5568 E InternalIntentScope: at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(Unknown Source:2)
+22:03:45.756  5568  5568 E InternalIntentScope: at android.os.Handler.handleCallback(Handler.java:938)
+22:03:45.756  5568  5568 E InternalIntentScope: at android.os.Handler.dispatchMessage(Handler.java:99)
+22:03:45.756  5568  5568 E InternalIntentScope: at android.os.Looper.loopOnce(Looper.java:214)
+22:03:45.756  5568  5568 E InternalIntentScope: at android.os.Looper.loop(Looper.java:304)
+22:03:45.756  5568  5568 E InternalIntentScope: at android.app.ActivityThread.main(ActivityThread.java:7918)
+22:03:45.756  5568  5568 E InternalIntentScope: at java.lang.reflect.Method.invoke(Native Method)
+22:03:45.756  5568  5568 E InternalIntentScope: at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+22:03:45.756  5568  5568 E InternalIntentScope: at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1010)
+22:03:45.762  1713 17632 I Vsync         : Vsync 28870:  2 x 11.14 ms (89.79 Hz, at 449.793)
+22:03:45.762  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.762  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.796  1713 17632 I Vsync         : Vsync 28873:  2 x 11.14 ms (89.79 Hz, at 449.827)
+22:03:45.796  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.796  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.802  1129  1605 I Tracking      : AnchorCacheHelpers: Wrote Anchor Cache To Disk: 6 anchors 0 anchor loc edges 0 l1 loc edges
+22:03:45.829  1713 17632 I Vsync         : Vsync 28876:  2 x 11.14 ms (89.79 Hz, at 449.860)
+22:03:45.829  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.829  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.833     0     0 I binder        : 4703:4703 ioctl 40046210 7feda392e4 returned -22
+22:03:45.844   640   666 E SyncBossFW    : 446770 [error  ] {PLLH}: RX mask slot mismatch
+22:03:45.862  1713 17632 I Vsync         : Vsync 28879:  2 x 11.14 ms (89.78 Hz, at 449.893)
+22:03:45.862  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.862  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.867  1129  2045 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 446.791s | [FusionTracked=0.823, OutputTracked=0.823, OutputValid=1.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-19.116|-8.108|-1.907, Y=-9.015|-1.317|3.048, Z=-14.473|-5.044|0.195] [GyroMinMeanMax: X=-1.140|0.074|2.331, Y=-3.068|-0.156|2.175, Z=-0.942|0.045|1.087] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=3|0.124, Y=4|-0.995, Z=3|1.067]  [Current time=446.791s, last log time=441.790s]
+22:03:45.882     0     0 I binder        : 4709:4709 ioctl 40046210 7fccebfac4 returned -22
+22:03:45.896  1713 17632 I Vsync         : Vsync 28882:  2 x 11.14 ms (89.80 Hz, at 449.927)
+22:03:45.896  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.896  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.902     0     0 I binder        : 4722:4722 ioctl 40046210 7fed711554 returned -22
+22:03:45.910     0     0 I binder        : 4716:4716 ioctl 40046210 7fea7f9d04 returned -22
+22:03:45.923  1129  1265 I Tracking      : ANCHOR_MANAGER: Requesting that slam anchor clients dump their state.
+22:03:45.924  2480  4916 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 1 anchors
+22:03:45.925  4092  4439 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+22:03:45.925  4092  4407 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 1 anchors
+22:03:45.926  3097  4451 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+22:03:45.926  1116  2112 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+22:03:45.929  1713 17632 I Vsync         : Vsync 28885:  2 x 11.14 ms (89.79 Hz, at 449.961)
+22:03:45.930  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.930  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.949  1129  1267 E libsensortelemetry: imu_iot samples delayed: 8461634ns capture to arrival (ERS limit: 3500000ns)
+22:03:45.963  1713 17632 I Vsync         : Vsync 28888:  2 x 11.14 ms (89.79 Hz, at 449.994)
+22:03:45.963  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.963  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:45.996  1713 17632 I Vsync         : Vsync 28891:  2 x 11.14 ms (89.79 Hz, at 450.027)
+22:03:45.996  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:45.996  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.008     0     0 W audit         : audit_lost=4292 audit_rate_limit=5 audit_backlog_limit=64
+22:03:46.008     0     0 E audit         : rate limit exceeded
+22:03:46.011     0     0 I binder        : 4785:4785 ioctl 40046210 7fe675aa14 returned -22
+22:03:46.030  1713 17632 I Vsync         : Vsync 28894:  2 x 11.14 ms (89.79 Hz, at 450.061)
+22:03:46.030  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.030  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.037  2888 17663 I ClientSharedTelemetryStats: App memory usage: PSS=53 MiB, PrivateDirty=27 MiB, PrivateClean=11 MiB, GPU=1.9/2.1 MiB (92% allocated)
+22:03:46.037  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2328MB,PLS=0,Temp=42.7C/0.0C,TW=3.65ms,App=1.54ms,GD=0.00ms,CPU&GPU=1.99ms,LCnt=8(DR0,LM2),GPU%=0.51,CPU%=0.74(W0.76),DSF=1.00,CFL=15.57/20.07,ICFLp95=18.18,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:46.056  3097 17708 I ClientSharedTelemetryStats: App memory usage: PSS=669 MiB, PrivateDirty=606 MiB, PrivateClean=42 MiB, GPU=102.7/132.6 MiB (78% allocated)
+22:03:46.059     0     0 I binder        : 4808:4808 ioctl 40046210 7fcbba0114 returned -22
+22:03:46.063  1713 17632 I Vsync         : Vsync 28897:  2 x 11.14 ms (89.78 Hz, at 450.094)
+22:03:46.063  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.063  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.096  1713 17632 I Vsync         : Vsync 28900:  2 x 11.14 ms (89.78 Hz, at 450.128)
+22:03:46.097  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.097  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.129  1713 17632 I Vsync         : Vsync 28903:  2 x 11.14 ms (89.78 Hz, at 450.161)
+22:03:46.130  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.130  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.141  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:46.156  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:46.163  1713 17632 I Vsync         : Vsync 28906:  2 x 11.14 ms (89.79 Hz, at 450.194)
+22:03:46.163  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.163  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.181  1116 23687 I MRSS          : MIXEDREALITY: MrSystemService: FramesetTelemetry: valid: -/-, stereo/depth/color: avail:  900/   0/   0, accepted %: 100.0/0.0/0.0, dropped %: 0.0/0.0/0.0, valid %: 100.0/0.0/0.0, textured %: 100.0/0.0/0.0.
+22:03:46.181  1116 23687 I MRSS          : MIXEDREALITY: MrSystemService: FramesetTelemetry: timeouts stereo/color: compute side: 0/0, render side: 0/0, egl: 0.
+22:03:46.197  1713 17632 I Vsync         : Vsync 28909:  2 x 11.14 ms (89.78 Hz, at 450.228)
+22:03:46.197  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.197  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.230  1713 17632 I Vsync         : Vsync 28912:  2 x 11.14 ms (89.78 Hz, at 450.261)
+22:03:46.231  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.231  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.234  7152 20995 D MetaCam (AudioCaptureManager): stop appAudioCapture com.oculus.metacam.common.audiocapture.AppAudioCapture@3fbedbf com.oculus.metacam.common.audiocapture.AudioCaptureManager@56e9c8c for session id 1487403f-23a1-4d63-bdf6-9f16e30aa259
+22:03:46.234  7152  9656 D MetaCam (AudioMixer): app EOS 1487403f-23a1-4d63-bdf6-9f16e30aa259
+22:03:46.234  7152  9656 D MetaCam (AudioCaptureQPLAnalyticsEvent): logged app_audio_eos message: app: 0 for session id: 1487403f-23a1-4d63-bdf6-9f16e30aa259
+22:03:46.234  7668  9694 I HighQualityAudioCaptureService: Unsubscribe High Quality com.oculus.captionservice.subscriber.IHighQualityAudioSubscriber$Stub$Proxy
+22:03:46.234  7668  9694 D HighQualityAudioCaptureService: clean up service
+22:03:46.234  7668  9694 D HighQualityAudioCaptureService: Stop the audio recording
+22:03:46.234  7152  9656 D MetaCam (AudioMixer): publishMixedAudio stop
+22:03:46.234  7152  9656 D MetaCam (AudioCaptureQPLAnalyticsEvent): logged mixed_audio_duration_time message: audioDurationMs: 303320, timeStampDuration: 303253, firstAudioTimestampMs: 147009, lastAudioTimestampMs: 450262 packetCount: 7582 for session id: 1487403f-23a1-4d63-bdf6-9f16e30aa259
+22:03:46.234  7152  9656 D MetaCam (AudioCaptureQPLAnalyticsEvent): logged audio_stop_publish_mixing message: app: 0, mic: 1, mixed: 0 for session id: 1487403f-23a1-4d63-bdf6-9f16e30aa259
+22:03:46.263  1713 17632 I Vsync         : Vsync 28915:  2 x 11.13 ms (89.78 Hz, at 450.294)
+22:03:46.263  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.263  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.268  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:46.274  1289 12081 I AS.AudioService: unregisterAudioPolicyAsync for android.os.BinderProxy@3c26d12
+22:03:46.275   918 13512 D APM_AudioPolicyMix: unregisterMix(): removing mix for dev=0x8000 addr=-883477497:ap:1mixp:0
+22:03:46.275   886 10499 D audio_hw_primary: adev_set_parameters: enter: -883477497:ap:1mixp:0=;disconnect=-2147483392
+22:03:46.297  1713 17632 I Vsync         : Vsync 28918:  2 x 11.14 ms (89.78 Hz, at 450.328)
+22:03:46.297  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.297  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.317   886   886 I r_submix      : in_standby()
+22:03:46.317   886 10499 D r_submix      : adev_close_input_stream()
+22:03:46.319   886 10499 D audio_hw_primary: adev_set_parameters: enter: -883477497:ap:1mixp:0=;disconnect=32768
+22:03:46.321   918 21106 D AudioFlinger  : ro.audio.silent will be ignored for threads on AUDIO_DEVICE_OUT_REMOTE_SUBMIX
+22:03:46.323   886 10499 D r_submix      : out_set_parameters(): shutting down MonoPipe sink
+22:03:46.324   886 10499 D r_submix      : adev_close_output_stream() addr = -883477497:ap:1mixp:0
+22:03:46.324   886 10499 D r_submix      : submix_audio_device_release_pipe_l(idx=9) addr=-883477497:ap:1mixp:0
+22:03:46.324   886 10499 D r_submix      : submix_audio_device_destroy_pipe_l(): pipe destroyed
+22:03:46.324   918 13512 I EPS.Engine    : {
+22:03:46.324   918 13512 I EPS.Engine    : "EpsEngine Statistics:": {
+22:03:46.324   918 13512 I EPS.Engine    : "Munro Process Duration in ms": {
+22:03:46.324   918 13512 I EPS.Engine    : "count": 0,
+22:03:46.324   918 13512 I EPS.Engine    : "min": 0.0,
+22:03:46.324   918 13512 I EPS.Engine    : "max": 0.0,
+22:03:46.324   918 13512 I EPS.Engine    : "mean": 0.0,
+22:03:46.324   918 13512 I EPS.Engine    : "std": 0.0
+22:03:46.324   918 13512 I EPS.Engine    : },
+22:03:46.324   918 13512 I EPS.Engine    : "RenderClients call duration is ms": {
+22:03:46.324   918 13512 I EPS.Engine    : "count": 0,
+22:03:46.324   918 13512 I EPS.Engine    : "min": 0.0,
+22:03:46.324   918 13512 I EPS.Engine    : "max": 0.0,
+22:03:46.324   918 13512 I EPS.Engine    : "mean": 0.0,
+22:03:46.324   918 13512 I EPS.Engine    : "std": 0.0
+22:03:46.324   918 13512 I EPS.Engine    : }
+22:03:46.324   918 13512 I EPS.Engine    : }
+22:03:46.324   918 13512 I EPS.Engine    : }
+22:03:46.330  1713 17632 I Vsync         : Vsync 28921:  2 x 11.14 ms (89.78 Hz, at 450.361)
+22:03:46.330  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.330  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.363  1713 17632 I Vsync         : Vsync 28924:  2 x 11.14 ms (89.78 Hz, at 450.395)
+22:03:46.363  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.363  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.369  1071 21054 I OMX-VENC      : venc_dev: stats: avg. fps 29.92, bitrate 2797773
+22:03:46.378   918 21098 I EpsTaskRunner : run: Thread stopped with 0 cancelled tasks
+22:03:46.378   918 13512 W EpsAudioThread: [eps_task_runner_4] stop: thread has not started
+22:03:46.397  1713 17632 I Vsync         : Vsync 28927:  2 x 11.14 ms (89.78 Hz, at 450.428)
+22:03:46.397  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.397  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.413   886   886 D audio_hw_primary: adev_create_audio_patch: enter: num sources 1, num_sinks 1, handle 1
+22:03:46.413   886   886 D audio_hw_primary: adev_create_audio_patch: Playback patch from mix handle 13 to device 2
+22:03:46.413   886   886 D audio_hw_primary: update_patch: enter
+22:03:46.414   886   886 D audio_hw_primary: route_output_stream: enter: usecase(1: low-latency-playback) devices 2
+22:03:46.414   886   886 D audio_hw_primary: select_devices for use case (low-latency-playback)
+22:03:46.421  1289  1382 I AS.AudioService: unregisterAudioPolicyAsync for android.os.BinderProxy@3c26d12
+22:03:46.421  1289  1382 W AS.AudioService: Trying to unregister unknown audio policy for pid 0 / uid 10059
+22:03:46.422  7152 20995 D MetaCam (AppAudioCapture): Unsubscribe the audio capture service
+22:03:46.423   918 13512 W APM_AudioPolicyManager: stopInput no input for client 79
+22:03:46.423  7152 20995 D MetaCam (AudioCaptureQPLAnalyticsEvent): logged app_audio_duration_time message: audioDurationMs: 303280, timeStampDuration: 303253, firstAudioTimestampMs: 147009, lastAudioTimestampMs: 450262 packetCount: 7582 for session id: 1487403f-23a1-4d63-bdf6-9f16e30aa259
+22:03:46.423   918 13512 W APM_AudioPolicyManager: releaseInput no input for client 79
+22:03:46.423  7152 20995 D MetaCam (AudioCaptureQPLAnalyticsEvent): logged app_audio_stop message: null for session id: 1487403f-23a1-4d63-bdf6-9f16e30aa259
+22:03:46.423  7152 20995 E AnalyticsEvent: could not set key=message value=null
+22:03:46.424  7152 20995 D MetaCam (AppAudioCapture): Stop AppAudioCapture
+22:03:46.424  7152 20995 D MetaCam (AudioMixer): stopMixing()
+22:03:46.424  7152 20995 D MetaCam (AudioQueue): The queue AppAudioQueue size is 0
+22:03:46.424  7152 20995 D MetaCam (AudioQueue): The queue MicAudioQueue size is 1
+22:03:46.424  7152 20995 D MetaCam (AudioQueue): The queue MixedAudioQueue size is 0
+22:03:46.424  7152 20995 D MetaCam (AudioCaptureQPLAnalyticsEvent): logged audio_request_stop_mixing message: app: 0, mic: 1, mixed: 0, mixedSilentTotal: 0 ,appSilentTotal: 0 micSilentTotal: 0 for session id: 1487403f-23a1-4d63-bdf6-9f16e30aa259
+22:03:46.424  7152 20995 D MetaCam (AudioCaptureManager): Session: 1487403f-23a1-4d63-bdf6-9f16e30aa259.The app audio track starts on 23567 ms, The mic audio track starts on -1 ms, The app-mic time diff is 23568 ms
+22:03:46.424  7152 20995 D MetaCam (AudioCaptureQPLAnalyticsEvent): logged empty_audio_count message: 0 empty audio count for session id: 1487403f-23a1-4d63-bdf6-9f16e30aa259
+22:03:46.424  7152  7485 D CastingController: Audio capture read loop ended
+22:03:46.425  7152  7484 D VrDriverBroadcastUtils: Broadcasting Intent { act=com.oculus.systemactivities.STOP_VIDEO_CAPTURE pkg=com.oculus.systemdriver }
+22:03:46.425  7152 21000 W MetricsCollectorThread: Run loop was interrupted
+22:03:46.425  7152 21000 W MetricsCollectorThread: java.lang.InterruptedException
+22:03:46.425  7152 21000 W MetricsCollectorThread: at java.lang.Thread.sleep(Native Method)
+22:03:46.425  7152 21000 W MetricsCollectorThread: at java.lang.Thread.sleep(Thread.java:451)
+22:03:46.425  7152 21000 W MetricsCollectorThread: at java.lang.Thread.sleep(Thread.java:356)
+22:03:46.425  7152 21000 W MetricsCollectorThread: at com.oculus.magic.networking.MetricsCollectorThread.run(MetricsCollectorThread.java:63)
+22:03:46.428  1289  1289 I Telecom       : WiredHeadsetManager: ACTION_HEADSET_PLUG event, plugged in: false, : WHC.oADR@AEA
+22:03:46.429  7152 20995 E StreamingManager: Interrupted while waiting for streaming pipeline to be destroyed
+22:03:46.429  7152 20995 E StreamingManager: java.lang.InterruptedException
+22:03:46.429  7152 20995 E StreamingManager: at java.util.concurrent.locks.AbstractQueuedSynchronizer.acquireSharedInterruptibly(AbstractQueuedSynchronizer.java:1332)
+22:03:46.429  7152 20995 E StreamingManager: at java.util.concurrent.Semaphore.acquire(Semaphore.java:318)
+22:03:46.429  7152 20995 E StreamingManager: at com.oculus.magic.StreamingManager.destroy(StreamingManager.java:352)
+22:03:46.429  7152 20995 E StreamingManager: at com.oculus.magicislandcastingservice.CastingController.stopCasting(CastingController.java:253)
+22:03:46.429  7152 20995 E StreamingManager: at com.oculus.magicislandcastingservice.CastingController.stopCasting(CastingController.java:245)
+22:03:46.429  7152 20995 E StreamingManager: at com.oculus.magicislandcastingservice.CastingController.handleStopCasting(CastingController.java:307)
+22:03:46.429  7152 20995 E StreamingManager: at com.oculus.magic.StreamingManager.onReceivedMessage(StreamingManager.java:472)
+22:03:46.429  7152 20995 E StreamingManager: at com.oculus.magic.networking.IncomingChannelThread.receiveNextMessage(IncomingChannelThread.java:66)
+22:03:46.429  7152 20995 E StreamingManager: at com.oculus.magic.networking.IncomingChannelThread.run(IncomingChannelThread.java:78)
+22:03:46.430  1289  1382 I WifiService   : releaseWifiLock uid=10048
+22:03:46.430  1713 17632 I Vsync         : Vsync 28930:  2 x 11.14 ms (89.78 Hz, at 450.461)
+22:03:46.430  7152 21059 E BufferQueueProducer: [ImageReader-1800x1920f1m1-7152-1](id:1bf000000002,api:1,p:7152,c:7152) dequeueBuffer: BufferQueue has been abandoned
+22:03:46.431  7152 21059 I Adreno        : DequeueBuffer: dequeueBuffer failed
+22:03:46.432   892   892 D WifiHAL       : wifi_set_latency_mode: 0
+22:03:46.433  1289  1400 W ContextImpl   : Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcast:1196 android.content.ContextWrapper.sendBroadcast:484 com.android.server.wifi.WifiLockManager.setLowLatencyMode:762 com.android.server.wifi.WifiLockManager.resetCurrentMode:618 com.android.server.wifi.WifiLockManager.updateOpMode:690 
+22:03:46.434  7152 20995 D CastingController: Stopping audio capture session null
+22:03:46.434  2098  2098 D ControllerManagement: LowLatencyMode:false
+22:03:46.434  2098  2098 D ControllerManagement: P2p group not formed. No need to switch band.
+22:03:46.435  1713  1713 I ScreenCaptureBase: Screen Capture Command:2
+22:03:46.435  1713  1713 E AnalyticsEvent: could not set key=dynamic_message value=null
+22:03:46.435  7152  7152 D VrDriverBroadcastUtils: Received callback for Intent { act=com.oculus.systemactivities.STOP_VIDEO_CAPTURE flg=0x10 pkg=com.oculus.systemdriver (has extras) }
+22:03:46.440  1713 17632 I ScreenCaptureVideo: Stop Video Capture
+22:03:46.441  2888  4036 I AudioCapture  : AudioCapture::PauseAudioCapture
+22:03:46.451  3097  4725 I AudioCapture  : AudioCapture::PauseAudioCapture
+22:03:46.471  1071 21054 E OMX-VENC      : venc_dev: async_venc_message_thread interrupted to be exited
+22:03:46.471  7152 21059 W SurfaceRenderThread: Run loop was interrupted
+22:03:46.471  7152 21059 W SurfaceRenderThread: java.lang.InterruptedException
+22:03:46.471  7152 21059 W SurfaceRenderThread: at java.lang.Object.wait(Native Method)
+22:03:46.471  7152 21059 W SurfaceRenderThread: at java.lang.Object.wait(Object.java:442)
+22:03:46.471  7152 21059 W SurfaceRenderThread: at java.lang.Object.wait(Object.java:568)
+22:03:46.471  7152 21059 W SurfaceRenderThread: at com.oculus.magic.graphics.OutputSurface.waitForFrames(OutputSurface.java:56)
+22:03:46.471  7152 21059 W SurfaceRenderThread: at com.oculus.magic.graphics.SurfaceManager$SurfaceRenderThread.waitForAvailableFrames(SurfaceManager.java:510)
+22:03:46.471  7152 21059 W SurfaceRenderThread: at com.oculus.magic.graphics.SurfaceManager$SurfaceRenderThread.run(SurfaceManager.java:532)
+22:03:46.471  7152 16746 D StreamingManager: Destroyed layer eye_buffer
+22:03:46.471  7152 16746 D StreamingManager: Destroyed streaming pipeline
+22:03:46.471  7152 21060 W SurfaceRenderThread: Run loop was interrupted
+22:03:46.471  7152 21060 W SurfaceRenderThread: java.lang.InterruptedException
+22:03:46.471  7152 21060 W SurfaceRenderThread: at java.lang.Object.wait(Native Method)
+22:03:46.471  7152 21060 W SurfaceRenderThread: at java.lang.Object.wait(Object.java:442)
+22:03:46.471  7152 21060 W SurfaceRenderThread: at java.lang.Object.wait(Object.java:568)
+22:03:46.471  7152 21060 W SurfaceRenderThread: at com.oculus.magic.graphics.SurfaceManager$SurfaceRenderThread.waitForAvailableFrames(SurfaceManager.java:517)
+22:03:46.471  7152 21060 W SurfaceRenderThread: at com.oculus.magic.graphics.SurfaceManager$SurfaceRenderThread.run(SurfaceManager.java:532)
+22:03:46.472     0     0 I msm_vidc      : high: 00000001: h264e: Closed video instance: 0000000000000000
+22:03:46.473  1071  1164 I OMX-VENC      : Component Deinit
+22:03:46.475  1071  1164 E Adreno-C2D    : <c2d_bytestream_deinit:338>: Error : c2dbytestream_hwtype.gpu_id=5 is not supported
+22:03:46.477  1713 17632 I Vsync         : Vsync 28934:  2 x 11.14 ms (89.78 Hz, at 450.509)
+22:03:46.479  7152 21048 D MediaCodec    : flushMediametrics
+22:03:46.479  7152 21048 D MediaCodec    : flushMediametrics
+22:03:46.502  2480  5087 W OsSdk         : Requested historical tracking state too far in the past; oldest: 450.275231s, requested: 177.617807s
+22:03:46.513 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:46.547  2098  2435 D ControllerManagement: P2p group not formed. No need to switch band.
+22:03:46.548  6661  6661 I OacrNetworkUtil: new network status 1
+22:03:46.549  6661  6661 I OacrNetworkUtil: new network status 1
+22:03:46.655  6902  8103 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:46.684     0     0 I binder        : 4846:4846 ioctl 40046210 7fcdbbed04 returned -22
+22:03:46.692  1129 17721 I Tracking      : Vega: [INSIGHTS] Mode=DescriptorVega,6DoF,Agg=22s,Inl=11,32,44,Mem=132.7,FrameDur=12.6,23.8,PoseLat=2.5,10.4,CamImuLat=14.0,14.8,Jit=0.0,0.2,Drops(Cam=0,IMU=0),MeanIr=152.5,Exp(13.0ms,g=15,I=45)(13.0ms,g=15,I=10)(13.0ms,g=15,I=18)(13.0ms,g=15,I=69)
+22:03:46.692  1129 17721 W Tracking      : Vega: Images too dark, Environment trending to dark, 
+22:03:46.750   640   666 E SyncBossFW    : 447676 [error  ] {PLLH}: RX mask slot mismatch
+22:03:46.883  6902  6902 E [SUI] SocialViewModel: Failed to fetch current party data
+22:03:46.985  1129  2045 W Tracking      : CONSTELLATION: Right: Lost velocity tracking, waiting for 6DoF reset. [#VisionUp=916, #RelUp=39, VelNorm=0.071, CurTimeDur=5.00s, DurThresh=5.00s]
+22:03:47.027   907 17684 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 121/121/121, cam1: 121/121/121, cam2: 120/120/120, cam3: 121/121/121
+22:03:47.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/4,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2328MB,PLS=0,Temp=42.7C/0.0C,TW=2.85ms,App=1.47ms,GD=0.00ms,CPU&GPU=2.00ms,LCnt=8(DR0,LM2),GPU%=0.42,CPU%=0.29(W0.33),DSF=1.00,CFL=15.60/19.93,ICFLp95=18.38,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:47.139  1070  5828 D TelemetryService: Upload complete callback be triggered with result: 1
+22:03:47.143  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:47.158  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:47.200  1129  4536 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=152] FMM: enabled: true; active: false
+22:03:47.201  1129  4536 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame   154 camera 0] [HT] has_hand =  NO, irradiance_proxy =    595.8, intensity =   58.1, exposure =  6.498ms, gain =   15
+22:03:47.201  1129  4536 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 7.02ms; Capture Latency P50: 17.00ms [arrival:16.33ms|engine:0.60ms|process:0.03ms]
+22:03:47.201  1129  4536 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 7.69ms; Capture Latency P95: 17.58ms [arrival:16.76ms|engine:0.84ms|process:0.04ms]
+22:03:47.201  1129  4536 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.58 Hz / Camera FPS = 30.58 Hz
+22:03:47.242  1116  1532 I MRSS          : MIXEDREALITY: [Insights] PassthroughTelemetry: rendering over 30.0 sec, session 5.1 sec, dropped 0/0 (of which 0 failed draw calls)
+22:03:47.242  1116  1532 I MRSS          : MIXEDREALITY: [Insights] PassthroughTelemetry: - TTFR completed: -1000.0 ms, predicted: -1000.0 ms, begin-to-img: 0.0 ms, img-to-end-pred: -1000.0 ms
+22:03:47.243  1116  1532 I MRSS          : MIXEDREALITY: [Insights] PassthroughTelemetry: - TTFR depth rendered: 0.0 ms, computed: 0.0 ms
+22:03:47.243  1116  1532 I MRSS          : MIXEDREALITY: [Insights] PassthroughTelemetry: - rates: rendering: 0.0/0.0, images:, geometry: 0.0, texture: 0.0 fps
+22:03:47.243  1116  1532 I MRSS          : MIXEDREALITY: [Insights] PassthroughTelemetry: - latency: photon-photon: -,-,-/-,-,- photon-geom: -,-,-/-,-,- ms, min,avg,max, initial/rest
+22:03:47.243  1116  1532 I MRSS          : MIXEDREALITY: [Insights] PassthroughTelemetry: - system latency: c2a: -,-,- a2w: -,-,- w2r: -,-,- ms, min,avg,max
+22:03:47.243  1116  1532 I MRSS          : MIXEDREALITY: [Insights] PassthroughTelemetry: - avg exp/gain 
+22:03:47.243  1116  1532 I MRSS          : MIXEDREALITY: PassthroughRenderingTelemetry: sendPassthroughRenderingTelemetry: Logging telemetry.
+22:03:47.269  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:47.354  1116  1232 I MRSS          : MIXEDREALITY: DepthComputeCapability: sendTelemetry: Logging depth compute telemetry.
+22:03:47.387  1116  1232 I MRSS          : MIXEDREALITY: EnvironmentDepthTelemetry: Environment Depth compute telemetry over 30.0 seconds:
+22:03:47.387  1116  1232 I MRSS          : MIXEDREALITY: EnvironmentDepthTelemetry: - using online calibration: yes, calibration age: 151 seconds
+22:03:47.387  1116  1232 I MRSS          : MIXEDREALITY: DepthComputeCapability: sendTelemetry: Logging environment depth telemetry.
+22:03:47.389  1116  1232 I MRSS          : DumpsysLogger: tsProc: 451419746, ts: 1735967027388971, tid: 509496838064, service: MRSSStatsEvent, internalEvent: Stats, additionalData: {"stats":{"Playspace":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPING_KEYFRAMING":0,"FAILURE":0,"MISSING_DATA":0,"FAILED_TO_PUBLISH":0},"Fiducials":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPING_KEYFRAMING":0,"FAILURE":0,"MISSING_DATA":0,"FAILED_TO_PUBLISH":0},"SemanticVolume":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPING_KEYFRAMING":0,"FAILURE":0,"MISSING_DATA":0,"FAILED_TO_PUBLISH":0},"Plane":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPING_KEYFRAMING":0,"FAILURE":0,"MISSING_DATA":0,"FAILED_TO_PUBLISH":0},"SceneReconstruction":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPING_KEYFRAMING":0,"FAILURE":0,"MISSING_DATA":0,"FAILED_TO_PUBLISH":0},"SceneObjects":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPI
+22:03:47.390  1116  1232 I MRSS          : MIXEDREALITY: ComputeCapabilityComputeResultStats: MrSS Stats (SUCCESS/NOOP/SKIPPING/ASYNC/ASYNC_IN_PROGRESS/SKIPPING_KEYFRAMING/FAILURE/MISSING_DATA/FAILED_TO_PUBLISH) - [Passthrough] (600/0/0/0/0/0/0/0/0) [Depth] (300/0/0/0/0/0/0/0/0) [VisionInterfaceTelemetry] (300/0/0/0/0/0/0/0/0) 
+22:03:47.487  1116  1232 I MRSS          : MIXEDREALITY: PassthroughTelemetry: Passthrough compute telemetry over 30.0 seconds:
+22:03:47.487  1116  1232 I MRSS          : MIXEDREALITY: PassthroughTelemetry: - using online cal: yes, calibration age: 2.5 minutes
+22:03:47.487  1116  1232 I MRSS          : MIXEDREALITY: PassthroughTelemetry: - frames processed (stereo/depth): 901.0 (901.0/0.0)
+22:03:47.487  1116  1232 I MRSS          : MIXEDREALITY: PassthroughTelemetry: - avg exp/gain stereo: 13.0/15.0 depth: 0.0/0.0
+22:03:47.487  1116  1232 I MRSS          : MIXEDREALITY: PassthroughTelemetry: - per frame: primary: 0.0,0.0,0.0, secondary: 0.0,0.0,0.0, prev mesh: 0.0,0.0,0.0
+22:03:47.487  1116  1232 I MRSS          : MIXEDREALITY: PassthroughTelemetry: - cvp per frame (stereo/depth): count: 1331.7/0.0, extracted: 3623.0/0.0, sparsified: 1331.7/0.0
+22:03:47.487  1116  1232 I MRSS          : MIXEDREALITY: PassthroughTelemetry: - refinement: refine: 189283.0, temporal hist: 442665.0
+22:03:47.487  1116  1232 I MRSS          : MIXEDREALITY: PassthroughTelemetry: - points: new: 1104280.0, prior: 434876.0, primary: 220522.0, secondary: 214963.0
+22:03:47.488  1116  1232 I MRSS          : MIXEDREALITY: PassthroughComputeCapability: sendComputeTelemetry: Logging telemetry.
+22:03:47.518 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:47.647  1116 23687 I MRSS          : MIXEDREALITY: ServiceLogic: onFramesetBegin: Frame types for computation: GENERIC_SLOT_0, rendering: GENERIC_SLOT_0.
+22:03:47.656   640   666 E SyncBossFW    : 448582 [error  ] {PLLH}: RX mask slot mismatch
+22:03:47.660  6902  7460 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:47.694  3097  4556 W EPS           : burst buffer underrun
+22:03:47.885  1713  2247 I PerformanceManager_ZSF: perfmgr: SetClockLevels: Apply pending clock request change: 2,4 -> 2,3
+22:03:47.885  1713  2247 I Clocks        : ApplySystemModes( cpu=2, gpu=3 ) - start
+22:03:47.885  1713  2247 I Clocks        : CPU levels [0, 8]
+22:03:47.885  1713  2247 I Clocks        : GPU levels [0, 5]
+22:03:47.885  1713  2247 I ClocksChange  : Changing SystemModes to: [VR_MODE_CPU_2,VR_MODE_GPU_3,VR_MODE_BOOSTED,VR_MODE_CX_0,VR_MODE_OVERRIDE_FOREGROUND_TO_CONTENT_CORES,SUSTAINED_PERFORMANCE_MR_MODE]
+22:03:47.885  1713  2247 I Clocks        : ApplySystemModes( cpu=2, gpu=3 ) - end (0.1 ms)
+22:03:47.886   897   897 W android.hardware.power-service-meta: no IRQ hint VR_MODE_GPU_3 found
+22:03:47.954     0     0 I logd          : logdr: UID=2000 GID=2000 PID=4886 b tail=0 logMask=10099 pid=0 start=1735967019488000000ns deadline=0ns
+22:03:48.015  1289  2868 E TaskPersister : File error accessing recents directory (directory doesn't exist?).
+22:03:48.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1555MHz,Free=2328MB,PLS=0,Temp=42.7C/0.0C,TW=2.85ms,App=1.36ms,GD=0.00ms,CPU&GPU=0.52ms,LCnt=7(DR0,LM0),GPU%=0.41,CPU%=0.16(W0.29),DSF=1.00,CFL=12.36/19.12,ICFLp95=17.22,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:48.048  1116 23687 I MRSS          : MIXEDREALITY: MrRuntimeCompute: dispatchFrameset : (every 5 seconds). Passthrough: ON, IntrusionDetection: OFF, Playspace: OFF, Depth: ON, VisionInterfaceTelemetry: ON, Camera: ON
+22:03:48.055  1116  1232 I MRSS          : Bolt:CVPUtilization: CVP DFS utilization: 4
+22:03:48.055  1116  1232 I MRSS          : Bolt:CVPUtilization: CVP runtime 1575us, frametime 6001733us
+22:03:48.076     0     0 I binder        : 4889:4889 ioctl 40046210 7fd3356d14 returned -22
+22:03:48.144  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:48.146  1116  1532 I MRSS          : MIXEDREALITY: MrServiceModelBase: ClientStats: com.oculus.vrshell, VrMode: 1, PT: 1, FS: 0, Depth: 0, Layers: 0 (active: 0 compositor: 0), Rec PT : 0, Proj PT: 0, BG PT  : 0, KH PT  : 0, Shaders: 0
+22:03:48.146  1116  1532 I MRSS          : MIXEDREALITY: MrServiceModelBase: ClientStats: com.oculus.guardian, VrMode: 1, PT: 1, FS: 0, Depth: 0, Layers: 1 (active: 1 compositor: 0), Rec PT : 1, Proj PT: 0, BG PT  : 0, KH PT  : 0, Shaders: 0
+22:03:48.269  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:48.269  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:48.299     0     0 I binder        : 4895:4895 ioctl 40046210 7fec0a8dd4 returned -22
+22:03:48.313  1129  1952 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 12.96% (648 / 5003 ms), Scalar Util: 38.80%, HVX Util: 21.67%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+22:03:48.313  1129  1952 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+22:03:48.314  1129  1952 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: dd_boltnn_delegate:0, GraphModule:145, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:0, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:0, a2e_boltnn_delegate:0, dd_boltnn_delegate:0
+22:03:48.523 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:48.562   640   666 E SyncBossFW    : 449488 [error  ] {PLLH}: RX mask slot mismatch
+22:03:48.666  6902  7460 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:48.879  3610  3957 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+22:03:48.880  3610  5673 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+22:03:48.881  3610  5666 V DGW           : V[streamSend:342] StreamGroupTransport stream send id=3, pubAckTimeout=30
+22:03:49.011  3610  3957 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+22:03:49.011  3610  5668 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+22:03:49.027   907 17704 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 119/119/119, cam2: 120/120/120, cam3: 120/120/120
+22:03:49.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1555MHz,Free=2328MB,PLS=0,Temp=42.7C/0.0C,TW=2.88ms,App=1.40ms,GD=0.00ms,CPU&GPU=0.47ms,LCnt=7(DR0,LM0),GPU%=0.42,CPU%=0.27(W0.33),DSF=1.00,CFL=12.43/16.85,ICFLp95=15.17,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:49.146  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:49.271  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:49.271  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:49.403     0     0 I binder        : 4915:4915 ioctl 40046210 7fd1e46a84 returned -22
+22:03:49.468   640   666 E SyncBossFW    : 450394 [error  ] {PLLH}: RX mask slot mismatch
+22:03:49.528 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:49.670  6902  8103 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:49.706  3097  4556 W EPS           : burst buffer underrun
+22:03:49.791  1129 17721 I Tracking      : Vega: [INSIGHTS] Mode=DescriptorVega,6DoF,Agg=25s,Inl=11,32,44,Mem=132.7,FrameDur=12.3,23.8,PoseLat=2.5,10.4,CamImuLat=14.0,14.8,Jit=0.0,0.2,Drops(Cam=0,IMU=0),MeanIr=155.8,Exp(13.0ms,g=15,I=44)(13.0ms,g=15,I=10)(13.0ms,g=15,I=18)(13.0ms,g=15,I=69)
+22:03:49.791  1129 17721 W Tracking      : Vega: Images too dark, Environment trending to dark, 
+22:03:50.008  1289  1309 W ActivityTaskManager: Launch timeout has expired, giving up wake lock!
+22:03:50.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2328MB,PLS=0,Temp=42.7C/0.0C,TW=2.85ms,App=1.38ms,GD=0.00ms,CPU&GPU=0.42ms,LCnt=7(DR0,LM0),GPU%=0.42,CPU%=0.17(W0.29),DSF=1.00,CFL=12.14/16.62,ICFLp95=14.92,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:50.030  1062  1062 W ApplicationStat: type=1400 audit(0.0:4862): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+22:03:50.030  1062  1062 W ApplicationStat: type=1400 audit(0.0:4863): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+22:03:50.030  1062  1062 W ApplicationStat: type=1400 audit(0.0:4864): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:priv_app:s0:c512,c768 tclass=process permissive=0
+22:03:50.030  1062  1062 W ApplicationStat: type=1400 audit(0.0:4865): avc: denied { getpgid } for scontext=u:r:diagnosticscollector:s0 tcontext=u:r:metacam_app:s0:c84,c256,c512,c768 tclass=process permissive=0
+22:03:50.047  2480  5305 I ClientSharedTelemetryStats: App memory usage: PSS=53 MiB, PrivateDirty=37 MiB, PrivateClean=6 MiB, GPU=2.7/4.1 MiB (67% allocated)
+22:03:50.149  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:50.158     0     0 I binder        : 4923:4923 ioctl 40046210 7fdc2ed334 returned -22
+22:03:50.273  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:50.274  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:50.374   640   666 E SyncBossFW    : 451300 [error  ] {PLLH}: RX mask slot mismatch
+22:03:50.530  1289 12081 W ProcessStats  : Tracking association SourceState{657889d com.oculus.panelapp.settings:quicksettings/10062 BTopFgs #5360} whose proc state 2 is better than process ProcessState{ad41ac7 com.oculus.ocms/10046 pkg=com.oculus.ocms} proc state 3 (71 skipped)
+22:03:50.533 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:50.677  6902  7458 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:50.869  1129  2045 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 451.793s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=1.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-8.512|-8.300|-8.084, Y=-1.190|-1.069|-0.943, Z=-5.090|-4.974|-4.883] [GyroMinMeanMax: X=-0.019|-0.013|-0.009, Y=-0.013|-0.006|0.002, Z=-0.017|-0.007|0.002] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=451.793s, last log time=446.791s]
+22:03:51.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2328MB,PLS=0,Temp=42.7C/0.0C,TW=2.85ms,App=1.40ms,GD=0.00ms,CPU&GPU=0.45ms,LCnt=7(DR0,LM0),GPU%=0.41,CPU%=0.22(W0.27),DSF=1.00,CFL=12.00/16.71,ICFLp95=14.82,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:51.046   907 17704 I libcamerahal  : [INSIGHTS][2.02s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 121/122/121, cam2: 121/121/121, cam3: 120/120/120
+22:03:51.150  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:51.280   640   666 E SyncBossFW    : 452206 [error  ] {PLLH}: RX mask slot mismatch
+22:03:51.383  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=229] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:51.383  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:51.503  2480  5087 W OsSdk         : Requested historical tracking state too far in the past; oldest: 455.279632s, requested: 177.617807s
+22:03:51.540 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:51.682  6902  7458 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:51.722  3097  4556 W EPS           : burst buffer underrun
+22:03:51.792   907  1001 I SyncBossHAL   : [info   ] syncboss_hal_powerstate.c(54): Reporting powerstate event: PROX_ON
+22:03:51.792   907  1001 D SensorService : Received Powerstate PROX_ON
+22:03:51.792  1129  7558 I TrackingService: ActivityMonitor: prox_on event received
+22:03:51.799     0     0 I binder        : 4936:4936 ioctl 40046210 7feb207684 returned -22
+22:03:51.809  6902  6902 E [SUI] SocialViewModel: Failed to fetch current party data
+22:03:51.879  1713 17632 I Vsync         : Vsync 29419:  2 x 11.14 ms (89.80 Hz, at 455.910)
+22:03:52.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2328MB,PLS=0,Temp=42.7C/0.0C,TW=2.82ms,App=1.40ms,GD=0.00ms,CPU&GPU=0.41ms,LCnt=7(DR0,LM0),GPU%=0.40,CPU%=0.31(W0.39),DSF=1.00,CFL=11.97/16.91,ICFLp95=14.84,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:52.083     0     0 W healthd       : battery l=25 v=3502 t=42.5 h=2 st=3 c=-2148436 fc=3759000 cc=1 chg=
+22:03:52.152  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:52.186   640   666 E SyncBossFW    : 453112 [error  ] {PLLH}: RX mask slot mismatch
+22:03:52.200  1129  4536 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=149] FMM: enabled: true; active: false
+22:03:52.201  1129  4536 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame   304 camera 0] [HT] has_hand =  NO, irradiance_proxy =    590.5, intensity =   57.6, exposure =  6.498ms, gain =   15
+22:03:52.201  1129  4536 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 6.96ms; Capture Latency P50: 16.99ms [arrival:16.31ms|engine:0.61ms|process:0.03ms]
+22:03:52.201  1129  4536 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 7.47ms; Capture Latency P95: 17.49ms [arrival:16.76ms|engine:0.79ms|process:0.04ms]
+22:03:52.201  1129  4536 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+22:03:52.491  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=229] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:52.492  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:52.544 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:52.686  6902  7458 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:52.827  1129 17721 I Tracking      : Vega: [INSIGHTS] Mode=DescriptorVega,6DoF,Agg=28s,Inl=11,32,44,Mem=132.7,FrameDur=12.4,28.2,PoseLat=2.5,10.4,CamImuLat=14.0,14.8,Jit=0.0,0.2,Drops(Cam=0,IMU=0),MeanIr=159.4,Exp(13.0ms,g=15,I=59)(13.0ms,g=15,I=46)(13.0ms,g=15,I=59)(11.8ms,g=15,I=73)
+22:03:52.828  1129 17721 W Tracking      : Vega: Images too dark, Environment trending to dark, 
+22:03:52.992  1713 17632 I Vsync         : Vsync 29519:  2 x 11.14 ms (89.78 Hz, at 457.024)
+22:03:53.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2328MB,PLS=0,Temp=42.5C/0.0C,TW=2.86ms,App=1.39ms,GD=0.00ms,CPU&GPU=0.49ms,LCnt=7(DR0,LM0),GPU%=0.41,CPU%=0.22(W0.27),DSF=1.00,CFL=11.95/18.86,ICFLp95=15.33,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:53.046   907 17718 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 120/119/120, cam2: 120/120/120, cam3: 121/121/121
+22:03:53.082  1116 23687 I MRSS          : MIXEDREALITY: MrRuntimeCompute: dispatchFrameset : (every 5 seconds). Passthrough: ON, IntrusionDetection: OFF, Playspace: OFF, Depth: ON, VisionInterfaceTelemetry: ON, Camera: ON
+22:03:53.092   640   666 E SyncBossFW    : 454018 [error  ] {PLLH}: RX mask slot mismatch
+22:03:53.102  1116  1532 I MRSS          : MIXEDREALITY: MrServiceView: passthroughLayersToSubmit stats #1: (layerId: successful/total renders) - (-1: 24736/24741)  (every 10 sec).
+22:03:53.103  1116  1532 I MRSS          : MIXEDREALITY: MrService: renderIteration: (every 10 seconds), screen is: ON, PT is: ON, ID is: OFF, Depth is: OFF
+22:03:53.104  1713 17632 I Vsync         : Vsync 29529:  2 x 11.14 ms (89.78 Hz, at 457.136)
+22:03:53.148  1116  1532 I MRSS          : MIXEDREALITY: MrServiceModelBase: ClientStats: com.oculus.vrshell, VrMode: 1, PT: 1, FS: 0, Depth: 0, Layers: 0 (active: 0 compositor: 0), Rec PT : 0, Proj PT: 0, BG PT  : 0, KH PT  : 0, Shaders: 0
+22:03:53.148  1116  1532 I MRSS          : MIXEDREALITY: MrServiceModelBase: ClientStats: com.oculus.guardian, VrMode: 1, PT: 1, FS: 0, Depth: 0, Layers: 1 (active: 1 compositor: 0), Rec PT : 1, Proj PT: 0, BG PT  : 0, KH PT  : 0, Shaders: 0
+22:03:53.149  1713 17632 I Vsync         : Vsync 29533:  2 x 11.14 ms (89.78 Hz, at 457.180)
+22:03:53.154  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:53.256     0     0 I binder        : 4965:4965 ioctl 40046210 7fc5cf9bc4 returned -22
+22:03:53.264  1129  1265 I Tracking      : ANCHOR_MANAGER: Requesting that slam anchor clients dump their state.
+22:03:53.264  2480  4916 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 1 anchors
+22:03:53.265  4092  4407 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 1 anchors
+22:03:53.265  3097  4451 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+22:03:53.265  4092  4439 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+22:03:53.265  1116  2112 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+22:03:53.269     0     0 I binder        : 4968:4968 ioctl 40046210 7fe1ab7824 returned -22
+22:03:53.318  1129  1952 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 14.71% (736 / 5005 ms), Scalar Util: 45.76%, HVX Util: 27.57%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+22:03:53.318  1129  1952 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+22:03:53.318  1129  1952 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: dd_boltnn_delegate:9, GraphModule:145, emm_backbone_boltnn_delegate:0, dpe_encoder_mv_compress_boltnn_delegate:0, dpe_encoder_fusion_boltnn_delegate:0, dpe_encoder_image_backbone_boltnn_delegate:0, a2e_boltnn_delegate:0, dd_boltnn_delegate:0
+22:03:53.320  1129  1267 E libsensortelemetry: imu_iot samples delayed: 4130543ns capture to arrival (ERS limit: 3500000ns)
+22:03:53.323     0     0 W audit         : audit_lost=4296 audit_rate_limit=5 audit_backlog_limit=64
+22:03:53.323     0     0 E audit         : rate limit exceeded
+22:03:53.376  1713  2247 I ServiceInputManager: HANDTRACKING hand 1 status set to Tracked
+22:03:53.427  1713 17632 I Vsync         : Vsync 29558:  2 x 11.14 ms (89.79 Hz, at 457.459)
+22:03:53.496  2480  2561 I Deque         : AddEventToQueue called. eventInfo.type: 52, eventInfo.next: 1
+22:03:53.496  2480  2561 I GuardianDialogMgr: [GuardianDialogMgr::SetGuardianDialogAndDefinition] pendingDialogDefinition = -1
+22:03:53.496  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:53.497  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:53.548 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:53.690  6902  7458 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:53.725  3097  4556 W EPS           : burst buffer underrun
+22:03:53.723     0     0 I binder        : 4978:4978 ioctl 40046210 7ff40b7194 returned -22
+22:03:53.869  1129  4536 W Tracking      : NIMBLE:ExposureControl: [Throttled count=22] Unable to compute adjustment without histogram data
+22:03:53.944  1713  2247 I ServiceInputManager: HANDTRACKING hand 1 status set to OutOfView
+22:03:53.998   640   666 E SyncBossFW    : 454924 [error  ] {PLLH}: RX mask slot mismatch
+22:03:54.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2328MB,PLS=0,Temp=42.5C/0.0C,TW=2.76ms,App=2.09ms,GD=0.00ms,CPU&GPU=0.46ms,LCnt=6(DR24,LM0),GPU%=0.38,CPU%=0.30(W0.33),DSF=1.00,CFL=12.02/19.44,ICFLp95=15.52,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:54.085  1116  1232 I MRSS          : Bolt:CVPUtilization: CVP DFS utilization: 4
+22:03:54.085  1116  1232 I MRSS          : Bolt:CVPUtilization: CVP runtime 1583us, frametime 6030546us
+22:03:54.155  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:54.184  1713 17632 I Vsync         : Vsync 29626:  2 x 11.14 ms (89.78 Hz, at 458.215)
+22:03:54.500     0     0 I binder        : 4989:4989 ioctl 40046210 7fd806dff4 returned -22
+22:03:54.535  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:54.535  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:54.553 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:54.593  3097  3653 I TREX          : Interface 'VirtualKeyboardClientInterface', version 1 was not found. Check debug build for more information.
+22:03:54.683  2098  2098 W TracingMuxer  : type=1400 audit(0.0:4875): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=246 scontext=u:r:cms_app:s0 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0
+22:03:54.695  6902  7458 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:54.700  2098  2098 W TracingMuxer  : type=1400 audit(0.0:4876): avc: denied { write } for name="traced_producer" dev="tmpfs" ino=246 scontext=u:r:cms_app:s0 tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0
+22:03:54.905   640   666 E SyncBossFW    : 455830 [error  ] {PLLH}: RX mask slot mismatch
+22:03:55.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2328MB,PLS=0,Temp=42.5C/0.0C,TW=2.90ms,App=1.56ms,GD=0.00ms,CPU&GPU=0.45ms,LCnt=7(DR41,LM0),GPU%=0.41,CPU%=0.20(W0.25),DSF=1.00,CFL=12.25/19.88,ICFLp95=15.61,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:55.046   907 17690 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 121/121/121, cam1: 121/121/121, cam2: 120/120/120, cam3: 120/120/120
+22:03:55.157  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:55.265  1713 17632 I Vsync         : Vsync 29723:  2 x 11.14 ms (89.78 Hz, at 459.296)
+22:03:55.547   907   977 I DUMPSYS_LOG   : {"additional_data":{"camera_fps":[{"fps":60.001132749624162,"frames":602,"id":0},{"fps":60.001132749624162,"frames":602,"id":1},{"fps":60.001132749624162,"frames":602,"id":2},{"fps":60.001132749624162,"frames":602,"id":3}]},"event":"CameraFPS","service":"SensorService","tid":"483855948592","ts":1735967035547230,"ts_proc":459578004}
+22:03:55.558 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:55.569  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:55.569  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:55.700  6902  8103 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:55.730  3097  4556 W EPS           : burst buffer underrun
+22:03:55.810   640   666 E SyncBossFW    : 456736 [error  ] {PLLH}: RX mask slot mismatch
+22:03:55.869  1129  2045 I Tracking      : CONSTELLATION:IMU_STATUS: 0xa8852534e203941a (R): [#Samples=2479] 456.794s | [FusionTracked=0.000, OutputTracked=0.000, OutputValid=1.000] [AccelSat=0.000, GyroSat=0.000] [AccelMinMeanMax: X=-8.572|-8.249|-8.004, Y=-1.362|-1.161|-0.871, Z=-5.255|-5.037|-4.761] [GyroMinMeanMax: X=-0.028|-0.013|0.021, Y=-0.026|-0.004|0.053, Z=-0.068|-0.010|0.011] [AccelStuck: X=0|0.000, Y=0|0.000, Z=0|0.000] [GyroStuck: X=0|0.000, Y=0|0.000, Z=0|0.000]  [Current time=456.794s, last log time=451.793s]
+22:03:55.894  1129 17721 I Tracking      : Vega: [INSIGHTS] Mode=DescriptorVega,6DoF,Agg=31s,Inl=11,32,44,Mem=132.7,FrameDur=13.3,29.0,PoseLat=2.5,10.4,CamImuLat=14.0,14.8,Jit=0.0,0.2,Drops(Cam=0,IMU=0),MeanIr=175.8,Exp(13.0ms,g=15,I=59)(13.0ms,g=15,I=54)(13.0ms,g=15,I=69)(12.9ms,g=15,I=73)
+22:03:55.894  1129 17721 W Tracking      : Vega: Images too dark, Environment trending to dark, 
+22:03:56.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2328MB,PLS=0,Temp=42.5C/0.0C,TW=2.89ms,App=1.38ms,GD=0.00ms,CPU&GPU=0.48ms,LCnt=7(DR0,LM0),GPU%=0.42,CPU%=0.22(W0.26),DSF=1.00,CFL=12.08/19.49,ICFLp95=15.30,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:56.159  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:56.562 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:56.603  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:56.603  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:56.611  2480  5087 W OsSdk         : Requested historical tracking state too far in the past; oldest: 460.381371s, requested: 177.617807s
+22:03:56.692  6902  6902 E [SUI] SocialViewModel: Failed to fetch current party data
+22:03:56.707  6902  8103 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:56.716   640   666 E SyncBossFW    : 457642 [error  ] {PLLH}: RX mask slot mismatch
+22:03:56.899     0     0 I binder        : 5000:5000 ioctl 40046210 7ff58c6e74 returned -22
+22:03:57.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=1804MHz,Free=2328MB,PLS=0,Temp=42.5C/0.0C,TW=2.93ms,App=1.44ms,GD=0.00ms,CPU&GPU=0.52ms,LCnt=7(DR0,LM0),GPU%=0.42,CPU%=0.26(W0.41),DSF=1.00,CFL=12.12/16.80,ICFLp95=14.98,LD=0,SF=0.00,LP=0,DVFS=0,ShrpLCnt=0,ShrpR=0.000,SSLCnt=1/1
+22:03:57.060   907 17684 I libcamerahal  : [INSIGHTS][2.02s] recv/ret/req heartbeat: cam0: 121/121/121, cam1: 120/120/120, cam2: 120/120/120, cam3: 120/121/120
+22:03:57.161  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:57.178  2480  2561 I GuardianCollisionTracker: Guardian HMD Collision: Magnitude: 7.552, Duration: -1.000 sec, TimeStamp: 461.187286 sec
+22:03:57.233  1129  4536 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Throttled count=150] FMM: enabled: true; active: false
+22:03:57.233  1129  4536 I Tracking      : NIMBLE:UnifiedHandBodyTracking:ExposureControl: [Frame   455 camera 0] [HT] has_hand =  NO, irradiance_proxy =    599.8, intensity =   58.5, exposure =  6.498ms, gain =   15
+22:03:57.233  1129  4536 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P50: 6.98ms; Capture Latency P50: 17.00ms [arrival:16.31ms|engine:0.62ms|process:0.03ms]
+22:03:57.233  1129  4536 I Tracking      : NIMBLE:HTEngine: Pipeline Latency P95: 13.41ms; Capture Latency P95: 17.43ms [arrival:16.72ms|engine:0.79ms|process:0.04ms]
+22:03:57.233  1129  4536 I Tracking      : NIMBLE:HTEngine: Hand Tracking Processed FPS = 30.00 Hz / Camera FPS = 30.00 Hz
+22:03:57.247  1116  1232 I MRSS          : MIXEDREALITY: CalibrationRefresher: refreshOnlineCalibration: Successfully read high freq ocal (first time = false)
+22:03:57.247  1116  1232 I MRSS          : MIXEDREALITY: CalibrationRefresher: Updated refresh interval to 320 seconds.
+22:03:57.248  1116  1232 I MRSS          : DEPTH: DepthSystemOCalProvider: Online calibration being updated to version 6
+22:03:57.248  1116  1232 I MRSS          : MIXEDREALITY: StereoPipeline: updateOnlineCalibration: Refreshed online calibration, age 0.016666666666666666 minutes.
+22:03:57.248  1116  1232 I MRSS          : MIXEDREALITY: DepthComputeCapability: refreshOnlineCalibration: Refreshed for stereo pipeline.
+22:03:57.248  1116  9047 I MRSS          : DEPTH: StereoWarper: Init: I_W=319 I_H=239 O_W=240 O_H=320 ASYNC=false OWN_MEM=false RT=false BL=true TYPE=1 RF = true RFWG = false 
+22:03:57.248  1116  1232 I MRSS          : MIXEDREALITY: StereoCameraGeometries: update: New calibration timestamp 1735967036.
+22:03:57.389  1116  1232 I MRSS          : DumpsysLogger: tsProc: 461420107, ts: 1735967037389332, tid: 509496838064, service: MRSSStatsEvent, internalEvent: Stats, additionalData: {"stats":{"Playspace":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPING_KEYFRAMING":0,"FAILURE":0,"MISSING_DATA":0,"FAILED_TO_PUBLISH":0},"Fiducials":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPING_KEYFRAMING":0,"FAILURE":0,"MISSING_DATA":0,"FAILED_TO_PUBLISH":0},"SemanticVolume":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPING_KEYFRAMING":0,"FAILURE":0,"MISSING_DATA":0,"FAILED_TO_PUBLISH":0},"Plane":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPING_KEYFRAMING":0,"FAILURE":0,"MISSING_DATA":0,"FAILED_TO_PUBLISH":0},"SceneReconstruction":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPING_KEYFRAMING":0,"FAILURE":0,"MISSING_DATA":0,"FAILED_TO_PUBLISH":0},"SceneObjects":{"NOOP":0,"SKIPPING":0,"ASYNC":0,"ASYNC_IN_PROGRESS":0,"SUCCESS":0,"SKIPPI
+22:03:57.389  1116  1232 I MRSS          : MIXEDREALITY: ComputeCapabilityComputeResultStats: MrSS Stats (SUCCESS/NOOP/SKIPPING/ASYNC/ASYNC_IN_PROGRESS/SKIPPING_KEYFRAMING/FAILURE/MISSING_DATA/FAILED_TO_PUBLISH) - [Passthrough] (601/0/0/0/0/0/0/0/0) [Depth] (301/0/0/0/0/0/0/0/0) [VisionInterfaceTelemetry] (300/0/0/0/0/0/0/0/0) 
+22:03:57.390  1116  1532 I MRSS          : MIXEDREALITY: AndroidTexture: Feature blurGlacierTextures is enabled.
+22:03:57.447  1116  1232 I MRSS          : DEPTH: CvpDisparityPipeline: Warper has been successfully updated with online calibration.
+22:03:57.453  1116  1232 I MRSS          : MIXEDREALITY: RectifiedCameraGeometry: Creating new rectified CameraGeometry
+22:03:57.566 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:57.623   640   666 E SyncBossFW    : 458548 [error  ] {PLLH}: RX mask slot mismatch
+22:03:57.636  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:57.636  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:57.711  6902  8103 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:57.734  3097  4556 W EPS           : burst buffer underrun
+22:03:58.031  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2328MB,PLS=0,Temp=42.5C/0.0C,TW=2.92ms,App=1.49ms,GD=0.00ms,CPU&GPU=0.51ms,LCnt=7(DR0,LM0),GPU%=0.42,CPU%=0.19(W0.21),DSF=1.00,CFL=12.20/16.92,ICFLp95=15.00,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:58.086     0     0 I binder        : 5008:5008 ioctl 40046210 7fc6929a44 returned -22
+22:03:58.113  1116 23687 I MRSS          : MIXEDREALITY: MrRuntimeCompute: dispatchFrameset : (every 5 seconds). Passthrough: ON, IntrusionDetection: OFF, Playspace: OFF, Depth: ON, VisionInterfaceTelemetry: ON, Camera: ON
+22:03:58.148  1116  1532 I MRSS          : MIXEDREALITY: MrServiceModelBase: ClientStats: com.oculus.vrshell, VrMode: 1, PT: 1, FS: 0, Depth: 0, Layers: 0 (active: 0 compositor: 0), Rec PT : 0, Proj PT: 0, BG PT  : 0, KH PT  : 0, Shaders: 0
+22:03:58.148  1116  1532 I MRSS          : MIXEDREALITY: MrServiceModelBase: ClientStats: com.oculus.guardian, VrMode: 1, PT: 1, FS: 0, Depth: 0, Layers: 1 (active: 1 compositor: 0), Rec PT : 1, Proj PT: 0, BG PT  : 0, KH PT  : 0, Shaders: 0
+22:03:58.162  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:58.250     0     0 I binder        : 5014:5014 ioctl 40046210 7feba3c594 returned -22
+22:03:58.256  1129  1265 I Tracking      : ANCHOR_MANAGER: Requesting that slam anchor clients dump their state.
+22:03:58.256  2480  4916 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 1 anchors
+22:03:58.256  4092  4439 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+22:03:58.256  3097  4451 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+22:03:58.256  4092  4407 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 1 anchors
+22:03:58.257  1116  2112 I [CT]          : SlamAnchorClientRuntimeIPC: Dumping client state to Tracking Service with 0 anchors
+22:03:58.265     0     0 I binder        : 5016:5016 ioctl 40046210 7fe02845d4 returned -22
+22:03:58.314     0     0 W audit         : audit_lost=4299 audit_rate_limit=5 audit_backlog_limit=64
+22:03:58.314     0     0 E audit         : rate limit exceeded
+22:03:58.322  1129  1952 I Tracking      : BOLT:HexagonTelemetry: Global DSP utilization: 17.93% (897 / 5004 ms), Scalar Util: 51.57%, HVX Util: 30.38%, HMX Util: 0.00%, DMA Active: 0.00%, Freq: 1497.6 MHz
+22:03:58.322  1129  1952 I Tracking      : boltlib: Invoking logging callbacks. onAbort=false
+22:03:58.322  1129  1952 I Tracking      : boltlib: Loaded BoltNN delegates and inference counts in the past 5 secs: dd_boltnn_delegate:22, GraphModule:146, emm_backbone_boltnn_delegate:14, dpe_encoder_mv_compress_boltnn_delegate:11, dpe_encoder_fusion_boltnn_delegate:8, dpe_encoder_image_backbone_boltnn_delegate:10, a2e_boltnn_delegate:0, dd_boltnn_delegate:0
+22:03:58.528   640   666 E SyncBossFW    : 459454 [error  ] {PLLH}: RX mask slot mismatch
+22:03:58.571 11819 11949 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:58.662  2480  2561 W [CT]          : Anchor:SlamAnchorMemoryOSSDKClient: [Throttled count=206] Skipping invalid anchorHandle when attempting to cache AnchorStates
+22:03:58.662  2480  4911 I [CT]          : SlamAnchorClientRuntimeIPC: Kicked off bulk re-registration of 1 slam anchors.
+22:03:58.716  6902  8103 W OVRLibrary    : null cursor received for query content://com.oculus.ocms.library/apps/com.oculus.guardian
+22:03:58.977  3610  3957 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+22:03:58.977  3610  5669 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+22:03:58.978  3610  5671 V DGW           : V[streamSend:342] StreamGroupTransport stream send id=3, pubAckTimeout=30
+22:03:58.991  1129 17721 I Tracking      : Vega: [INSIGHTS] Mode=DescriptorVega,6DoF,Agg=34s,Inl=11,33,44,Mem=133.1,FrameDur=13.5,29.0,PoseLat=2.5,10.4,CamImuLat=14.0,14.8,Jit=0.0,0.3,Drops(Cam=0,IMU=0),MeanIr=179.5,Exp(13.0ms,g=15,I=47)(13.0ms,g=15,I=9)(13.0ms,g=15,I=9)(13.0ms,g=15,I=73)
+22:03:58.991  1129 17721 W Tracking      : Vega: Images too dark, Environment trending to dark, 
+22:03:59.032  2888 17663 I VrApi         : FPS=90/90,Prd=0ms,Tear=0,Early=0,Stale=0,Stale2/5/10/max=0/0/0/0,VSnc=1,Lat=-1,Fov=0,CPU4/GPU=2/3,1478/525MHz,OC=FF,TA=0/0/0,SP=N/N/N,Mem=2092MHz,Free=2328MB,PLS=0,Temp=42.5C/0.0C,TW=2.97ms,App=1.52ms,GD=0.00ms,CPU&GPU=0.45ms,LCnt=7(DR0,LM0),GPU%=0.43,CPU%=0.26(W0.35),DSF=1.00,CFL=12.10/16.89,ICFLp95=15.04,LD=0,SF=0.00,LP=0,DVFS=0
+22:03:59.060   907 17684 I libcamerahal  : [INSIGHTS][2.01s] recv/ret/req heartbeat: cam0: 120/120/120, cam1: 121/121/121, cam2: 121/121/121, cam3: 120/119/120
+22:03:59.107  3610  3957 V DGW           : V[handleFrame:511] DgwRetriableNetworkLayer handle frame
+22:03:59.107  3610  5675 V DGW           : V[hasIngressTraffic:243] ConnectivityManager has ingress traffic.
+22:03:59.163  1713  2232 I JniUtils-inl  : Creating temporary JNIEnv. This is a heavy operation and should be infrequent. To optimize, use JNI AttachCurrentThread on calling thread
+22:03:59.392   907  1001 I SyncBossHAL   : [info   ] syncboss_hal_powerstate.c(54): Reporting powerstate event: PROX_OFF
+22:03:59.392   907  1001 D SensorService : Received Powerstate PROX_OFF
+22:03:59.393  1129  7558 I TrackingService: ActivityMonitor: prox_off event received
+22:03:59.434   640   666 E SyncBossFW    : 460360 [error  ] {PLLH}: RX mask slot mismatch
+22:03:59.438     0     0 I binder        : 5028:5028 ioctl 40046210 7fe2d29954 returned -22
